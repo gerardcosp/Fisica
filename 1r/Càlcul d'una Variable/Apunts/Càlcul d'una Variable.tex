@@ -1921,7 +1921,130 @@ El teorema fundamental del càlcul diu que donada una funció $f$ continua $[a,b
 
 I que donada una funció $f$ tenim un conjunt infinit de primitives que es caracteritzen per tenir una constant $C$ que en derivar-la $\dv{}{x} C = 0$, $G'(x) = F'(x) = f(x) \forall x \in [a,b], G(x) = F(x) + C$
 
+\noindent Propietats:
+
+\begin{itemize}
+    \item Compleix la suma: $\int f+g = \int f + \int g$
+    \item Integral de la constant ($k\in \R$): $\int kf = k\int f$
+    \item Interval degenerat: $\int_a^a f = 0$
+    \item Canvi de sentit: $\int_b^a f = -\int_a^b f$
+    \item Additivitat respecte l'interval: $\int_a^b f = \int_a^c f + \int_c^b f$ per a tot $c \in [a,b]$ (de fet, val per a qualsevol $c$ si $f$ és integrable en l'interval que els conté)
+    \item Desigualtat triangular: $\left|\int_a^b f\right| \leq \int_a^b |f|$
+    \item Funció periòdica de període $T$: $\int_a^{a+T} f = \int_0^T f$
+\end{itemize}
+
 \subsection{Teorema de Riemman}
 
 \subsection{Tècniques d'Integració}
+
+Pròximament hi ha explicades \textbf{les tècniques d'integració que hauriem de saber} normalment s'haurà d'aplicar només una però més d'un cop algunes conjuntes. \textit{El nostre objectiu és reduïr-ho al màxim perqe sembli immediata.}
+
+\textcolor{red}{\textbf{Sempre es poden comprovar derivant el resultat!!!}}
+
+\subsubsection{Integrals Immediates}
+
+Hi ha algunes integrals immediates que hauriem de saber.
+
+\begin{center}
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{ll}
+\toprule
+\textbf{Integral} & \textbf{Primitiva} \\
+\midrule
+$\displaystyle\int x^n\,dx \quad (n\neq -1)$ & $\displaystyle\frac{x^{n+1}}{n+1}+C$ \\
+$\displaystyle\int \frac{1}{x}\,dx$ & $\ln|x|+C$ \\
+$\displaystyle\int e^x\,dx$ & $e^x+C$ \\
+$\displaystyle\int a^x\,dx \quad (a>0,\ a\neq 1)$ & $\displaystyle\frac{a^x}{\ln a}+C$ \\
+$\displaystyle\int \sin x\,dx$ & $-\cos x+C$ \\
+$\displaystyle\int \cos x\,dx$ & $\sin x+C$ \\
+$\displaystyle\int \frac{1}{\cos^2 x}\,dx$ & $\tan x+C$ \\
+$\displaystyle\int \frac{1}{\sqrt{1-x^2}}\,dx$ & $\arcsin x+C$ \\
+$\displaystyle\int \frac{-1}{\sqrt{1-x^2}}\,dx$ & $\arccos x+C$ \\
+$\displaystyle\int \frac{1}{1+x^2}\,dx$ & $\arctan x+C$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsubsection{Integrals per Parts}
+
+Si tenim una integral \textbf{que no podem resoldre} apliquem l'integració per parts per reconstruïr l'estructura.
+
+\[\boxed{\int fg' = fg - \int gf'}\]
+
+\begin{proof}
+    Si tenim la regla del producte $(fg)' = f'g + g'f$ si integrem ambdòs cantons tenim, $fg = \int fg' + \int gf'$ i aïllem.
+\end{proof}
+
+\subsubsection{Integrals Racionals}
+
+Quan tenim una integral de la forma $\int \frac{P(x)}{Q(x)}$ podem fer servir diversos mètodes;
+    \begin{itemize}
+        
+    \item Grau num $<$ Grau denom $\int \frac{x_1^{n-1} + x_2^{n-2} ...+x_m^0}{x_1^{n} + x_2^{n-1} ...+x_m^0}$ 
+        
+        \begin{itemize}
+            \item Segurament es un polinomi, un $ln\abs{x}$ o una $\arctan(x)$
+            \item Fer la tècnica de $x-1 = Ax+B(x+2)$, \textbf{donem valors a x i aïllem A i B}.
+                \begin{itemize}
+                    \item Si son repetides, anem de $x .. x^n$ i afegim una fracció per cada
+                    \item Si hi ha una arrel no real en el denominador $q(x)$ \textbf{cumplirem el cuadrat} i farem un canvi de variable per obtenir $\frac{1}{u^2 + k}$ i reduïrem per obtenir $\arctan(\dots)$
+                \end{itemize}
+        \end{itemize} 
+        \item Grau num $\geq$ Grau denom $\int \frac{x_1^{n} + x_2^{n-1} ...+x_m^0}{x_1^{n-1} + x_2^{n-2} ...+x_m^0}$, podem reescriure i tornar a integrar el numerador com a ($p(x) = d(x)\cdot q(x) +r(x)$) on d(x) és el resultat i q(x) el divisor
+        \begin{itemize}
+            \item Fem divisió per \textbf{ruffini}, si tenim la foram $(x\pm a)$
+            \item Fem divisió per caixeta
+        \end{itemize}
+    \end{itemize}
+
+\subsubsection{Integrals amb Canvi de Variable}
+
+Aquesta és una \textbf{tècnica complexe} que justifica la transformació d'una integrl en una altra per fer-la més fàcil, hi ha dos tipus de canvi de variable.
+
+\begin{itemize}
+    \item \textbf{Canvi explícit} ($u = g(x)$). Si a la integral apareix una funció composta $f(g(x))$ multiplicada per la derivada de la funció interior $g'(x)$, prenem $u = g(x)$, de manera que $du = g'(x)\,dx$, i substituïm:
+    \[
+        \int f\big(g(x)\big)\,g'(x)\,dx = \int f(u)\,du = F(u) + C = F\big(g(x)\big) + C,
+    \]
+    on $F$ és una primitiva de $f$.
+
+    \item \textbf{Canvi implícit} ($x = \varphi(t)$). Quan no apareix la derivada de cap funció interior, expressem la variable antiga en funció de la nova: $x = \varphi(t)$, de manera que $dx = \varphi'(t)\,dt$, i substituïm:
+    \[
+        \int f(x)\,dx = \int f\big(\varphi(t)\big)\,\varphi'(t)\,dt.
+    \]
+    Cal que $\varphi$ sigui derivable i bijectiva, per poder desfer el canvi al final amb $t = \varphi^{-1}(x)$.
+\end{itemize}
+
+\begin{examplebox}{}
+    Calculem $\displaystyle\int \frac{1}{(1+x^2)^2}\,dx$.
+
+    \medskip
+    Prenem $x = \tan u$ i la inversa és $u = \arctan x$. Aleshores
+    \[
+        dx = \frac{1}{\cos^2 u}\,du, \qquad 1 + x^2 = 1 + \tan^2 u = \frac{1}{\cos^2 u}.
+    \]
+
+    \textbf{Substituïm.}
+    \[
+        \int \frac{1}{(1+x^2)^2}\,dx
+        = \int \frac{1}{\left(\frac{1}{\cos^2 u}\right)^2}\cdot\frac{1}{\cos^2 u}\,du
+        = \int \cos^4 u \cdot \frac{1}{\cos^2 u}\,du
+        = \int \cos^2 u\,du.
+    \]
+
+    \textbf{Integrem.} Amb $\cos^2 u = \frac{1+\cos 2u}{2}$:
+    \[
+        \int \cos^2 u\,du = \frac{u}{2} + \frac{\sin 2u}{4} + C = \frac{u + \sin u\cos u}{2} + C.
+    \]
+
+    \textbf{Desfem el canvi.} Tenim $u = \arctan x$ i
+    \[
+        \sin u\cos u = \tan u\cdot\cos^2 u = \frac{\tan u}{1+\tan^2 u} = \frac{x}{1+x^2}.
+    \]
+    Per tant,
+    \[
+        \int \frac{1}{(1+x^2)^2}\,dx = \frac{1}{2}\left(\arctan x + \frac{x}{1+x^2}\right) + C.
+    \]
+\end{examplebox}
+
 \end{document}

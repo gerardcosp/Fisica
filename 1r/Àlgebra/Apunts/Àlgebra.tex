@@ -2307,6 +2307,112 @@ On cada $I$ son;
     \item  $0_r$: Nombre d'autovalors $=0$
 \end{enumerate}
 
+\noindent Def: $(E, <,>)$ geometria ortogonal, una \textbf{Base de Sylvester} per a la geometria compleix per $<,>$;
+
+\[<v_i, v_i> = \begin{cases}
+    1\\
+    0\\
+    -1
+\end{cases}\]
+
+On $(v_1, \dots, v_N)$ base ortogonal per a $E$.
+
+\noindent Fet: Tota $(E, <,>)$ geometria ortogonal admet una base de Sylvester. Sabem $(E, <,>)$ té basse ortogonal tal que $M(<,>; B) = \begin{pmatrix}
+    d_1 & 0 & \dots & 0 \\
+    0 &\ddots & \ddots & \vdots\\
+    \vdots & \ddots & \ddots & 0\\
+    0 & \dots & 0 &d_N
+\end{pmatrix}$. Matriu diagonal \textit{formada pels autovalors} $(d_1, \dots, d_N)$.
+
+Si $d_i > 0$ es dona que $\omega_i = \frac{v_i}{\sqrt{d_i}}$, llavors $<\omega_i, \omega_i> = <\frac{1}{\sqrt{d_i}}v_i, \frac{1}{\sqrt{d_i}v_i}> = \frac{1}{\sqrt{d_1}}\frac{1}{\sqrt{d_1}} <v_i, v_i> = \frac{d_i}{d_i} = 1$ 
+
+Si $d_i < 0$ es dona que $\omega_i = \frac{v_i}{\sqrt{\abs{d_i}}}$, llavors $<\omega_i, \omega_i> = <\frac{1}{\sqrt{\abs{d_i}}}v_i, \frac{1}{\sqrt{\abs{d_i}}}v_i> = \frac{1}{\sqrt{\abs{d_1}}}\frac{1}{\sqrt{\abs{d_1}}} <v_i, v_i> = \frac{d_i}{\abs{d_1}} = -1$ 
+
+Si $d_i = 0$; $\omega_i = v_i$ i $(v_i, \dots, v_N)$ és base de Sylvester. 
+
+Osigui recodem que $<\omega_i,\omega_i> = -1,0,1$. Recordem també que $\operatorname{Rad}(E) = E \cap E^{\perp} = \{e\in E \mid <e,v> = 0 \forall v \in E\}$.
+
+Si $(E, <,>) \xrightarrow[Isometria]{\rightsquigarrow} (\R^N, <,>_A)$ on $\operatorname{Rad}(E) = \ker(T_A)$
+
+\noindent Amb base $C_B$ es dona que podem fer un canvi d'isometria si $\exists P((E, <,>) \leftarrow)(\R^N, <,>_A) \mid P^t A P = D$.
+
+Es diagonal, $\dim(\ker(T_A)) = \dim(\text{Base Sylvester on} <,> = 0 \text{és diagonal.})$.
+
+Tenim $r \equiv \dim(\operatorname{Rad(E)})$ corresponen a vectors r en base Sylvester de $(E, <,>)$ on $<u_r, u_r> = 0$.
+
+Pensem en $E = \operatorname{Rad(E)} \perp F_+ \perp F_- $ on,
+
+\begin{enumerate}
+    \item $F_+=<u_{i_1}, \dots, u_{i_j}>$ en $\omega_{i_t}$ dimensió de la Base de Sylvester on $<\omega_{i_t}, \omega_{i_t}> = 1$.
+    \item $F_- = <\omega_{l_1}, \dots, \omega_{l_j}>$ on $\omega_{l_t}$ dimensió de la Base de Sylvester on $<\omega_{l_t}, \omega_{l_t}> = 1$.
+\end{enumerate}
+
+Si $C =\{(\omega_1, \dots, \omega_{\dim(\operatorname{Rad(E)})}), (\omega_{R^+_1}, \dots, \omega_{R^+_N}),  (\omega_{R^-_1}, \dots, \omega_{R^-_N})\}$ és base Sylvester, tenim que,
+
+\[M(<,>;C) = \begin{pmatrix}
+    \begin{pmatrix}
+        0 &\dots & 0\\
+        \vdots & \ddots & \vdots\\
+        0 & \dots & 0    
+    \end{pmatrix} & 0 & 0 \\
+    0 & \begin{pmatrix}
+        1 &\dots & 1\\
+        \vdots & \ddots & \vdots\\
+        1 & \dots & 1    
+    \end{pmatrix} & 0\\
+    0 & 0 & \begin{pmatrix}
+        -1 &\dots & -1\\
+        \vdots & \ddots & \vdots\\
+        -1 & \dots & -1    
+    \end{pmatrix}
+\end{pmatrix}\]
+
+\textcolor{red}{\textbf{Podem tenir altres bases Sylvester depenent de la base que triem. El que s'han de cumplir sempre son les dimensions.}}
+
+$E = \{\tilde{\omega}_1, \dots, \tilde{\omega}_N\}$ / Tenim $= \operatorname{Rad}(E) \perp G_+ \perp G_-$. No necessariament $F_- = G_-$ o $F_+ = G_+$ però $\dim F_- =\dim G_-$ o $\dim F_+ = \dim G_+$
+
+\noindent Definició: Si tenim $(E, <,>)$ geometria ortogonal i base Sylvester. 
+
+$(\omega_i, \dots, \omega_{\operatorname{Rad(E)}}, v_{R^+_1}, \dots, v_{R^+_N}, u_{R^-_1}, \dots, u_{R^-_N})$ i $<u_i,u_i> = 0$ és a dir;
+
+\[\boxed{E = \operatorname{Rad}(E) \perp <v_{R^+_1}, \dots, v_{R^+_N}> \perp <v_{R^-_1},\dots, v_{R^-_N}>}\]
+
+Denotem per $R_0, R_+, R_-$ i no depenen de la base de Sylvester \textbf{els valors invariants de Sylvester} que són com coordenades en sistema Sylvester $(R_0, R_+,R_-)$.
+
+\[\begin{cases}
+    R_0 = \dim(\operatorname{Rad}(E))\\
+    R_+ = \dim(<v_{R^+_1}, \dots, v_{R^+_N}>)\\
+    R_+ = \dim(<v_{R^-_1}, \dots, v_{R^-_N}>)
+\end{cases}\]
+
+Si tenim \textit{un espai vectorial} $E$, té $\dim E = N$ i existeix una relació d'isomorfisme amb $(\R^N, <,>)$.
+
+\noindent Fet: Dos geometries ortogonals \textbf{son isomeres si i només si} tenen els \textit{mateixos vectors de Sylvester}.
+
+Donats $(E, <,>), (E', <,>')$, $f: E \rightarrow E'$ amb base $B = \{v_1, \dots, v_N\}$ es té que.
+
+\[M(<,>; B) = M(<,>'; f(B))\]
+\[<v_i, v_i> = <f(v_i), f(v_i)>\]
+
+Si son isomeres \textbf{les bases de Sylvester} $M(<,>; B), M(<,>', f(B))$ \textit{son iguals.}
+
+Observem $(E, <,>) \xrightarrow{C_B} (\R^N, <,>_A)$ podem comprovar lo esmentat anteriorment definint dos $C_{B_i}$ i aplicant dos canvis;
+
+\[(E, <,>) \xrightarrow{C_{B_1}} (\R^N, <,>_{A_1})\]
+\[(E, <,>) \xrightarrow{C_{B_2}} (\R^N, <,>_{A_2})\]
+
+Veiem que ha d'existir $P$ invertible tal que, $P^tA_1P = A_2$ i un altre $P'$, $P'^tA_2P' = A_1$ ($A_1, A_2$ són congruents).
+
+Si tenim E un K espai vectorial, podem definir $Apl(E,K) = \{f: E \rightarrow K\}$, com un \textbf{espai vectorial} de les funcions de E a K lkineals ja que compleixen \textbf{suma tancada i multiplicació per escalar}. 
+
+\subsubsection{Com Trobem P?}
+
+\noindent Definició: $E$ R espai vectorial: Un \textbf{producte escalar} sobre $E$ satisfà $<u,u> = 0 \forall u\in E \neq 0_E$. En que es pot \textbf{mirar com la distància} o la norma del vector en una \textbf{geometria euclidiana.}
+
+\[\abs{\abs{u}} = \sqrt{<u,u>} \geq 0\]
+
+Diem que si $\abs{\abs{u}} = 1$ és unitari.
+
 \section{Tensors}
 \section{Preambul - Encara sense lloc}
 

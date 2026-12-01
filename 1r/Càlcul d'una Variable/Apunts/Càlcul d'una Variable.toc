@@ -39,3 +39,7 @@
 \contentsline {subsection}{\numberline {6.3}Integrals}{34}{subsection.6.3}%
 \contentsline {subsection}{\numberline {6.4}Teorema de Riemman}{35}{subsection.6.4}%
 \contentsline {subsection}{\numberline {6.5}Tècniques d'Integració}{35}{subsection.6.5}%
+\contentsline {subsubsection}{\numberline {6.5.1}Integrals Immediates}{35}{subsubsection.6.5.1}%
+\contentsline {subsubsection}{\numberline {6.5.2}Integrals per Parts}{36}{subsubsection.6.5.2}%
+\contentsline {subsubsection}{\numberline {6.5.3}Integrals Racionals}{36}{subsubsection.6.5.3}%
+\contentsline {subsubsection}{\numberline {6.5.4}Integrals amb Canvi de Variable}{37}{subsubsection.6.5.4}%
