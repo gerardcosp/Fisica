@@ -1631,7 +1631,7 @@ On trobarem $\lambda_i$ i això són els \textbf{autovalors}, per computar els a
 \noindent\textit{"Fet"}: Donat $f: F \rightarrow E$ lineal en $K^N$
 
 \begin{itemize}
-    \item Els \textbf{valors propis} de f corresponen als zeros del polinomi caraccteristic.
+    \item Els \textbf{valors propis} de f corresponen als zeros del polinomi caracteristic.
     \item Si $\mu$ és valor propi de f, els vectors propis que correspoenen del valor propi $\mu$ es compleix que $\boxed{\ker(A - \mu Id) \neq \{0\}}$.
 \end{itemize}
 
@@ -1748,7 +1748,7 @@ Aquesta es pot obtenir com $M(B\xrightarrow{f}B) = M(C \xrightarrow{Id} B)M(B \x
 
  \begin{enumerate}
     \item Fixem una base C de E i calculem $M(C \xrightarrow{f} C)$
-    \item Calculem el \textit{polinomi caraccteristic}
+    \item Calculem el \textit{polinomi caracteristic}
     \item Trobem zeros del polinomi (tantes arrels com dimensions de la matriu)
     \item Per cada $\lambda$ del pas 3 trobem base i dimensió de $\ker(f-\lambda Id) \neq 0$
     \item Trobem $M(B\xrightarrow{f}B)$
@@ -2409,10 +2409,74 @@ Si tenim E un K espai vectorial, podem definir $Apl(E,K) = \{f: E \rightarrow K\
 
 \noindent Definició: $E$ R espai vectorial: Un \textbf{producte escalar} sobre $E$ satisfà $<u,u> = 0 \forall u\in E \neq 0_E$. En que es pot \textbf{mirar com la distància} o la norma del vector en una \textbf{geometria euclidiana.}
 
-\[\abs{\abs{u}} = \sqrt{<u,u>} \geq 0\]
+\[\norm{u} = \sqrt{<u,u>} \geq 0\]
 
-Diem que si $\abs{\abs{u}} = 1$ és unitari.
+Diem que si $\norm{u} = 1$ és unitari.
 
+\noindent Fet: 
+
+\begin{itemize}
+    \item $\norm{u} = 0 \leftrightarrow u= 0_E$
+    \item $\norm{u\cdot v} =  \norm{u} \cdot \norm{v}$
+    \item (Cauchy-Schwatz) $\abs{<u,v>} \leq \norm{u}\cdot \norm{v}$
+    \item (Desigualtat Triangular) $norm{u+v} \leq \norm{u} + \norm{v}$
+    \item $<u,v> = 0 \leftrightarrow \norm{u+v}^2 = \norm{u}^2 + \norm{v}^2$
+\end{itemize}
+
+Donats $v,u \in E \ 0_E$, l'angle $\theta$ entre els dos vectors sempre es pot calcular com.
+
+\[\cos\theta = \frac{<u,v>}{\norm{u}\norm{v}}\]
+
+\subsection{Matrius Ortogonals i Ortomorfismes}
+
+Els ortomorfismes de $(\R^N, <,>_{Id})$ són quells que mantenen \textbf{el producte escalar}:
+\[<f(u), f(v)> = <u,v>\]
+
+Si $f=T_p$ ve donat per una matriu cuadrada i invertible $\exists P$ invertible on:
+
+Llavors \textit{les matrus ortogonals son les que compleixen} $P^tP = PP^t = Id$
+
+\begin{enumerate}
+    \item $P$ és ortogonal
+    \item $P^tP = Id$
+    \item Les columnes de $P$ estan formades per una base \textit{ortonormal} de la euclidiana estandard $(\R^N, <,>_{Id})$
+    
+\end{enumerate}
+
+\begin{proof}
+    Si $<f(u), f(v)> = <u,v>$ vol dir que $u^tP^tPv = u_tv$ llavors s'ha de donar que $P^tP= Id$ llavors $P^{-1}=P^t$
+
+    Llavors:
+    
+    \[\begin{pmatrix}
+        v_N\\
+        \vdots\\
+        v_N
+    \end{pmatrix}
+    \begin{pmatrix}
+        v_1 & \dots& v_N     
+    \end{pmatrix} = 
+    \begin{pmatrix}
+        <v_1,v_1> & \dots & <v_1,v_N>\\
+        \vdots & \ddots & \vdots\\
+        <v_N, v_1> & \dots & <v_N,v_N>
+    \end{pmatrix}\]
+\end{proof}
+
+\subsubsection{Diagonalització Ortogonal} (Només en matrius simètriques)
+
+Tenim una matriu $A \in M_N(\R)$ és diagonalitzable ortogonalment si satisfà alguna de els seguents condicions.
+
+\begin{enumerate}
+    \item Existeix base ortonormal $B$ de $\R^N$ respecte una mètrica euclidiana estandard formada pels VEPS de $A$
+    \item Existeix $P$ ortgonal on $P^{-1}(=P^t)AP = D$ on $D$ és diagonalitzable.
+\end{enumerate}
+
+\noindent Fet:
+
+El polinomi caracteristic d'aquestes formes té l'estructura $P(x) = (x-\lambda_1)^{m_1}(x-\lambda_2)^{m_2}\dots(x-\lambda_N)^{m_N}$
+
+Es calculen com una diagonalització normal $\{\}$ i es té $E\lambda_i, E\lambda_r$ son ortogonals 2 a 2 respecte una base euclidiana. A més tenim que $\dim (T\lambda_i) = m_N$ i per tant $A$ sempre és diagonalitzable a $\R$.
 \section{Tensors}
 \section{Preambul - Encara sense lloc}
 

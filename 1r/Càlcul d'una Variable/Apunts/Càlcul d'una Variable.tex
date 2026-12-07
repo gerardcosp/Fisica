@@ -1935,6 +1935,126 @@ I que donada una funció $f$ tenim un conjunt infinit de primitives que es carac
 
 \subsection{Teorema de Riemman}
 
+Podem veure una integral com \textbf{un càlcul d'arees} i Riemman ho va demostrar així. Donada $f(x)$ continua $[a,b]$ amb discontinuïtats que no tendeixen a infinit en aquest inèrval, podem aproximar l'area amb \textit{una successió}.
+
+Partim la funció en $x_n$ troços $\{a = x_0 < x < x_1 < \dots < x_N =b\}$ en particular anomenem $\pi$ a aquesta sucessió. $[x_{k-1}, x_k] \rightarrow m_k (\text{alçada de la funció})$, de manera que si sumem els $n$ rectangles de la funció ens surten dos sumes.
+
+\noindent \textbf{Suma inferior} ($m_k$ és mínim)
+
+$s(f, \pi) = \sum_{k=1}^{n} m_k[x_k, x_{k-1}]$
+
+\noindent \textbf{Suma superior} ($M_k$ és màxim)
+
+$S(f, \pi) = \sum_{k=1}^{n} M_k[x_k, x_{k-1}]$
+
+Sabem que l'area $A$ esta entre les dos $s<A<S$.
+
+\begin{center}
+    \begin{tikzpicture}[scale=0.9]
+
+    % Eixos
+    \draw[->, thick] (-0.2,0) -- (5.2,0);
+    \draw[->, thick] (0,-0.2) -- (0,3.7);
+
+    % Rectangles: suma inferior (blau) i diferència S - s (vermell)
+    \foreach \k in {1,2,3,4} {
+        \pgfmathsetmacro{\xini}{0.5+(\k-1)}
+        \pgfmathsetmacro{\xfin}{0.5+\k}
+        \pgfmathsetmacro{\mink}{0.6+0.12*\xini*\xini}
+        \pgfmathsetmacro{\maxk}{0.6+0.12*\xfin*\xfin}
+        \fill[pattern=horizontal lines, pattern color=blue!60]
+            (\xini,0) rectangle (\xfin,\mink);
+        \fill[pattern=north east lines, pattern color=red!70]
+            (\xini,\mink) rectangle (\xfin,\maxk);
+        \draw[blue!60] (\xini,0) rectangle (\xfin,\mink);
+        \draw[red!70] (\xini,\mink) rectangle (\xfin,\maxk);
+    }
+
+    % Funció
+    \draw[thick, domain=0.3:4.7, samples=100]
+        plot (\x,{0.6+0.12*\x*\x});
+    \node[above left, font=\scriptsize] at (4.7,3.25) {$f(x)$};
+
+    % m_k i M_k del troç k-èsim (x_{k-1}=2.5, x_k=3.5)
+    \draw[dashed, gray] (0,1.35) -- (2.5,1.35);
+    \draw[dashed, gray] (0,2.07) -- (3.5,2.07);
+    \node[left, font=\scriptsize] at (0,1.35) {$m_k$};
+    \node[left, font=\scriptsize] at (0,2.07) {$M_k$};
+
+    % Punts de la partició
+    \foreach \p in {0.5,1.5,2.5,3.5,4.5} {
+        \fill (\p,0) circle (1.5pt);
+    }
+    \node[below, font=\scriptsize] at (0.5,-0.06) {$a=x_0$};
+    \node[below, font=\scriptsize] at (2.5,-0.06) {$x_{k-1}$};
+    \node[below, font=\scriptsize] at (3.5,-0.06) {$x_k$};
+    \node[below, font=\scriptsize] at (4.5,-0.06) {$b=x_n$};
+
+    % Llegenda
+    \fill[pattern=horizontal lines, pattern color=blue!60] (0.4,3.15) rectangle (0.7,3.4);
+    \draw[blue!60] (0.4,3.15) rectangle (0.7,3.4);
+    \node[right, font=\scriptsize] at (0.75,3.275) {$s(f,\pi)$};
+    \fill[pattern=north east lines, pattern color=red!70] (0.4,2.65) rectangle (0.7,2.9);
+    \draw[red!70] (0.4,2.65) rectangle (0.7,2.9);
+    \node[right, font=\scriptsize] at (0.75,2.775) {$S(f,\pi)-s(f,\pi)$};
+
+
+    \end{tikzpicture}
+    \hspace{0.8cm}
+    \begin{tikzpicture}[scale=0.9]
+
+    % Eixos
+    \draw[->, thick] (-0.2,0) -- (5.2,0);
+    \draw[->, thick] (0,-0.2) -- (0,3.7);
+
+    % Rectangles de la partició més fina
+    \foreach \k in {1,...,8} {
+        \pgfmathsetmacro{\xini}{0.5+(\k-1)*0.5}
+        \pgfmathsetmacro{\xfin}{0.5+\k*0.5}
+        \pgfmathsetmacro{\mink}{0.6+0.12*\xini*\xini}
+        \pgfmathsetmacro{\maxk}{0.6+0.12*\xfin*\xfin}
+        \fill[pattern=horizontal lines, pattern color=blue!60]
+            (\xini,0) rectangle (\xfin,\mink);
+        \fill[pattern=north east lines, pattern color=red!70]
+            (\xini,\mink) rectangle (\xfin,\maxk);
+        \draw[blue!60] (\xini,0) rectangle (\xfin,\mink);
+        \draw[red!70] (\xini,\mink) rectangle (\xfin,\maxk);
+    }
+
+    % Funció
+    \draw[thick, domain=0.3:4.7, samples=100]
+        plot (\x,{0.6+0.12*\x*\x});
+    \node[above left, font=\scriptsize] at (4.7,3.25) {$f(x)$};
+
+    % Extrems
+    \fill (0.5,0) circle (1.5pt);
+    \fill (4.5,0) circle (1.5pt);
+    \node[below, font=\scriptsize] at (0.5,-0.06) {$a$};
+    \node[below, font=\scriptsize] at (4.5,-0.06) {$b$};
+
+
+    \end{tikzpicture}
+\end{center}
+
+\noindent Propietats:
+
+\begin{enumerate}
+    \item $S(f, \pi) \geq s(f, \pi)$
+    \item Diem que $\pi'$ és més precisa quan afegim més $x_i$ troços (més prims)
+    \item Si volem aproximar més l'area podem fer que $S(f, \pi) - s(f, \pi) < \varepsilon$ sigui tan petit com volem ($\varepsilon$). De manera que es dona;
+    
+    \[S(f, \pi) - s(f, \pi) = \sum_{k=1}^{n} (x_{k-1} - x_k) (M_k - m_k)\]
+
+    Aquest últim terme al reduïr l'intèrval també pot ser tan petit com volem $\varepsilon'$ i per tant $x_k-x_{k-1}< \delta$ també es fa tan petit com volem de manera que per tots els nombres es dona que podme extreure $\varepsilon$ i $\varepsilon' (b-a) = \varepsilon$.
+
+    \[\varepsilon ' = \frac{\varepsilon}{(b-a)}\]
+\end{enumerate}
+
+\noindent $\rightarrow$ Si $f$ té un nombre finit de discontinuïtats (no infinites) és integrable 
+\noindent $\rightarrow$ Si $f$ fitada en $[a,b]$ és integrable si i només si les discontinuïtats de $f$ formen un conjunt de mida $0$.
+
+\[\boxed{\text{Existeix integral si } s(f,\pi) \text{ i } S(f,\pi) \text{ s'aproximen les dos al mateix valor al fer } x_i \text{ més precissos.}}\]
+
 \subsection{Tècniques d'Integració}
 
 Pròximament hi ha explicades \textbf{les tècniques d'integració que hauriem de saber} normalment s'haurà d'aplicar només una però més d'un cop algunes conjuntes. \textit{El nostre objectiu és reduïr-ho al màxim perqe sembli immediata.}
@@ -2046,5 +2166,4 @@ Aquesta és una \textbf{tècnica complexe} que justifica la transformació d'una
         \int \frac{1}{(1+x^2)^2}\,dx = \frac{1}{2}\left(\arctan x + \frac{x}{1+x^2}\right) + C.
     \]
 \end{examplebox}
-
 \end{document}

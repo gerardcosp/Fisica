@@ -40,5 +40,18 @@
 \contentsline {section}{\numberline {4}Enllaç Metàlic}{36}{section.4}%
 \contentsline {subsection}{\numberline {4.1}Teoria de Bandes}{37}{subsection.4.1}%
 \contentsline {subsubsection}{\numberline {4.1.1}SemiConductors}{38}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.2}Cel·la Cúbica Hexagonal}{42}{subsubsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.3}Cel·la Cúbica Compacte}{42}{subsubsection.4.1.3}%
 \contentsline {section}{\numberline {5}Enllaç Iònic}{42}{section.5}%
-\contentsline {section}{\numberline {6}Cinètica i Equilibri}{42}{section.6}%
+\contentsline {subsection}{\numberline {5.1}Xarxes Importants}{45}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {5.1.1}Clorur de sodi (NaCl)}{45}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.2}Blenda de zinc o esfalerita (ZnS)}{45}{subsubsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {5.1.3}Clorur de cesi (CsCl)}{45}{subsubsection.5.1.3}%
+\contentsline {subsubsection}{\numberline {5.1.4}Fluorita (CaF$_2$)}{46}{subsubsection.5.1.4}%
+\contentsline {subsubsection}{\numberline {5.1.5}Rútil (TiO$_2$)}{46}{subsubsection.5.1.5}%
+\contentsline {subsubsection}{\numberline {5.1.6}Wurtzita (ZnS)}{46}{subsubsection.5.1.6}%
+\contentsline {subsubsection}{\numberline {5.1.7}Perovskita (CaTiO$_3$)}{47}{subsubsection.5.1.7}%
+\contentsline {subsubsection}{\numberline {5.1.8}Espinel·la (MgAl$_2$O$_4$)}{47}{subsubsection.5.1.8}%
+\contentsline {subsubsection}{\numberline {5.1.9}Resum de les xarxes}{47}{subsubsection.5.1.9}%
+\contentsline {subsection}{\numberline {5.2}Energia Reticular}{48}{subsection.5.2}%
+\contentsline {section}{\numberline {6}Cinètica i Equilibri}{48}{section.6}%

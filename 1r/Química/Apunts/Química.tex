@@ -62,6 +62,7 @@
 \usepackage{graphicx}
 \usepackage{wrapfig}
 \usepackage{tikz}
+\tikzset{cel/.style={x={(2.2cm,0cm)}, y={(0cm,2.2cm)}, z={(1cm,0.7cm)}}}
 \usepackage{pgfplots}
 
 \pgfplotsset{compat=1.18}
@@ -1782,9 +1783,9 @@ Existeixen molts tipus de forma de cèl·les elementals;
 Una cèl·la cúbica (o Sistema cristal·li cúbic), pot tenir diverses \textbf{formes d'estructuració.}
 
 \begin{itemize}
-    \item P. \textbf{Primitiva o Simple} [8 vuitens d'àtom = 1 àtom]
-    \item I. \textbf{Isomeria o Cùbica centrada en el cos} [1 àtom i 8 vuitenes d'àtom = 2 àtoms]
-    \item F. \textbf{Cúbica centrada en les cares} [6 meitats d'àtom i 8 vuitenes d'àtom = 4 àtoms]
+    \item P. \textbf{Primitiva o Simple} [8 vuitens d'àtom = 1 àtom] [$a = 2r$]
+    \item I. \textbf{Isomeria o Cùbica centrada en el cos} [1 àtom i 8 vuitenes d'àtom = 2 àtoms][$4r = \sqrt{3}a$]
+    \item F. \textbf{Cúbica centrada en les cares} [6 meitats d'àtom i 8 vuitenes d'àtom = 4 àtoms][$a = \sqrt{8}r$]
 \end{itemize}
 
 \begin{center}
@@ -1818,9 +1819,440 @@ Les primeres dos capes s'estructuren igual però la tercera oit ser;
     \includegraphics[width = 0.3\textwidth]{EstructuracioCapaA.png }
 \end{center}
 
+\subsubsection{Cel·la Cúbica Hexagonal}
 
+La cèl·la cubica hexagonal esta formada per una capa de $ABABAB$ amb forats tetraèdrics i octaèdrics. Com que aquest té \textbf{6 àtoms per cèl·la} podem calcular la relació \textit{àtom espai} per optimitzar-lo al màxim.
+
+%Dibuix
+
+\subsubsection{Cel·la Cúbica Compacte}
+
+En aquest cas la cèl·la cubica compacte només té \textbf{4 àtoms} però també té forats tetraèdrics i octaèdrics, però ara té la forma $ABABABA$
 
 \section{Enllaç Iònic}
+
+Aquest enllaç esta format per àtoms carregats (\textit{anomenats ions}) s'ha de cumplr (perque hi hagi una força d'atracció) que $q_1\cdot q_2 <0$ és a dir un ha de ser catió ($+$) i l'altre aniò ($-$). La seva base física és la llei de Coloumb;
+
+\[\vec{F} = k\frac{q_1q_2}{r^3}\vec{r}\]
+
+\[2Na + Cl_2 \rightarrow 2Na^+ + 2Cl^- \rightarrow 2NaCl\]
+
+Aquests formen;
+
+\begin{itemize}
+    \item Xarxa ionica
+    \item Soluble en aigua (Les molecules $H_2O$ separen l'estructura)
+    \item Febles i simples
+    \item Electrons localitzat
+    \item Enllaç no direccional
+\end{itemize}
+
+Un enllaç ionic ha de cumplir aquests 3 proposits.
+
+\begin{itemize}
+    \item Cada ió té el màxim nombre possible d'ions de càrrega oposada al seu voltant (nombre de coordinació màxim).
+
+    \item Els ions de càrrega oposada es troben tan a prop com sigui possible, mentre que els de la mateixa càrrega es mantenen tan separats com sigui possible.
+
+    \item La proporció entre cations i anions respecta l'estequiometria del sòlid.
+\end{itemize}
+
+\textbf{Estructura:} La majoria de sòlids iònics es formen a partir d'un empaquetament compacte d'anions, mentre que els cations, generalment més petits, ocupen els forats que queden entre ells (\textcolor{red}{\textbf{Si els cations no ocupen tot l'espai podem dir que no és estable.}}).
+
+La densitat d'una molècula és definida per l'equació;
+
+\[\rho = \frac{n_CA_C + n_AA_A}{NV}\]
+
+\begin{itemize}
+    \item $n_C$: nombre de cations per cel·la unitat.
+    \item $A_C$: pes atòmic del catió.
+    \item $n_A$: nombre d'anions per cel·la unitat.
+    \item $A_A$: pes atòmic de l'anió.
+    \item $V$: volum de la cel·la unitat.
+    \item $N_A$: nombre d'Avogadro.
+\end{itemize}
+
+Obviament l'estructura de les molecules depèn de \textbf{els radis ionics (com més gran més distància), l'estaquiometria.}
+
+\noindent Quan estudiem una estructura \textit{de xarxa ionica} pot tenir més o menys àtoms però l'únic requisit que ha de tenir perque sigui estable és;
+
+\[\boxed{\text{El catió ha d'ocupar tot l'espai entre els àtoms.}}\]
+
+- Si és massa petit, les forçes de repulsió són més grans
+
+- Si l'àtom és 1:X, els àtoms fan més força de repulsió entre ells com major és la X 
+
+\begin{tcolorbox}[
+    colback=white,
+    colframe=black,
+    coltext=black,
+    boxrule=1pt,
+    arc=0pt
+]
+    \textbf{Relació Entre Els Radis}
+
+    \medskip
+
+La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val $a\sqrt{2}$ i la del cos $a\sqrt{3}$, i en totes dues hi caben $r+2r+r=4r$.
+    \medskip
+
+    \begin{center}
+    \small
+    \renewcommand{\arraystretch}{1.6}
+    \begin{tabular}{l l l}
+        \textbf{Cel·la} & \textbf{Es toquen a...} & \textbf{Relació} \\
+        \hline
+        Simple (sc) & l'aresta & $a = 2r$ \\
+        Centrada en les cares (fcc) & la diagonal de la cara & $a\sqrt{2} = 4r \;\Rightarrow\; a = 2\sqrt{2}\,r$ \\
+        Centrada en el cos (bcc) & la diagonal del cos & $a\sqrt{3} = 4r \;\Rightarrow\; a = \dfrac{4r}{\sqrt{3}}$ \\
+    \end{tabular}
+    \end{center}
+
+    \medskip
+
+\textbf{En una xarxa iònica} els anions formen l'empaquetament i el catió ocupa un forat. El límit de $r_+/r_-$ surt de combinar el contacte catió--anió amb el contacte anió--anió.
+    \begin{itemize}
+        \item \textbf{NaCl} (anions en fcc, catió al forat octaèdric): catió--anió a l'aresta, $a = 2(r_+ + r_-)$; anions en contacte a la diagonal de la cara, $a\sqrt{2} = 4r_-$. Combinant-ho:
+        \[2\sqrt{2}\,(r_+ + r_-) = 4r_- \;\Rightarrow\; \frac{r_+}{r_-} = \sqrt{2} - 1 \approx 0.414\]
+
+        \item \textbf{CsCl} (anions en cúbica simple, catió al centre): catió--anió a la diagonal del cos, $a\sqrt{3} = 2(r_+ + r_-)$; anions en contacte a l'aresta, $a = 2r_-$. Combinant-ho:
+        \[2\sqrt{3}\,r_- = 2(r_+ + r_-) \;\Rightarrow\; \frac{r_+}{r_-} = \sqrt{3} - 1 \approx 0.732\]
+
+        \item \textbf{ZnS blenda} (anions en fcc, catió al forat tetraèdric): catió--anió a $1/4$ de la diagonal del cos, $\frac{\sqrt{3}}{4}\,a = r_+ + r_-$; anions en contacte a la diagonal de la cara, $a\sqrt{2} = 4r_-$. Combinant-ho:
+        \[\frac{r_+}{r_-} = \frac{\sqrt{6}}{2} - 1 \approx 0.225\]
+    \end{itemize}
+
+\end{tcolorbox}
+
+\subsection{Xarxes Importants}
+
+\begingroup
+\setlist[itemize]{nosep, leftmargin=1.3em}
+
+\newcommand{\cubTikz}{%
+    \draw[dashed, gray] (0,0,0) -- (0,0,1) -- (1,0,1);
+    \draw[dashed, gray] (0,0,1) -- (0,1,1);
+    \draw (0,0,0) -- (1,0,0) -- (1,1,0) -- (0,1,0) -- cycle;
+    \draw (0,1,0) -- (0,1,1) -- (1,1,1) -- (1,1,0);
+    \draw (1,0,0) -- (1,0,1) -- (1,1,1);
+}
+\newcommand{\atomsTikz}[3]{%
+    \foreach \ax/\ay/\az in {#1} {\shade[ball color=#3] (\ax,\ay,\az) circle (#2);}
+}
+\newcommand{\anTikz}[1]{\atomsTikz{#1}{0.26cm}{green!60!black}}
+\newcommand{\catTikz}[1]{\atomsTikz{#1}{0.15cm}{violet}}
+
+\begin{tcolorbox}[
+    colback=white,
+    colframe=black,
+    coltext=black,
+    boxrule=1pt,
+    arc=0pt
+]
+    \textbf{Forats en un empaquetament}
+
+    \medskip
+
+    Si $N$ anions formen un empaquetament compacte (fcc o hcp), deixen $N$ forats octaèdrics (Oh, N.C. 6) i $2N$ forats tetraèdrics (Td, N.C. 4). En una cúbica simple (no compacta), cada anió deixa $1$ forat cúbic (N.C. 8). Els cations ocupen tots els forats d'un tipus o una fracció.
+\end{tcolorbox}
+
+% ---------------------------------------------------------------
+\subsubsection{Clorur de sodi (NaCl)}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+\centering
+\begin{tikzpicture}[cel]
+    \cubTikz
+    \anTikz{0/0/1, 1/0/1, 0/1/1, 1/1/1, 0.5/0.5/1}
+    \catTikz{0.5/0/1, 0.5/1/1, 0/0.5/1, 1/0.5/1}
+    \anTikz{0.5/0/0.5, 0.5/1/0.5, 0/0.5/0.5, 1/0.5/0.5}
+    \catTikz{0/0/0.5, 1/0/0.5, 0/1/0.5, 1/1/0.5, 0.5/0.5/0.5}
+    \anTikz{0/0/0, 1/0/0, 0/1/0, 1/1/0, 0.5/0.5/0}
+    \catTikz{0.5/0/0, 0.5/1/0, 0/0.5/0, 1/0.5/0}
+    \node[below=11pt, font=\scriptsize] at (0.5,0,0) {\textcolor{green!60!black}{$\bullet$} Cl$^-$\quad\textcolor{violet}{$\bullet$} Na$^+$};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.60\textwidth}
+\small
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:1$ \quad \textbf{N.C.:} (6,6)
+    \item \textbf{Empaquetament:} els Cl$^-$ formen un fcc (cúbic compacte): $4$ Cl$^-$ per cel·la.
+    \item \textbf{Forats:} 4 octaèdrics i 8 tetraèdrics. Els Na$^+$ ocupen \textbf{tots els octaèdrics} ($12\cdot\frac14+1=4$ Na$^+$) i cap tetraèdric.
+    \item $r_+/r_-=102/181=0.564$ (interval octaèdric $0.414$--$0.732$).
+    \item \textbf{Exemples:} NaCl, LiCl, KBr, RbI, AgCl, MgO, CaO, FeO, NiO.
+\end{itemize}
+\end{minipage}
+
+% ---------------------------------------------------------------
+\subsubsection{Blenda de zinc o esfalerita (ZnS)}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+\centering
+\begin{tikzpicture}[cel]
+    \cubTikz
+    \foreach \zx/\zy/\zz in {0.25/0.25/0.25, 0.75/0.75/0.25, 0.75/0.25/0.75, 0.25/0.75/0.75} {
+        \foreach \sx/\sy/\sz in {-1/-1/-1, 1/1/-1, 1/-1/1, -1/1/1} {
+            \draw[gray] (\zx,\zy,\zz) -- ({\zx+0.25*(\sx)},{\zy+0.25*(\sy)},{\zz+0.25*(\sz)});
+        }
+    }
+    \anTikz{0/0/1, 1/0/1, 0/1/1, 1/1/1, 0.5/0.5/1}
+    \catTikz{0.75/0.25/0.75, 0.25/0.75/0.75}
+    \anTikz{0.5/0/0.5, 0.5/1/0.5, 0/0.5/0.5, 1/0.5/0.5}
+    \catTikz{0.25/0.25/0.25, 0.75/0.75/0.25}
+    \anTikz{0/0/0, 1/0/0, 0/1/0, 1/1/0, 0.5/0.5/0}
+    \node[below=11pt, font=\scriptsize] at (0.5,0,0) {\textcolor{green!60!black}{$\bullet$} S$^{2-}$\quad\textcolor{violet}{$\bullet$} Zn$^{2+}$};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.60\textwidth}
+\small
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:1$ \quad \textbf{N.C.:} (4,4)
+    \item \textbf{Empaquetament:} els S$^{2-}$ formen un fcc: $4$ S$^{2-}$ per cel·la.
+    \item \textbf{Forats:} 4 octaèdrics i 8 tetraèdrics. Els Zn$^{2+}$ ocupen \textbf{la meitat dels tetraèdrics} (4 de 8, tots a l'interior: $4$ Zn$^{2+}$) i cap octaèdric.
+    \item $r_+/r_-=74/184=0.402$ (interval tetraèdric $0.225$--$0.414$).
+    \item \textbf{Exemples:} ZnS, CuCl, CdS, HgS, GaP, InAs.
+\end{itemize}
+\end{minipage}
+
+% ---------------------------------------------------------------
+\subsubsection{Clorur de cesi (CsCl)}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+\centering
+\begin{tikzpicture}[cel]
+    \cubTikz
+    \foreach \ax/\ay/\az in {0/0/0, 1/0/0, 0/1/0, 1/1/0, 0/0/1, 1/0/1, 0/1/1, 1/1/1} {
+        \draw[gray] (0.5,0.5,0.5) -- (\ax,\ay,\az);
+    }
+    \anTikz{0/0/1, 1/0/1, 0/1/1, 1/1/1}
+    \atomsTikz{0.5/0.5/0.5}{0.24cm}{violet}
+    \anTikz{0/0/0, 1/0/0, 0/1/0, 1/1/0}
+    \node[below=11pt, font=\scriptsize] at (0.5,0,0) {\textcolor{green!60!black}{$\bullet$} Cl$^-$\quad\textcolor{violet}{$\bullet$} Cs$^+$};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.60\textwidth}
+\small
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:1$ \quad \textbf{N.C.:} (8,8)
+    \item \textbf{Empaquetament:} els Cl$^-$ formen una cúbica simple (\emph{no} compacta): $1$ Cl$^-$ per cel·la.
+    \item \textbf{Forats:} el forat que deixen els anions és \textbf{cúbic} (1 per anió) i el Cs$^+$ l'ocupa: $1$ Cs$^+$ per cel·la.
+    \item $r_+/r_-=170/181=0.939$ (interval cúbic $0.732$--$1.0$).
+    \item \textbf{No és bcc:} el vèrtex i el centre són ions diferents (intercanviar-los dóna la mateixa estructura).
+    \item \textbf{Exemples:} CsCl, CaS, TlSb, CsCN.
+\end{itemize}
+\end{minipage}
+
+% ---------------------------------------------------------------
+\subsubsection{Fluorita (CaF$_2$)}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+\centering
+\begin{tikzpicture}[cel]
+    \cubTikz
+    \catTikz{0/0/1, 1/0/1, 0/1/1, 1/1/1, 0.5/0.5/1}
+    \atomsTikz{0.25/0.25/0.75, 0.75/0.25/0.75, 0.25/0.75/0.75, 0.75/0.75/0.75}{0.2cm}{green!60!black}
+    \catTikz{0.5/0/0.5, 0.5/1/0.5, 0/0.5/0.5, 1/0.5/0.5}
+    \atomsTikz{0.25/0.25/0.25, 0.75/0.25/0.25, 0.25/0.75/0.25, 0.75/0.75/0.25}{0.2cm}{green!60!black}
+    \catTikz{0/0/0, 1/0/0, 0/1/0, 1/1/0, 0.5/0.5/0}
+    \node[below=11pt, font=\scriptsize] at (0.5,0,0) {\textcolor{violet}{$\bullet$} Ca$^{2+}$\quad\textcolor{green!60!black}{$\bullet$} F$^-$};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.60\textwidth}
+\small
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:2$ \quad \textbf{N.C.:} (8,4) (Ca$^{2+}$ 8, F$^-$ 4)
+    \item \textbf{Empaquetament:} els Ca$^{2+}$ formen un fcc: $4$ Ca$^{2+}$ per cel·la.
+    \item \textbf{Forats:} 4 octaèdrics i 8 tetraèdrics. Els F$^-$ ocupen \textbf{tots els tetraèdrics}: $8$ F$^-$ per cel·la.
+    \item \textbf{Visió equivalent} (diapositives): els F$^-$ formen una cúbica simple i els Ca$^{2+}$ ocupen la meitat dels forats cúbics (4 de 8).
+    \item $r_+/r_-=100/133=0.75$ (interval cúbic).
+    \item \textbf{Antifluorita:} cations i anions intercanviats (O$^{2-}$ en fcc i Li$^+$ en tots els Td), N.C. (4,8): Li$_2$O, K$_2$O, Na$_2$S, K$_2$S.
+    \item \textbf{Exemples:} CaF$_2$, UO$_2$, BaCl$_2$, PbO$_2$.
+\end{itemize}
+\end{minipage}
+
+% ---------------------------------------------------------------
+\subsubsection{Rútil (TiO$_2$)}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+\centering
+\begin{tikzpicture}[cel, y={(0cm,1.5cm)}]
+    \cubTikz
+    \foreach \ax/\ay/\az in {0.8/0.5/0.2, 0.2/0.5/0.8, 0.3/0/0.3, 0.7/0/0.7, 0.3/1/0.3, 0.7/1/0.7} {
+        \draw[gray] (0.5,0.5,0.5) -- (\ax,\ay,\az);
+    }
+    \atomsTikz{0/0/1, 1/0/1, 0/1/1, 1/1/1}{0.17cm}{gray}
+    \atomsTikz{0.2/0.5/0.8, 0.7/0/0.7, 0.7/1/0.7}{0.2cm}{red!70}
+    \atomsTikz{0.5/0.5/0.5}{0.17cm}{gray}
+    \atomsTikz{0.3/0/0.3, 0.3/1/0.3, 0.8/0.5/0.2}{0.2cm}{red!70}
+    \atomsTikz{0/0/0, 1/0/0, 0/1/0, 1/1/0}{0.17cm}{gray}
+    \node[below=11pt, font=\scriptsize] at (0.5,0,0) {\textcolor{gray}{$\bullet$} Ti$^{4+}$\quad\textcolor{red!70}{$\bullet$} O$^{2-}$};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.60\textwidth}
+\small
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:2$ \quad \textbf{N.C.:} (6,3) (Ti$^{4+}$ 6, O$^{2-}$ 3)
+    \item \textbf{Empaquetament:} els O$^{2-}$ formen un hcp (hexagonal compacte): $4\cdot\frac12+2=4$ O$^{2-}$ per cel·la.
+    \item \textbf{Forats:} 4 octaèdrics i 8 tetraèdrics. Els Ti$^{4+}$ ocupen \textbf{la meitat dels octaèdrics}: $8\cdot\frac18+1=2$ Ti$^{4+}$.
+    \item $r_+/r_-=61/140=0.436$ (interval octaèdric).
+    \item La cel·la és tetragonal ($a=b\neq c$), per això el dibuix no és un cub.
+    \item \textbf{Exemples:} TiO$_2$, MnO$_2$, SnO$_2$, WO$_2$, MgF$_2$, NiF$_2$.
+\end{itemize}
+\end{minipage}
+
+% ---------------------------------------------------------------
+\subsubsection{Wurtzita (ZnS)}
+
+\noindent
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:1$ \quad \textbf{N.C.:} (4,4)
+    \item \textbf{Empaquetament:} els S$^{2-}$ formen un hcp: $12\cdot\frac16+3+2\cdot\frac12=6$ S$^{2-}$ per cel·la hexagonal.
+    \item \textbf{Forats:} 6 octaèdrics i 12 tetraèdrics. Els Zn$^{2+}$ ocupen \textbf{la meitat dels tetraèdrics}: $6\cdot\frac13+4=6$ Zn$^{2+}$.
+    \item És un \textbf{polimorf} del ZnS: mateixa estequiometria, N.C. i forats ocupats que la blenda. Només canvia l'empaquetament: blenda = fcc (capes ABC), wurtzita = hcp (capes AB).
+    \item \textbf{Exemples:} ZnS, ZnO, BeO, MnS, AgI, AlN, SiC, NH$_4$F.
+\end{itemize}
+
+% ---------------------------------------------------------------
+\subsubsection{Perovskita (CaTiO$_3$)}
+
+\noindent
+\begin{minipage}[c]{0.36\textwidth}
+\centering
+\begin{tikzpicture}[cel]
+    \cubTikz
+    \atomsTikz{0/0/1, 1/0/1, 0/1/1, 1/1/1}{0.14cm}{gray}
+    \atomsTikz{0.5/0/1, 0.5/1/1, 0/0.5/1, 1/0.5/1}{0.2cm}{red!70}
+    \atomsTikz{0/0/0.5, 1/0/0.5, 0/1/0.5, 1/1/0.5}{0.2cm}{red!70}
+    \atomsTikz{0.5/0.5/0.5}{0.24cm}{orange}
+    \atomsTikz{0/0/0, 1/0/0, 0/1/0, 1/1/0}{0.14cm}{gray}
+    \atomsTikz{0.5/0/0, 0.5/1/0, 0/0.5/0, 1/0.5/0}{0.2cm}{red!70}
+    \node[below=11pt, font=\scriptsize] at (0.5,0,0) {\textcolor{orange}{$\bullet$} Ca$^{2+}$ \textcolor{gray}{$\bullet$} Ti$^{4+}$ \textcolor{red!70}{$\bullet$} O$^{2-}$};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.60\textwidth}
+\small
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:1:3$ (A$^{\mathrm{II}}$B$^{\mathrm{IV}}$X$_3$), cel·la cúbica (pot estar distorsionada).
+    \item \textbf{N.C.:} Ca$^{2+}$ (A) $=12$, Ti$^{4+}$ (B) $=6$, O$^{2-}$ $=2$ (els 2 Ti$^{4+}$ veïns; si hi comptes els 4 Ca$^{2+}$ veïns en surten 6).
+    \item \textbf{Àtoms per cel·la:} $1$ Ca$^{2+}$ (centre), $8\cdot\frac18=1$ Ti$^{4+}$ (vèrtexs), $12\cdot\frac14=3$ O$^{2-}$ (arestes).
+    \item \textbf{Forats:} Ca$^{2+}$ i O$^{2-}$ junts formen un empaquetament cúbic compacte (CaO$_3$) i el Ti$^{4+}$ ocupa \textbf{1 de cada 4 forats octaèdrics} (els envoltats només d'O$^{2-}$), que és el centre d'un octàedre TiO$_6$. Equival a posar el Ca als vèrtexs i el Ti al centre.
+    \item \textbf{Exemples:} CaTiO$_3$, SrTiO$_3$, PbZrO$_3$, LaFeO$_3$, KMnF$_3$.
+\end{itemize}
+\end{minipage}
+
+% ---------------------------------------------------------------
+\subsubsection{Espinel·la (MgAl$_2$O$_4$)}
+
+\noindent
+\begin{itemize}
+    \item \textbf{Estequiometria:} $1:2:4$ (A$^{\mathrm{II}}$B$_2^{\mathrm{III}}$O$_4$) \quad \textbf{N.C.:} Mg$^{2+}$ (A) $=4$, Al$^{3+}$ (B) $=6$.
+    \item \textbf{Empaquetament:} els O$^{2-}$ formen un fcc: $32$ O$^{2-}$ per cel·la.
+    \item \textbf{Forats:} 32 octaèdrics i 64 tetraèdrics. Els cations A (Mg$^{2+}$) ocupen \textbf{$1/8$ dels tetraèdrics} (8 de 64) i els B (Al$^{3+}$) \textbf{la meitat dels octaèdrics} (16 de 32).
+    \item \textbf{Àtoms per cel·la:} $8$ Mg$^{2+}$ + $16$ Al$^{3+}$ + $32$ O$^{2-}$, és a dir, $8$ unitats de fórmula.
+    \item \textbf{Exemples:} MgAl$_2$O$_4$, ZnFe$_2$O$_4$, ZnCr$_2$S$_4$.
+\end{itemize}
+
+% ---------------------------------------------------------------
+\subsubsection{Resum de les xarxes}
+
+\begin{center}
+\footnotesize
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{l c c l l}
+    \textbf{Estructura} & \textbf{Estequiom.} & \textbf{N.C.} & \textbf{Empaquetament} & \textbf{Forats ocupats} \\
+    \hline
+    NaCl & $1:1$ & 6:6 & fcc (anions) & tots els Oh \\
+    Blenda (ZnS) & $1:1$ & 4:4 & fcc (anions) & $\frac12$ dels Td \\
+    CsCl & $1:1$ & 8:8 & cúbica simple & el forat cúbic \\
+    Fluorita (CaF$_2$) & $1:2$ & 8:4 & fcc (Ca$^{2+}$) & tots els Td (F$^-$) \\
+    Rútil (TiO$_2$) & $1:2$ & 6:3 & hcp (anions) & $\frac12$ dels Oh \\
+    Wurtzita (ZnS) & $1:1$ & 4:4 & hcp (anions) & $\frac12$ dels Td \\
+    Perovskita & $1:1:3$ & 12:6:2 & fcc (Ca + O) & $\frac14$ dels Oh (Ti) \\
+    Espinel·la & $1:2:4$ & 4:6 & fcc (anions) & $\frac18$ Td (A), $\frac12$ Oh (B) \\
+\end{tabular}
+\end{center}
+\endgroup
+
+\subsection{Energia Reticular}
+
+Si l'anió \textit{pren els electrons} i el catió \textit{els deixa anar} en teoria hauria de ser exotèrmica $\Delta H < 0$ peró realment és endotermica $\Delta G = \Delta H >0$. Llavors explorem l'energia de formació fent \textbf{el cicle de Born Haber} que és un altre camí per obtenir la sal i com que són energies són equivalents.
+
+%Cicle de Born Haber
+
+Llavors podem saber que;
+
+\[\Delta H_{\text{formació}} = E_{\text{sublimació}} + E_{\text{ionització}} + \frac{1}{2}E_{\text{enllaç}} - AE + E_{\text{reticular}}\]
+
+\begin{center}
+\scalebox{0.7}{
+\begin{tikzpicture}[>=stealth]
+
+    % Nivells d'energia
+    \draw[thick] (0,0)       -- (2.4,0);       % Na(s) + 1/2 Cl2(g)
+    \draw[thick] (0,0.856)   -- (2.4,0.856);   % Na(g) + 1/2 Cl2(g)
+    \draw[thick] (0,1.832)   -- (2.4,1.832);   % Na(g) + Cl(g)
+    \draw[thick] (0,5.8)     -- (7.8,5.8);     % Na+(g) + Cl(g) + e-
+    \draw[thick] (4.6,3.008) -- (8.4,3.008);   % Na+(g) + Cl-(g)
+    \draw[thick] (0,-3.288)  -- (8.4,-3.288);  % NaCl(s)
+
+    % Etiquetes dels nivells
+    \node[left,  font=\small] at (-0.1,0)     {Na(s) $+\,\frac{1}{2}$Cl$_2$(g)};
+    \node[left,  font=\small] at (-0.1,0.856) {Na(g) $+\,\frac{1}{2}$Cl$_2$(g)};
+    \node[left,  font=\small] at (-0.1,1.832) {Na(g) $+$ Cl(g)};
+    \node[above, font=\small] at (3.9,5.8)    {Na$^+$(g) $+$ Cl(g) $+$ e$^-$};
+    \node[above right, font=\small] at (5.8,3.05) {Na$^+$(g)$+$Cl$^-$(g)};
+    \node[below, font=\small] at (4.2,-3.288) {NaCl(s)};
+
+    % Fletxes (vermell = s'absorbeix energia, blau = s'allibera)
+    \draw[->, thick, red!70!black]  (2.0,0)     -- (2.0,0.856);
+    \draw[->, thick, red!70!black]  (2.0,0.856) -- (2.0,1.832);
+    \draw[->, thick, red!70!black]  (2.0,1.832) -- (2.0,5.8);
+    \draw[->, thick, blue!60!black] (5.6,5.8)   -- (5.6,3.008);
+    \draw[->, thick, blue!60!black] (8.0,3.008) -- (8.0,-3.288);
+    \draw[->, very thick, green!50!black] (1.0,0) -- (1.0,-3.288);
+
+    % Valors de cada pas
+    \node[right, font=\scriptsize, text=red!70!black, align=left] at (2.55,0.43)
+        {$E_{\text{sublimació}}$\\$=+107$};
+    \node[right, font=\scriptsize, text=red!70!black, align=left] at (2.55,1.34)
+        {$\frac{1}{2}E_{\text{enllaç}}$\\$=+122$};
+    \node[right, font=\scriptsize, text=red!70!black, align=left] at (2.55,3.8)
+        {$E_{\text{ionització}}$\\$=+496$};
+    \node[right, font=\scriptsize, text=blue!60!black, align=left] at (5.7,4.4)
+        {$-AE$\\$=-349$};
+    \node[left, font=\scriptsize, text=blue!60!black, align=right] at (7.9,-0.1)
+        {$E_{\text{reticular}}$\\$=-787$};
+    \node[right, font=\scriptsize, text=green!50!black, align=left] at (1.1,-1.65)
+        {$\Delta H_{\text{formació}}$\\$=-411$};
+
+    % Eix d'energia
+    \draw[->, thick] (-3.9,-3.4) -- (-3.9,6.4);
+    \node[rotate=90, font=\small] at (-4.25,1.5) {Energia};
+
+\end{tikzpicture}
+}
+\end{center}
+
+\textcolor{red}{\textbf{Recordar que AE és negativa per tant sempre va -AE.}}
+
+Li diem \textbf{energia neta} a la del enllaç aquella formada per la suma de \textit{l'energia de Coloumb} i \textit{les energies de repulsió}.
+
+$E_N = E_{Coul} + E_R = \frac{q_1q_2}{4\pi\varepsilon_0 r} + \frac{B}{r^n}$ On B és el nombre d'àtoms veïns i n el coeficient de born que es pot calcular (sol prendre valors d'entre 7-12).
+
+Llavors finalment podem definir l'energia reticular $U$ com;
+
+\[ U = \frac{ANZ^+Z^-e^2}{4\pi\varepsilon_0 r}[1-\frac{1}{n}]\] 
 
 \section{Cinètica i Equilibri}
 
