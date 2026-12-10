@@ -7,7 +7,7 @@
 % COLORS
 %-------------------------------------------------
 
-\usepackage{xcolor}
+\usepackage[dvipsnames,svgnames,x11names]{xcolor}
 
 \colorlet{cB}{blue!70!black}    % blue   : position, velocity, main curve
 \colorlet{cR}{red!70!black}     % red    : forces, secondary vectors, data points
@@ -21,6 +21,7 @@
 \definecolor{cGroc}{RGB}{245,210,40}
 \definecolor{cVerd}{RGB}{60,170,70}
 \definecolor{cBlau}{RGB}{40,80,190}
+\definecolor{brown65}{RGB}{153,101,21} % brown!65 for punch holes
 
 % -------------------------------------------------
 % PAGE & LANGUAGE
@@ -49,6 +50,7 @@
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{amsthm}
+\usepackage{calc}
 \usepackage{mathtools}
 \usepackage{yhmath}
 \newtheorem{proposicio}{Proposició}[section]
@@ -71,7 +73,6 @@
 % COLORS & BOXES
 % -------------------------------------------------
 
-\usepackage[dvipsnames,svgnames,x11names]{xcolor}
 \usepackage{tcolorbox}
 \tcbuselibrary{skins,breakable}
 
@@ -117,6 +118,56 @@
 \usepackage{booktabs}
 \usepackage{float}
 \usepackage{ragged2e}
+
+\usepackage{background}
+
+\backgroundsetup{
+    scale=1,
+    angle=0,
+    opacity=1,
+    contents={
+        \begin{tikzpicture}[remember picture,overlay]
+
+            % Horizontal blue lines across the entire page
+            \pgfmathsetmacro{\lineStep}{10}
+            \pgfmathsetmacro{\maxY}{\paperheight/1mm}
+            \foreach \y in {10,\lineStep,...,\maxY} {
+                \draw[blue!25, line width=0.45pt]
+                    ([yshift=\y mm]current page.south west)
+                    --
+                    ([yshift=\y mm]current page.south east);
+            % Draw red vertical margin line at 25mm from the left edge
+            \draw[red!65, line width=0.8pt]
+                ([xshift=25mm]current page.south west)
+                --
+                ([xshift=25mm]current page.north west);
+                --
+                ([xshift=25mm]current page.north west);
+
+            % Punch holes
+            % NOTE: The punch hole positions are currently hardcoded at {20,50,80} mm from the bottom.
+            % If you change the document length or layout, adjust these values accordingly.
+            % For maintainability, you can parameterize as follows:
+            \def\punchholes{{20,50,80}} % mm from bottom edge
+
+                \fill[brown65]
+                    ([xshift=18mm,yshift=\y mm]current page.south west)
+                    circle (2.1mm);
+                    circle (2.8mm);
+
+                \fill[brown!65]
+                    ([xshift=18mm,yshift=\y mm]current page.south west)
+                    circle (2.1mm);
+
+                \draw[gray!50]
+                    ([xshift=18mm,yshift=\y mm]current page.south west)
+                    circle (2.8mm);
+            }
+
+        \end{tikzpicture}
+    }
+}
+
 
 % -------------------------------------------------
 % CHEMISTRY
