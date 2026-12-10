@@ -28,7 +28,7 @@
 
 \usepackage[a4paper,margin=2cm]{geometry}
 \usepackage{fancyhdr}
-\setlength{\headheight}{14pt}
+\setlength{\headheight}{15pt}
 
 \pagestyle{fancy}
 \fancypagestyle{plain}{
@@ -1956,7 +1956,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
     Si $N$ anions formen un empaquetament compacte (fcc o hcp), deixen $N$ forats octaèdrics (Oh, N.C. 6) i $2N$ forats tetraèdrics (Td, N.C. 4). En una cúbica simple (no compacta), cada anió deixa $1$ forat cúbic (N.C. 8). Els cations ocupen tots els forats d'un tipus o una fracció.
 \end{tcolorbox}
 
-% ---------------------------------------------------------------
 \subsubsection{Clorur de sodi (NaCl)}
 
 \noindent
@@ -1985,7 +1984,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 \end{itemize}
 \end{minipage}
 
-% ---------------------------------------------------------------
 \subsubsection{Blenda de zinc o esfalerita (ZnS)}
 
 \noindent
@@ -2018,7 +2016,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 \end{itemize}
 \end{minipage}
 
-% ---------------------------------------------------------------
 \subsubsection{Clorur de cesi (CsCl)}
 
 \noindent
@@ -2048,7 +2045,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 \end{itemize}
 \end{minipage}
 
-% ---------------------------------------------------------------
 \subsubsection{Fluorita (CaF$_2$)}
 
 \noindent
@@ -2078,8 +2074,7 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 \end{itemize}
 \end{minipage}
 
-% ---------------------------------------------------------------
-\subsubsection{Rútil (TiO$_2$)}
+\subsubsection{Rútil (\texorpdfstring{TiO$_2$}{TiO2})}
 
 \noindent
 \begin{minipage}[c]{0.36\textwidth}
@@ -2110,7 +2105,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 \end{itemize}
 \end{minipage}
 
-% ---------------------------------------------------------------
 \subsubsection{Wurtzita (ZnS)}
 
 \noindent
@@ -2122,8 +2116,7 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
     \item \textbf{Exemples:} ZnS, ZnO, BeO, MnS, AgI, AlN, SiC, NH$_4$F.
 \end{itemize}
 
-% ---------------------------------------------------------------
-\subsubsection{Perovskita (CaTiO$_3$)}
+\subsubsection{\texorpdfstring{Perovskita (CaTiO$_3$)}{Perovskita (CaTiO3)}}
 
 \noindent
 \begin{minipage}[c]{0.36\textwidth}
@@ -2151,8 +2144,7 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 \end{itemize}
 \end{minipage}
 
-% ---------------------------------------------------------------
-\subsubsection{Espinel·la (MgAl$_2$O$_4$)}
+\subsubsection{Espinel·la (\texorpdfstring{MgAl$_2$O$_4$}{MgAl2O4})}
 
 \noindent
 \begin{itemize}
@@ -2163,7 +2155,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
     \item \textbf{Exemples:} MgAl$_2$O$_4$, ZnFe$_2$O$_4$, ZnCr$_2$S$_4$.
 \end{itemize}
 
-% ---------------------------------------------------------------
 \subsubsection{Resum de les xarxes}
 
 \begin{center}
@@ -2188,7 +2179,6 @@ La direcció de contacte fixa $a$ en funció de $r$. La diagonal de la cara val 
 
 Si l'anió \textit{pren els electrons} i el catió \textit{els deixa anar} en teoria hauria de ser exotèrmica $\Delta H < 0$ peró realment és endotermica $\Delta G = \Delta H >0$. Llavors explorem l'energia de formació fent \textbf{el cicle de Born Haber} que és un altre camí per obtenir la sal i com que són energies són equivalents.
 
-%Cicle de Born Haber
 
 Llavors podem saber que;
 
@@ -2198,7 +2188,6 @@ Llavors podem saber que;
 \scalebox{0.7}{
 \begin{tikzpicture}[>=stealth]
 
-    % Nivells d'energia
     \draw[thick] (0,0)       -- (2.4,0);       % Na(s) + 1/2 Cl2(g)
     \draw[thick] (0,0.856)   -- (2.4,0.856);   % Na(g) + 1/2 Cl2(g)
     \draw[thick] (0,1.832)   -- (2.4,1.832);   % Na(g) + Cl(g)
@@ -2206,7 +2195,6 @@ Llavors podem saber que;
     \draw[thick] (4.6,3.008) -- (8.4,3.008);   % Na+(g) + Cl-(g)
     \draw[thick] (0,-3.288)  -- (8.4,-3.288);  % NaCl(s)
 
-    % Etiquetes dels nivells
     \node[left,  font=\small] at (-0.1,0)     {Na(s) $+\,\frac{1}{2}$Cl$_2$(g)};
     \node[left,  font=\small] at (-0.1,0.856) {Na(g) $+\,\frac{1}{2}$Cl$_2$(g)};
     \node[left,  font=\small] at (-0.1,1.832) {Na(g) $+$ Cl(g)};
@@ -2214,7 +2202,6 @@ Llavors podem saber que;
     \node[above right, font=\small] at (5.8,3.05) {Na$^+$(g)$+$Cl$^-$(g)};
     \node[below, font=\small] at (4.2,-3.288) {NaCl(s)};
 
-    % Fletxes (vermell = s'absorbeix energia, blau = s'allibera)
     \draw[->, thick, red!70!black]  (2.0,0)     -- (2.0,0.856);
     \draw[->, thick, red!70!black]  (2.0,0.856) -- (2.0,1.832);
     \draw[->, thick, red!70!black]  (2.0,1.832) -- (2.0,5.8);
@@ -2222,7 +2209,6 @@ Llavors podem saber que;
     \draw[->, thick, blue!60!black] (8.0,3.008) -- (8.0,-3.288);
     \draw[->, very thick, green!50!black] (1.0,0) -- (1.0,-3.288);
 
-    % Valors de cada pas
     \node[right, font=\scriptsize, text=red!70!black, align=left] at (2.55,0.43)
         {$E_{\text{sublimació}}$\\$=+107$};
     \node[right, font=\scriptsize, text=red!70!black, align=left] at (2.55,1.34)
@@ -2252,8 +2238,279 @@ $E_N = E_{Coul} + E_R = \frac{q_1q_2}{4\pi\varepsilon_0 r} + \frac{B}{r^n}$ On B
 
 Llavors finalment podem definir l'energia reticular $U$ com;
 
-\[ U = \frac{ANZ^+Z^-e^2}{4\pi\varepsilon_0 r}[1-\frac{1}{n}]\] 
+\[U = \frac{ANZ^+Z^-e^2}{4\pi\varepsilon_0 r}[1-\frac{1}{n}]\] 
+
+Quan hem de comparar punts de fusió podem estudiar l'energia reticular que és proporcional a l'energia que hi ha entre els ions.
+
+\[U \propto \frac{q_1q_2}{d}\]
+
+A vegades podem trobar els ions \textbf{hidratats}
+
+\subsection{Polarització dels ions. Regles de Fajans}
+
+El catió atrau i \textbf{deforma} el núvol electrònic de l'anió (el
+\textbf{polaritza}). Com més polarització, més \textbf{caràcter covalent} té
+l'enllaç. La capacitat de polarització depèn de la càrrega $q$ i del radi $r$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.72]
+  % ionic
+  \fill[blue!25] (0,0) circle (0.4); \node at (0,0) {$+$};
+  \fill[blue!25] (1.45,0) circle (0.8); \node at (1.45,0) {$-$};
+  \node[font=\small] at (0.9,-1.3) {Iònic (sense polarització)};
+  % polaritzat
+  \begin{scope}[xshift=5.2cm]
+    \fill[blue!25] (0,0) circle (0.45); \node at (0,0) {$\delta^+$};
+    \fill[blue!25] plot[smooth cycle] coordinates
+      {(0.55,0) (1.0,0.55) (1.7,0.8) (2.35,0) (1.7,-0.8) (1.0,-0.55)};
+    \node at (1.55,0) {$\delta^-$};
+    \node[font=\small] at (1.0,-1.3) {Polaritzat};
+  \end{scope}
+  % covalent
+  \begin{scope}[xshift=10.6cm]
+    \fill[blue!25] (0.8,0) ellipse (1.6 and 0.75);
+    \fill (0,0) circle (2pt); \fill (1.6,0) circle (2pt);
+    \node[font=\small] at (0.8,-1.3) {Covalent (núvol compartit)};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\noindent Regles de Fajans:
+
+\begin{itemize}
+  \item Els \textbf{cations petits} polaritzen els \textbf{anions grans}.
+  \item La \textbf{capacitat polaritzant del catió} augmenta amb la relació $q/r$ (\emph{densitat de càrrega}).
+  \item La \textbf{polaritzabilitat de l'anió} augmenta amb la seva càrrega i el seu radi (el núvol està menys controlat pel nucli).
+  \item A igual $q/r$, els cations \textbf{sense configuració de gas noble} (sobretot metalls de transició) són més polaritzants.
+\end{itemize}
+
+Les regles permeten predir les propietats dels enllaços polars:
+\begin{itemize}
+  \item \textbf{Poca polarització} (p.\,ex.\ \ce{KF}): compleix el model iònic i les propietats es prediuen bé.
+  \item \textbf{Molta polarització} (p.\,ex.\ \ce{TiCl4}): s'allunya del model iònic.
+  \item Els cations amb $q>+3$ \textbf{no existeixen com a espècies lliures} per la seva gran capacitat polaritzant.
+\end{itemize}
+
+Es poden donar dos cassos diferents:
+
+Si $U_0(exp) = U_0(real)$ llavors no hi ha interaccions covalents i és 100\% ionic.
+Si $U_0(exp) \neq U_0(real)$ llavors  hi ha interaccions covalents i és un percentatge covalent.
+
+\subsection{Grau d'hidratació dels compostos iònics}
+
+\begin{itemize}
+  \item \textbf{Sals anhidres:} ions més a prop $\Rightarrow$ energia reticular més negativa.
+  \item \textbf{Sals hidratades:} ions més lluny $\Rightarrow$ energia reticular menys negativa, però hi ha una \textbf{estabilització extra} per la hidratació dels cations.
+\end{itemize}
+
+Les sals d'alcalins solen ser \textbf{anhidres}, perquè la hidratació no compensa la pèrdua d'energia reticular. Excepció: sals de liti (\ce{LiOH*8H2O}).
+  
+En solució aquosa \textbf{tots} els cations estan hidratats (en general, solvatats). Alguns cations també es troben sovint hidratats en el sòlid.
+
+\subsubsection{Entalpia d'hidratació}
+
+És l'energia alliberada quan 1 mol de l'ió gasós es dissol en aigua i forma una dissolució infinitament diluïda:
+
+\[
+\ce{M^{x+}(g) + nH2O -> M^{x+}(aq)} \qquad \Delta H_{\text{hid}}
+\]
+
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+Catió & \ce{Li+} & \ce{Na+} & \ce{K+} & \ce{Rb+} & \ce{Cs+} & \ce{Mg^2+}\\
+\midrule
+$\Delta H_{\text{hid}}$ (kJ/mol) & $-519$ & $-406$ & $-322$ & $-301$ & $-276$ & $-1920$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+  \item Totes són \textbf{exotèrmiques}.
+  \item És una interacció \textbf{ió--dipol permanent} (catió--aigua), p.\,ex.\ \ce{[Na(H2O)6]+}, amb l'oxigen ($\delta^-$) orientat cap al catió.
+  \item Els alcalins tenen poca càrrega i són grans (excepte \ce{Li+}), per així la interacció és feble i les entalpies d'hidratació són baixes.
+\end{itemize}
+
+\subsection{Termodinàmica de la dissolució}
+
+\[\ce{MX(s) -> M+(aq) + X-(aq)} \qquad\boxed{\Delta G^\circ = \Delta H^\circ - T\,\Delta S^\circ}\]
+
+\begin{center}
+\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+  \node (g)  at (3.5,2.8) {\ce{M+(g) + X-(g)}};
+  \node (s)  at (0,0)     {\ce{MX(s)}};
+  \node (aq) at (7,0)     {\ce{M+(aq) + X-(aq)}};
+  \draw[->,thick] (s) -- node[above left,align=right,inner sep=1pt]
+        {trencar la xarxa\\($-U_0>0$)} (g);
+  \draw[->,thick] (g) -- node[above right,align=left,inner sep=1pt]
+        {hidratar els ions\\($\Delta H_{\text{hid}}<0$)} (aq);
+  \draw[->,thick] (s) -- node[below]
+        {$\Delta H_{\text{diss}}$} (aq);
+\end{tikzpicture}
+\end{center}
+
+\[\Delta H_{\text{diss}} = -U_0 + \Delta H_{\text{hid}}(\ce{M+}) + \Delta H_{\text{hid}}(\ce{X-})\]
+
+L'entropia es planteja igual (entropia de la xarxa $+$ entropia d'hidratació dels ions). En general, els dos termes de cada balanç gairebé es compensen: $\Delta H_{\text{diss}} \approx 0$ i $\Delta S_{\text{diss}} \approx 0$ (valors petits).
+
+\subsubsection{Exemple: halurs de sodi (25 °C)}
+
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+Compost & $\Delta H^\circ$ & $T\Delta S^\circ$ & $\Delta G^\circ$
+        & Solubilitat\\
+        & (kJ/mol) & (kJ/mol) & (kJ/mol) & (mol/L)\\
+\midrule
+\ce{NaF}  & $+1$ & $-2$  & $+3$  & 0.99\\
+\ce{NaCl} & $+4$ & $+13$ & $-9$  & 6.2\\
+\ce{NaBr} & $-1$ & $+18$ & $-19$ & 9.2\\
+\ce{NaI}  & $-9$ & $+23$ & $-32$ & 12.3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Hi ha \textbf{bona correlació} entre $\Delta G^\circ$ i la solubilitat. Els factors entròpics fan que $\Delta G^\circ<0$ i el procés sigui espontani: les sals d'alcalins són generalment \textbf{molt solubles}.
+
+\subsubsection{Efecte dels radis iònics}
+
+No totes les sals d'alcalins són igual de solubles.
+
+\textcolor{red}{\textbf{Una sal és més soluble com més diferents són els radis del catió i de l'anió. L'energia reticular depèn de la càrrega i també de la relació $r_+/r_-$: és més gran com més propera a 1.}}
+
+\begin{center}
+\begin{minipage}{0.55\textwidth}
+\centering
+\begin{tikzpicture}[>=stealth, font=\small]
+  \draw[->] (0,0) -- (6,0);
+  \draw[->] (0,0) -- (0,3.8) node[above] {Solubilitat};
+  \draw[thick,red]  (0.45,3.5) .. controls (1.3,1.9) and (3.1,1.1) .. (5.3,0.8)
+        node[right] {\ce{I-}};
+  \draw[thick,blue] (0.45,0.4) .. controls (2.7,0.5) and (3.9,1.8) .. (5.3,3.2)
+        node[right] {\ce{F-}};
+  \foreach \x/\n in {0.45/Li,2.1/Na,3.6/K,4.45/Rb,5.3/Cs}
+    \draw (\x,0.07) -- (\x,-0.07) node[below] {$\mathrm{\n^+}$};
+  \node at (3,-0.85) {Radi del catió $\longrightarrow$};
+\end{tikzpicture}
+\end{minipage}
+\begin{minipage}{0.4\textwidth}
+\centering
+\begin{tabular}{lc}
+\toprule
+Ió & Radi (pm)\\
+\midrule
+\ce{Li+} & 73\\
+\ce{Cs+} & 181\\
+\ce{F-}  & 119\\
+\ce{I-}  & 206\\
+\bottomrule
+\end{tabular}
+
+\bigskip
+\ce{LiI} $>$ \ce{LiF}\\
+\ce{CsF} $>$ \ce{CsI}\\
+(en solubilitat)
+\end{minipage}
+\end{center}
 
 \section{Cinètica i Equilibri}
 
+\subsection{Cinètica}
+
+La \textbf{cinètica quimica} s'ocupa del temps que triga en donar-se una reacció quimica. La cinètica estudia la \textit{velocitat} de la reacció ie ls factors que la hi influeixen. \textcolor{red}{\textbf{Cal tenir en compte que una reacció sigui termodinamicament favorable ($\Delta G<0$) no vol dir que sigui cinèticament favorable és a dir que la velocitat sigui més gran.}}
+
+Des de la cinètica quimica podem estudiar \textit{dos tipus de reaccions}:
+
+\begin{itemize}
+    \item \textbf{Reaccions elementals}: Es donen en un sol pas ($U^{238}_{92} \rightarrow Th^{234}_{90} + He^{4}_{2}$). [Anomenem molecularitat d'una reacció al nombre de molecules reactives que es donen en un procès elemental $=\sum \# estaquiometric$ (En el exemple d'abans és unimolecular)]
+    \begin{itemize}
+        \item Reacció unimolecular: reacció elemental que implica una molècula.
+        \item Reacció bimolecular: reacció elemental que implica dues molècules (les més comunes).
+        \item Reacció plurimolecular: reacció elemental que impliquen +2 molècules (poc comunes, hi ha baixa probabilitat per la teoria de col·lisions)
+    \end{itemize}    
+    \item \textbf{Reaccions no elementals}: És la que té lloc en més d'una etapa elemental (El conjunt d'etapes els hi diem \textbf{mecanisme de reacció.}) [La reacció final es la suma de mecanismes]
+        \[
+            \begin{array}{l}
+             \ce{H2 -> 2H^.} \\
+            \ce{H^. + O2 -> OH^. + ^{.}O^{.}} \\
+               \ce{^{.}O^{.} + H2 -> OH^. + H^.} \\
+            \ce{OH^. + H2 -> H2O + H^.} \quad (\times 2) \\
+             \ce{2H^. -> H2} \quad (\times 2) \\
+            \hline
+            \ce{2H2 + O2 -> 2H2O}
+            \end{array}
+        \]
+\end{itemize}
+
+\subsubsection{Velocitat de Reacció}
+
+Anomenem \textbf{velocitat de reacció} al canvi de la concentració dels reactius o dels productes en un temps donat.
+
+\begin{examplebox}{}
+    Si en $t = 0 \rightarrow [Fe^{2+}] = 0$  i a $t = 38.5 \rightarrow [Fe^{2+}] = 0.00010M$ una bona velocitat mitjana és $v = \frac{1}{a}\frac{\Delta [F^{2+}]}{\Delta t} = \frac{0.0010}{38.5} = 2.6\cdot10^{-5}M/s$
+\end{examplebox}
+
+Llavors la velocitat mitjana serà $v = \pm \frac{1}{a} \frac{\Delta[A]}{\Delta t}$ on $a$ és \textit{el multiplicador estaquiometric} i posem positiu si es creen i negatiu si es degraden.
+
+Ara bé aixó és una velocitat mitjana pero si volem una \textbf{velocitat instantània} prenem $\lim_{\Delta t \rightarrow 0} \frac{\Delta []}{\Delta t} = \dv{[]}{t}$ i per molt que sigui una derivada segueix el mateix principi que abans.
+
+\[aA+bB\rightarrow cC+dD\]
+\[v = - \frac{1}{a}\dv{[A]}{t} = - \frac{1}{b}\dv{[B]}{t} = \frac{1}{c}\dv{[C]}{t} = \frac{1}{d}\dv{[D]}{t}\]
+
+I en aquest cas v és la velocitat de reacció.
+
+\textcolor{red}{\textbf{Aquesta igualtat és vàlida sempre i quant no intervinguin intermedis (molècules noves) a altres parts del mecanisme.}}
+
+Quan tenim una \textbf{reacció complexa} i volem determinar la velocitat general escullirem una especie de les que intervingui. 
+
+\subsubsection{Equació de Velocitat}
+
+Aquesta al contrari de l'altre (que estaba només determinada matemàticament) \textbf{és una equació determinada experimentalment} que ens dona la dependència de la velocitat amb les concentracions de les especies reactives.
+
+\[aA+bB\rightarrow cC+dD\]
+\[v = k[A]^{\alpha}[B]^{\beta}\]
+
+$\alpha, \beta$ solen ser diferents a $a,b$ i s'han de determinar a partir d'una taula d'experiments i cada $\alpha,\beta$ pot ser representat com un grau de polinomi, si ambdòs son 0 la velocitat és constant sino, lineal o cuadratica\dots
+
+\noindent Ordre de reacció respecte A =$\alpha$
+\noindent Ordre de reacció respecte B =$\beta$
+\noindent Ordre de reacció total =$\alpha + \beta$
+
+Poden ser enters o semi enters tot i que la majoria son $0,1,2$. Com he dit abans, ara haurem de fer un anàlisi dimensional sabent que $[V] = \frac{M}{T}$ i $[[A]^{\alpha}] = M^{\alpha}$ i $[[B]^{\beta}] = M^{\beta}$. Llavors la constant K haurà de tenir dimensions;
+
+\[[k] = \frac{M}{T\cdot M^{\alpha}\cdot M^{\beta}}\]
+
+I aquesta $k$ serà diferent per a cada reacció.
+
+\begin{examplebox}{}
+Si tenim la reacció \ce{2NO(g) + 2H2(g) -> N2(g) + 2H2O(g)} i una taula d'experiments, podem saber l'ordre respecte de cada reactiu dividint velocitats.
+
+\begin{center}
+\begin{tabular}{c|c|c|c}
+Exp. & $[\ce{NO}]_0$ (M) & $[\ce{H2}]_0$ (M) & $v_0$ (M/s) \\
+\hline
+1 & $0{,}10$ & $0{,}10$ & $1{,}2\cdot 10^{-3}$ \\
+2 & $0{,}20$ & $0{,}10$ & $4{,}8\cdot 10^{-3}$ \\
+3 & $0{,}10$ & $0{,}20$ & $2{,}4\cdot 10^{-3}$
+\end{tabular}
+\end{center}
+
+La llei de velocitat és $v = k[\ce{NO}]^{\alpha}[\ce{H2}]^{\beta}$.
+
+\textbf{Ordre respecte de NO} (exp. 2 i 1, on $[\ce{H2}]$ és constant):
+\[\frac{v_2}{v_1}= \frac{k\,(0{,}20)^{\alpha}(0{,}10)^{\beta}}{k\,(0{,}10)^{\alpha}(0{,}10)^{\beta}}= 2^{\alpha} = 4 \;\Rightarrow\; \alpha = 2\]
+
+\textbf{Ordre respecte de \ce{H2}} (exp. 3 i 1, on $[\ce{NO}]$ és constant):
+\[\frac{v_3}{v_1}= \frac{k\,(0{,}10)^{\alpha}(0{,}20)^{\beta}}{k\,(0{,}10)^{\alpha}(0{,}10)^{\beta}}= 2^{\beta} = 2 \;\Rightarrow\; \beta = 1\]
+
+Per tant, $v = k[\ce{NO}]^{2}[\ce{H2}]$, amb ordre total $3$. Fixa't que $\beta = 1$ però el coeficient de l'\ce{H2} és $2$.
+
+\textbf{Constant de velocitat} (amb l'exp. 1):
+
+\[[k] = \frac{M}{T\cdot M^2 M^1} = \frac{1}{M^2\cdot T}\]
+
+\[k = \frac{v_1}{[\ce{NO}]^{2}[\ce{H2}]}= \frac{1{,}2\cdot 10^{-3}}{(0{,}10)^{2}(0{,}10)}= 1{,}2\ \text{M}^{-2}\,\text{s}^{-1}\]
+
+\end{examplebox}
 \end{document}
+

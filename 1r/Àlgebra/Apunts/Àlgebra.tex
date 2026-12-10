@@ -28,7 +28,7 @@
 
 \usepackage[a4paper,margin=2cm]{geometry}
 \usepackage{fancyhdr}
-\setlength{\headheight}{14pt}
+\setlength{\headheight}{15pt}
 
 \pagestyle{fancy}
 \fancypagestyle{plain}{
@@ -1725,7 +1725,7 @@ Obtenim que $x = \lambda_1 = 9 $ i $y = \lambda_2 = 1$ que són els nostres auto
 
 \subsection{Forma Diagonal d'una Aplicació}
 
-Una funció diagonalitza si $\exists B$ de ç$E = (v_1, \dots, v_n)$ tal que $\dim E = n$. Aquesta base B és aquella base \textbf{formada pels vectors propis de f que compleixen} $f(v) = \mu v$. En aquesta base, podem escriure la matriu com una \textit{matriu de forma diagonal}. És a dir amb elements només a la diagonal i tot lo altre zeros ja que en base B;
+Una funció diagonalitza si $\exists B$ de $E = (v_1, \dots, v_n)$ tal que $\dim E = n$. Aquesta base B és aquella base \textbf{formada pels vectors propis de f que compleixen} $f(v) = \mu v$. En aquesta base, podem escriure la matriu com una \textit{matriu de forma diagonal}. És a dir amb elements només a la diagonal i tot lo altre zeros ja que en base B;
 
 \[f(v_1) = 0v_1 + 0 v_2 + \dots 0 v_n\]
 \[f(v_1) = 0 v_1 + \lambda_2 v_2 + \dots 0 v_n\]
@@ -2476,12 +2476,109 @@ Tenim una matriu $A \in M_N(\R)$ és diagonalitzable ortogonalment si satisfà a
 
 \noindent Fet:
 
-El polinomi caracteristic d'aquestes formes té l'estructura $P(x) = (x-\lambda_1)^{m_1}(x-\lambda_2)^{m_2}\dots(x-\lambda_N)^{m_N}$
+El polinomi característic d'aquestes formes té l'estructura
+\[
+P(x) = \prod_{i=1}^{N}(x-\lambda_i)^{m_i}.
+\]
 
 Es calculen com una diagonalització normal $\{\}$ i es té $E\lambda_i, E\lambda_r$ son ortogonals 2 a 2 respecte una base euclidiana. A més tenim que $\dim (T\lambda_i) = m_N$ i per tant $A$ sempre és diagonalitzable a $\R$.
 
 \subsection{Teorema Espectral}
 
+Tota matriu \textit{simètrica} $A \in M_N(\R)$ és \textbf{diagonalitzable ortogonalment} $\leftrightarrow$ $\exists$ base $\R^N$ formada per $VEPS$ de $A$ (Normalitzats per que $\norm{u} = 1$) i aquesta base és ortogonal sobre la geometria euclidiana estandard.
+
+Una matriu $P$ ortogonal és aquella que $P^t = P^{-1}$ per tant quan una matriu diagonalitza (Sent $D$ una matriu diagonal) $A = PDP^t = PDP^{-1}$. Té per columnes una reunió de bases ortogonals dels subespais formats pels VAPS ($\lambda's$) $E_{\lambda_1}, \dots, E_{\lambda_N}$.
+
+\begin{examplebox}{}
+    Donada una matriu $A = \begin{pmatrix}
+        3 & 0 & 0 \\
+        0 & 7 & 1\\
+        0 & 1 & 2
+    \end{pmatrix}$. És simètrica per tant diagonalitza ortogonalment.
+
+    Estudiem A diagonalitzable a $\R$.
+
+    \noindent Pas 1: Calculem el \textbf{polinomi caracteristic}. $P(x) = -(x-3)^2(x-1)$ tenim $\lambda_1 = \lambda_2 = 3, \lambda_3 = 1$
+
+    \noindent Pas 2: Estudiem $\ker(A - \lambda Id)$ (És a dir fem el sistema);
+
+    \[\left(\begin{array}{ccc|c}
+        2 & 0 & 0 & x\\
+        0 & 1 & 1 & y\\
+        0 & 1 & 1 & z
+    \end{array}\right) = \begin{pmatrix}
+        0\\
+        0\\
+        0
+    \end{pmatrix}\]
+
+    Que ens dona el espai $E_{\lambda_1} = E_{\lambda_2} = <(0,1,-1)>$ però ara hem de \textbf{normalitzar} per tant el nostre espai queda $E'_{\lambda_1} = E'_{\lambda_2} = <(0 , \frac{1}{\sqrt{2}}, \frac{-1}{\sqrt{2}})>$.
+
+    I fem el mateix per $\lambda = 3$
+
+    \[\left(\begin{array}{ccc|c}
+         0 & 0 & 0 & x\\
+        0 & -1 & 1 & y\\
+        0 & 1 & -1 & z
+    \end{array}\right) = \begin{pmatrix}
+        0\\
+        0\\
+        0
+    \end{pmatrix}\]
+
+    Que ens dona el espai $E_{\lambda_3} = <(1,0,0),(0,1,1)>$ però ara hem de \textbf{normalitzar} per tant el nostre espai queda $E'_{\lambda_3} = <(1,0,0),(0,\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{2}})>$.
+
+    Observem que A simetrica amb $\R$ i $v$ VEP de $A$ i VAP $\lambda_i$ i $\omega$ de VEP de $A$ i VAP $\lambda_{i+1}$ on $\lambda_i \neq \lambda_{i+1}$, es dona que $<v, \omega>_{eucl} = 0$ v és ortogonal.
+    
+    \begin{proof}
+        Donat $Av = \lambda_i v, A\omega = \lambda_{i+1}\omega$, podem deduïr que
+        \[
+        \begin{aligned}
+            \lambda_i< v,\omega>
+            &= < Av,\omega>
+            = v^tA^t\omega
+            = v^tA\omega \\
+            &= < v,A\omega>
+            = < v,\lambda_{i+1}\omega>
+            = \lambda_{i+1}< v,\omega>.
+        \end{aligned}
+        \]
+    
+        Però els VAPS no són iguals, així que $\lambda_i-\lambda_{i+1}\neq 0$ i la forma bilineal ha de ser 0.
+    \end{proof}
+
+    \noindent Pas 3:
+
+    Per trobar la matriu $P$ posem en columna les bases dels subespais per donar que $A = PDP^{-1} = PDP^t$.
+
+    On $P = \begin{pmatrix}
+        1 & 0 & 0\\
+        0 & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}}\\
+        0& \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}}
+    \end{pmatrix}$ i s'ha de donar que $P^{-1} = P^t$ i $D = \begin{pmatrix}
+        3 & 0 & 0\\
+        0 & 3 & 0\\
+        0 & 0 & 1
+    \end{pmatrix}$.
+\end{examplebox}
+
+Definim $A,B\in M_N(\R)$ simètriques. Diem que son metricament congruents si podem definir $B = P^tAP$.
+
+\noindent Fet: (Teorema Espectral)
+
+Tota matriu simètrica $A\in M_N(R)$ és metricament congruent d'una matriu diagonal $D = \operatorname{diag}(\lambda_1, \dots, \lambda_N)$.
+
+Si $A$ és simètrica i d'entrades reals es té que;
+
+\begin{enumerate}
+    \item Els invariants de Sylvester $r_0(A), r_+(A), r_-(A)$ són el nombre d'arrels del polinomi caracteristic respectivament positives, negatives o nul·les.
+    \item Existeix una base $\R^N$ que és simultàniament ortogonal respecte la forma bilineal $<,>_A$ i ortonormal respecte la metrica euclidiana.
+\end{enumerate}
+
 \section{Espai Dual}
+
+Enomenem espai dual a \textbf{un espai (E*) format per les aplicacions lineals d'un espai E}; On s'ha de donar que $\dim(E^*) < \infty$.
+
+\[\mathfrak{L} (E^*,K) = \{f:E\rightarrow K\}\]
 
 \end{document}
