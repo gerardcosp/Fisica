@@ -7,7 +7,7 @@
 % COLORS
 %-------------------------------------------------
 
-\usepackage[dvipsnames,svgnames,x11names]{xcolor}
+\usepackage{xcolor}
 
 \colorlet{cB}{blue!70!black}    % blue   : position, velocity, main curve
 \colorlet{cR}{red!70!black}     % red    : forces, secondary vectors, data points
@@ -21,7 +21,6 @@
 \definecolor{cGroc}{RGB}{245,210,40}
 \definecolor{cVerd}{RGB}{60,170,70}
 \definecolor{cBlau}{RGB}{40,80,190}
-\definecolor{brown65}{RGB}{153,101,21} % brown!65 for punch holes
 
 % -------------------------------------------------
 % PAGE & LANGUAGE
@@ -50,10 +49,9 @@
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{amsthm}
-\usepackage{calc}
+\newtheorem{proposicio}{Proposició}[section]
 \usepackage{mathtools}
 \usepackage{yhmath}
-\newtheorem{proposicio}{Proposició}[section]
 
 % Physics notation
 \usepackage{physics}
@@ -64,6 +62,8 @@
 
 \usepackage{graphicx}
 \usepackage{tikz}
+\usetikzlibrary{patterns}
+\tikzset{aux/.style={gray,line width=0.5pt}, curve/.style={cB,line width=1.2pt}}
 \usepackage{pgfplots}
 
 \pgfplotsset{compat=1.18}
@@ -73,6 +73,7 @@
 % COLORS & BOXES
 % -------------------------------------------------
 
+\usepackage[dvipsnames,svgnames,x11names]{xcolor}
 \usepackage{tcolorbox}
 \tcbuselibrary{skins,breakable}
 
@@ -119,56 +120,6 @@
 \usepackage{float}
 \usepackage{ragged2e}
 
-\usepackage{background}
-
-\backgroundsetup{
-    scale=1,
-    angle=0,
-    opacity=1,
-    contents={
-        \begin{tikzpicture}[remember picture,overlay]
-
-            % Horizontal blue lines across the entire page
-            \pgfmathsetmacro{\lineStep}{10}
-            \pgfmathsetmacro{\maxY}{\paperheight/1mm}
-            \foreach \y in {10,\lineStep,...,\maxY} {
-                \draw[blue!25, line width=0.45pt]
-                    ([yshift=\y mm]current page.south west)
-                    --
-                    ([yshift=\y mm]current page.south east);
-            % Draw red vertical margin line at 25mm from the left edge
-            \draw[red!65, line width=0.8pt]
-                ([xshift=25mm]current page.south west)
-                --
-                ([xshift=25mm]current page.north west);
-                --
-                ([xshift=25mm]current page.north west);
-
-            % Punch holes
-            % NOTE: The punch hole positions are currently hardcoded at {20,50,80} mm from the bottom.
-            % If you change the document length or layout, adjust these values accordingly.
-            % For maintainability, you can parameterize as follows:
-            \def\punchholes{{20,50,80}} % mm from bottom edge
-
-                \fill[brown65]
-                    ([xshift=18mm,yshift=\y mm]current page.south west)
-                    circle (2.1mm);
-                    circle (2.8mm);
-
-                \fill[brown!65]
-                    ([xshift=18mm,yshift=\y mm]current page.south west)
-                    circle (2.1mm);
-
-                \draw[gray!50]
-                    ([xshift=18mm,yshift=\y mm]current page.south west)
-                    circle (2.8mm);
-            }
-
-        \end{tikzpicture}
-    }
-}
-
-
 % -------------------------------------------------
 % CHEMISTRY
 % -------------------------------------------------
@@ -189,8 +140,8 @@
 
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\N}{\mathbb{N}}
-\newcommand{\Q}{\mathbb{Q}}
 \newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
 \renewcommand{\proofname}{Demostració}
 
 % -------------------------------------------------
@@ -2528,19 +2479,9 @@ Tenim una matriu $A \in M_N(\R)$ és diagonalitzable ortogonalment si satisfà a
 El polinomi caracteristic d'aquestes formes té l'estructura $P(x) = (x-\lambda_1)^{m_1}(x-\lambda_2)^{m_2}\dots(x-\lambda_N)^{m_N}$
 
 Es calculen com una diagonalització normal $\{\}$ i es té $E\lambda_i, E\lambda_r$ son ortogonals 2 a 2 respecte una base euclidiana. A més tenim que $\dim (T\lambda_i) = m_N$ i per tant $A$ sempre és diagonalitzable a $\R$.
-\section{Tensors}
-\section{Preambul - Encara sense lloc}
 
-Si tenim E un K espai vectorial, podem definir $Apl(E,K) = \{f: E \rightarrow K\}$, com un \textbf{espai vectorial} de les funcions de E a K lkineals ja que compleixen \textbf{suma tancada i multiplicació per escalar}. 
+\subsection{Teorema Espectral}
 
-\begin{examplebox}{}
-    $E = \R^3, K = \R$, $Apl(E,K) = \{f:\R^3 \rightarrow \R\}$ és un espai vectorial d'alguns vectors concrets, podem definir;
-
-    \[e_1^*(x,y,z) = x\]
-    \[e_2^*(x,y,z) = y\]
-    \[e_3^*(x,y,z) = z\]
-
-    Diem que $f(x,y,z) = \lambda_1x_1 + \lambda_2x_2 + \lambda_3x_3 = \lambda_1 e_1^* + \lambda_2 e_2^* + \lambda_3 e_3^* $ i per tant $<e_1^*, e_2^*, e_3^*>$ és im sistema de generadors del espai aplicació lineal.
-\end{examplebox}
+\section{Espai Dual}
 
 \end{document}
