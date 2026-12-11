@@ -2166,4 +2166,115 @@ Aquesta és una \textbf{tècnica complexe} que justifica la transformació d'una
         \int \frac{1}{(1+x^2)^2}\,dx = \frac{1}{2}\left(\arctan x + \frac{x}{1+x^2}\right) + C.
     \]
 \end{examplebox}
+
+\subsection{Integrals Impròpies}
+
+Si tenim una integral $\int_{a}^{b}f(x)dx$ no fitada en aquest intèrval s'en diu una \textbf{integral impropia}. El que fem és donar un nom a una variable tal que si tenim $a$ no fitada $\abs{a-z}<\varepsilon$ sigui tan petit com vulguem prenent $\lim_{z\rightarrow a}$.
+
+%Dibuix
+
+\textcolor{red}{\textbf{Sempre haurem de distingir entre diferents casos (l'area convergeix o divergeix) depenent del límit que tinguem.}}
+
+\begin{examplebox}{}
+    Per $\alpha>0$, $\int_{0\leftarrow}^{1}\frac{1}{x^{\alpha}}dx = \lim_{z \rightarrow 0} \int_{1}^{z} \frac{1}{x^{\alpha}}dx$. Trobant la primitiva sabem que l'integral és.
+
+    \[\frac{x^{-\alpha +1}}{-\alpha + 1}\mid_{z}^{1} = \frac{1-z^{-\alpha+1}}{-\alpha + 1}\]
+    
+    Si prenem el límit depenent de si l'exponent és positiu o negatiu tenim un resultat diferent.
+
+    \noindent $\alpha < 1$ (Exponent positiu) $\lim_{z\rightarrow 0} = \frac{1-0}{-\alpha +1}$ L'area \textbf{convergeix}
+
+    \noindent $\alpha > 1$ (Exponent negatiu) $\lim_{z\rightarrow 0} = \frac{1-\infty}{-\alpha +1}$ L'area \textbf{divergeix}
+
+\end{examplebox}
+
+Cal tenir en compte que \textbf{sempre que tinguem una integral impropia amb dos límits no finits} ($\int_{-\infty}^{\infty}$) la podem \textit{partir en dos} agafant de punt entremig $c \in [a,b]$ que més fàcil ens sembli de fet el que pot ser que fagi l'integral simètrica. Pocs cops fer l'integral amb els dos infinits ens donarà un bon resultat.
+
+\noindent Com decidim si convergeix o divergeix abans de fer-la (ens estalviem feina):
+
+\subsubsection{Criteris de Convergencia}
+
+Volem buscar una forma fàcil de comparar la nostra funció $f$ amb una altra per determinar si \textit{convergeix o divergeix} en un entorn.
+
+Una de les formes d'estudiar-ho és \textbf{estudiar la divisió d'aquestes;}
+
+\[
+\lim_{x\to 0}\frac{f(x)}{g(x)}=
+\begin{cases}
+\text{No existeix} &\Rightarrow \text{No podem decidir}\\[6pt]
+L\neq 0\neq \infty
+&\Rightarrow
+\displaystyle\int_0^b f(x)\,dx \text{ convergeix}
+\iff
+\displaystyle\int_0^b g(x)\,dx \text{ convergeix}\\[8pt]
+L=0
+&\Rightarrow
+\displaystyle\int_0^b g(x)\,dx \text{ convergeix}
+\Rightarrow
+\displaystyle\int_0^b f(x)\,dx \text{ convergeix}\\[8pt]
+L=+\infty
+&\Rightarrow
+\displaystyle\int_0^b f(x)\,dx \text{ divergeix}
+\Rightarrow
+\displaystyle\int_0^b g(x)\,dx \text{ divergeix}
+\end{cases}
+\]
+
+\subsection{Apliacions de les Integrals}
+
+En el camp de la física \textbf{moltes magntiuds són integrals d'altres} [$W = \int F, v = \int x, \dots$] pero perque i que han de cumplir?
+
+\begin{enumerate}
+    \item Donada una magnitud $I_a^b(f)$ que depèn d'una funció, s'ha de complir que:
+    \[I_a^b(f) = I_a^c(f) + I_c^b(f)\]
+    \item Si f esta acotada $m\leq f(x) \leq M$ llavors s'ha de donar que,
+    \[m(b-a) \leq I_a^b(f) \leq M(b-a)\]
+    I seguint la integral de riemman, totes les sumes;
+
+    \[\sum_{k=1}^{n} m_k\Delta x_k \leq \sum I_a^b(k) \leq \sum_{k=1}^{n} M_k\Delta x_k \]
+
+    Han de tendir $\rightarrow \int_{a}^{b}f(x)dx$
+\end{enumerate}
+
+\subsubsection{Sòlids de Revolució}
+
+Si volem calcular un volum en física, haurem de fer servir una integral triple tal que
+\[
+\iiint f(x,y,z)\,dx\,dy\,dz
+\]
+
+Però si podem separar el volum en llesques amb àrea $A(x)$ (amb un gruix infinitessimal) podem fer que l'integral volum sigui $\int_{a}^{b} A(x)dx$. per tant l'únic que ens queda és trobar la funció $A(x)$.
+
+\begin{examplebox}
+
+Considerem una circumferència de radi $R$:
+\[
+x^2+y^2=R^2
+\]
+
+Per Pitàgores:
+\[
+f(x)=y=\sqrt{R^2-x^2}
+\]
+
+L'àrea de cada secció transversal és:
+\[
+A(x)=\pi f(x)^2=\pi(R^2-x^2)
+\]
+
+Aplicant el mètode dels discos:
+\[
+\begin{aligned}
+V&=\int_{-R}^{R}A(x)\,dx\\
+&=\pi\int_{-R}^{R}(R^2-x^2)\,dx\\
+&=\pi\left[R^2x-\frac{x^3}{3}\right]_{-R}^{R}\\
+&=\pi\left(\frac{4R^3}{3}\right)
+\end{aligned}
+\]
+
+\[
+\boxed{V=\frac{4}{3}\pi R^3}
+\]
+\end{examplebox}
+
 \end{document}

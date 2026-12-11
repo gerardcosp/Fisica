@@ -55,12 +55,12 @@
 \contentsline {subsubsection}{\numberline {5.1.9}Resum de les xarxes}{47}{subsubsection.5.1.9}%
 \contentsline {subsection}{\numberline {5.2}Energia Reticular}{48}{subsection.5.2}%
 \contentsline {subsection}{\numberline {5.3}Polarització dels ions. Regles de Fajans}{49}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Grau d'hidratació dels compostos iònics}{49}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.4}Grau d'hidratació dels compostos iònics}{50}{subsection.5.4}%
 \contentsline {subsubsection}{\numberline {5.4.1}Entalpia d'hidratació}{50}{subsubsection.5.4.1}%
 \contentsline {subsection}{\numberline {5.5}Termodinàmica de la dissolució}{50}{subsection.5.5}%
 \contentsline {subsubsection}{\numberline {5.5.1}Exemple: halurs de sodi (25 °C)}{51}{subsubsection.5.5.1}%
 \contentsline {subsubsection}{\numberline {5.5.2}Efecte dels radis iònics}{51}{subsubsection.5.5.2}%
-\contentsline {section}{\numberline {6}Cinètica i Equilibri}{51}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Cinètica}{51}{subsection.6.1}%
+\contentsline {section}{\numberline {6}Cinètica i Equilibri}{52}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Cinètica}{52}{subsection.6.1}%
 \contentsline {subsubsection}{\numberline {6.1.1}Velocitat de Reacció}{52}{subsubsection.6.1.1}%
 \contentsline {subsubsection}{\numberline {6.1.2}Equació de Velocitat}{53}{subsubsection.6.1.2}%

@@ -119,6 +119,18 @@
 \pgfplotsset{compat=1.18}
 \graphicspath{{./images/}}
 
+\usepackage{etoolbox}
+
+\newif\ifbwfigures
+\bwfigurestrue % Blanc i negre
+% \bwfiguresfalse % Color original
+
+\ifbwfigures
+    \AtBeginEnvironment{tikzpicture}{%
+        \selectcolormodel{gray}%
+    }
+\fi %% Treure desp
+
 % -------------------------------------------------
 % COLORS & BOXES
 % -------------------------------------------------
@@ -1996,9 +2008,9 @@ La nostra percepció no és proporcional a l'intensitat per això creem una nova
 
 On $I_0$ és l'intensitat llindar a la que nosaltres escoltem algo $I_0 = 10^{-12} \frac{W}{m^2}$
 
-\subsection{Effecte Doppler}
+\subsection{Efecte Doppler}
 
-Quan un emissor es mou a una velocitat $\vec{v_F} = 0 / k$, un receptor que es mou a $\vec{v_R} = 0 / k$ és a dir sense velocitat o constant, rep una ona alterada i d'això n'anomenem \textbf{effecte Doppler}. (\textit{El front es mou})
+Quan un emissor es mou a una velocitat $\vec{v_F} = 0 / k$, un receptor que es mou a $\vec{v_R} = 0 / k$ és a dir sense velocitat o constant, rep una ona alterada i d'això n'anomenem \textbf{efecte Doppler}. (\textit{El front es mou})
 
 \begin{center}
 \begin{tikzpicture}[>=stealth]
@@ -2016,7 +2028,7 @@ Quan un emissor es mou a una velocitat $\vec{v_F} = 0 / k$, un receptor que es m
   \draw[cK, line width=0.5pt] (-4.4,0) -- (3.3,0);
   \foreach \n in {1,...,4}{
     \pgfmathsetmacro{\opw}{1-0.12*(\n-1)}
-    \draw[curve, cB, opacity=\opw] ({-\n*\vsrc},0) circle ({\n*\cwave});
+    \draw[curve, cK, opacity=\opw] ({-\n*\vsrc},0) circle ({\n*\cwave});
 }
 
   \foreach \n in {1,...,4}{
@@ -2116,7 +2128,7 @@ T\dfrac{c+u_F}{c-u_R},& \text{si la font s'allunya del receptor}
 \end{cases}
 \]
 
-Si tenim un effecte doppler amb desviat amb un angle $\varphi$ la velocitat del receptor sobre l'emissor frem la projecció per tant $u_r' = u_r\cos(\varphi)$
+Si tenim un efecte doppler amb desviat amb un angle $\varphi$ la velocitat del receptor sobre l'emissor frem la projecció per tant $u_r' = u_r\cos(\varphi)$
 
 \subsection{Ones de Xoc}
 
@@ -2481,12 +2493,816 @@ La velocitat de la llum $c = 299792458 m/s$ és una velocitat molt gran (ara ja 
 
 \section{Relativitat}
 
+El problema de la relativitat va sorgir quan a partir de la pre-relativitat es va arribar a la \textbf{constancia de la velocitat de la llum en el buit} $c = 3\cdot 10^8 m/s$. Llavors si un cos es mou a $v = \lambda c$ on lamda és proper a 1, $x = \lambda c t$ \textbf{el temps o l'espai ha de canviar perque c sigui constant.}. Per estudiar aquests canvis usarem les \textit{transformades de Lorentz} que ens ajuden canviar un sistema S a un altre S' que té velocitat propia $\lambda c$. 
+
+\textcolor{red}{\textbf{En un mateix sistema S o S' tots els seus rellotges estan sincronitzats només canvien quan canviem de sistema.}}
+
+En relativitat un \textbf{esdeveniment} és un punt puntual en l'espai amb coordenades, $\varepsilon (ct, x, y, z)$ aquest és un \textit{quadrivector} format per 4 components 1 temporal i 3 espacials.
+
+\subsection{Principis i Conseqüències}
+
+Al contrari que els principis de Galileu, Einstein va haver de definir uns nous conceptes per la seva relativitat.
+
+\begin{enumerate}
+  \item \textbf{Les lleis de la física no depenen del sistema de referència (inercial).} (ii) Un sistema de referència no pot ser afavorit respecte d'un altre mitjançant cap experiència. (iii) Les lleis de la física són covariants amb les transformades de Lorentz.
+  \item \textbf{La velocitat de la llum al buit, mesurada des de qualsevol SRI} és constant. El módul de c és un invariant $c=299792458m/s$.
+  
+  \textcolor{red}{\textbf{Ara bé quan $v<<c$ la mecànica Newtoniana dóna una boníssima descripció de la natura.}}
+\end{enumerate}
+
+\noindent Conseqüències:
+
+Aquests postulats sobretot el (2.) implica un canvi en com entenem l'espai-temps.
+
+\begin{itemize}
+
+\item \textbf{No simultaneïtat}
+
+  Si tenim un vagó (amb velocitat $V$) amb dos cossos que emeten simultàniament dos senyals lluminosos, un cap endavant i un altre cap enrere, amb $v_1 = -v_2$ i $\abs{v_1} = c$.
+
+  
+\begin{center}
+  
+  \begin{tikzpicture}[scale=0.92, line cap=round, line join=round]
+    \newcommand{\arr}[3]{%
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+      \fill[cR] (0.12,0) -- (-0.1,0.07) -- (-0.1,-0.07) -- cycle;
+    \end{scope}}
+
+  \newcommand{\flow}[3]{%
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+      \draw[cK, line width=2.5pt] (-0.9,0) -- (0,0);
+      \fill[cK] (0.2,0) -- (-0.1,0.16) -- (-0.1,-0.16) -- cycle;
+    \end{scope}}
+
+  \newcommand{\estrella}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \foreach \a in {0,45,90,135}
+        \draw[cR, line width=1.2pt] (\a:#3) -- ({\a+180}:#3);
+    \end{scope}}
+
+  \newcommand{\rellotge}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \draw[cK, line width=0.9pt, fill=white] (0,0) circle (0.27);
+      \begin{scope}[rotate={-(#3)}]
+        \draw[cK, line width=1pt] (0,0) -- (0,0.13);
+        \fill[cK] (0,0.23) -- (-0.065,0.1) -- (0.065,0.1) -- cycle;
+      \end{scope}
+    \end{scope}}
+
+  \newcommand{\vago}[2]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \draw[cK, line width=1.2pt, rounded corners=6pt]
+        (-3.5,-0.8) rectangle (3.5,0.85);
+      \foreach \x in {-2.7,-2.1,2.1,2.7}
+        \draw[cK, line width=0.9pt, fill=white]
+          (\x,-0.94) circle (0.13);
+    \end{scope}}
+
+    \vago{0}{0}
+
+     \node[cK, anchor=west, align=left] at (4.1,0.1)
+      {$t'_1=t'_2=\dfrac{d}{2c}$};
+
+    % Rellotges
+    \rellotge{-3.05}{0.45}{90}
+    \rellotge{0}{0.45}{90}
+    \rellotge{3.05}{0.45}{90}
+
+    % Emissió i propagació de la llum
+    \estrella{0}{-0.15}{0.17}
+    \draw[cR, line width=1.2pt] (0,-0.15) -- (-3.45,-0.15);
+    \draw[cR, line width=1.2pt] (0,-0.15) -- (3.45,-0.15);
+
+    \arr{-1.7}{-0.15}{180}
+    \arr{1.7}{-0.15}{0}
+
+    % Arribades
+    \estrella{-3.45}{-0.15}{0.17}
+    \estrella{3.45}{-0.15}{0.17}
+
+    % Distàncies
+    \draw[cK, <->] (-3.4,-1.15) -- (0,-1.15);
+    \draw[cK, <->] (0,-1.15) -- (3.4,-1.15);
+
+    \node[cK] at (-1.7,-1.4) {$d/2$};
+    \node[cK] at (1.7,-1.4) {$d/2$};
+
+    \node[cR] at (-1.75,0.15) {$c$};
+    \node[cR] at (1.75,0.15) {$c$};
 
 
-\subsection{Cinemàtica}
-\subsubsection{Transformades de Lorentz}
+  \end{tikzpicture}
+\end{center}
+
+
+  \textit{Dins del vagó}, com que els dos senyals recorren la mateixa distància fins als extrems, arriben alhora:
+  
+  \[
+  t = \frac{d}{2c}.
+  \]
+
+  Ara bé, si ens fixem en un observador situat \textit{fora del vagó}, aquest veu que el vagó s'està movent. Per tant, mentre la llum viatja, l'extrem davanter del vagó s'allunya del senyal i l'extrem posterior s'hi apropa. Tot i això, \textbf{la velocitat de la llum continua sent $c$ en tots dos sentits}, independentment del moviment de la font o de l'observador.
+
+ 
+
+\begin{center}
+  \begin{tikzpicture}[scale=0.92, line cap=round, line join=round]
+\newcommand{\arr}[3]{%
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+      \fill[cR] (0.12,0) -- (-0.1,0.07) -- (-0.1,-0.07) -- cycle;
+    \end{scope}}
+
+  \newcommand{\flow}[3]{%
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+      \draw[cK, line width=2.5pt] (-0.9,0) -- (0,0);
+      \fill[cK] (0.2,0) -- (-0.1,0.16) -- (-0.1,-0.16) -- cycle;
+    \end{scope}}
+
+  \newcommand{\estrella}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \foreach \a in {0,45,90,135}
+        \draw[cR, line width=1.2pt] (\a:#3) -- ({\a+180}:#3);
+    \end{scope}}
+
+  \newcommand{\rellotge}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \draw[cK, line width=0.9pt, fill=white] (0,0) circle (0.27);
+      \begin{scope}[rotate={-(#3)}]
+        \draw[cK, line width=1pt] (0,0) -- (0,0.13);
+        \fill[cK] (0,0.23) -- (-0.065,0.1) -- (0.065,0.1) -- cycle;
+      \end{scope}
+    \end{scope}}
+
+  \newcommand{\vago}[2]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \draw[cK, line width=1.2pt, rounded corners=6pt]
+        (-3.5,-0.8) rectangle (3.5,0.85);
+      \foreach \x in {-2.7,-2.1,2.1,2.7}
+        \draw[cK, line width=0.9pt, fill=white]
+          (\x,-0.94) circle (0.13);
+    \end{scope}}
+  
+
+    % Vagó en moviment
+    \vago{0.85}{0}
+
+    % Rellotges
+    \rellotge{-2.2}{0.45}{90}
+    \rellotge{0.85}{0.45}{54}
+    \rellotge{3.9}{0.45}{18}
+
+    % Senyal posterior: ja ha arribat
+    \draw[cR, line width=1.2pt] (-2.65,-0.15) -- (0.85,-0.15);
+    \arr{-1.2}{-0.15}{180}
+    \estrella{-2.65}{-0.15}{0.2}
+
+    % Senyal davanter: encara viatja
+    \draw[cR, line width=1.2pt] (0.85,-0.15) -- (2.65,-0.15);
+    \arr{2.4}{-0.15}{0}
+    \fill[cR] (2.65,-0.15) circle (0.07);
+
+    % Etiquetes
+
+    % Moviment del vagó
+    \flow{5.55}{0}{0}
+    \node[cK] at (5.1,0.35) {$V$};
+
+    % Temps
+    \node[cK, anchor=west] at (-3.5,-1.7)
+      {$t=t_1$};
+
+    \node[cK, anchor=west] at (1.2,-1.7)
+      {$t_1<t_2$};
+
+  \end{tikzpicture}
+\end{center}
+
+
+  Així doncs, l'observador exterior veu que el senyal que es dirigeix cap enrere arriba abans que el que es dirigeix cap endavant. Per tant, \textbf{els dos esdeveniments no són simultanis per a tots dos observadors}.
+
+  Això implica que la simultaneïtat depèn del sistema de referència: un esdeveniment que per a un observador passa en un mateix instant que un altre, per a un observador en moviment respecte d'ell pot passar abans o després. En altres paraules, \textit{el que per a un observador és present, per a un altre pot pertànyer al passat o al futur}. (Podem distingir amb les transformades de Lorentz)
+  \item \textbf{Dilatació de temps}
+  
+  Ara pensem en un altre vagó que es mou amb velocitat $V$ i té dos miralls al terra i al sostre, \textit{si mirem des de S'} el temps que tarda en anar i tornar un fotó és $t' = 2\frac{l}{c}$.
+\begin{center}
+\begin{tikzpicture}[scale=0.92, line cap=round, line join=round]
+\newcommand{\arr}[3]{%
+  \begin{scope}[shift={(#1,#2)}, rotate=#3]
+    \fill[cR] (0.12,0) -- (-0.1,0.07) -- (-0.1,-0.07) -- cycle;
+  \end{scope}}
+
+% Fletxa de moviment
+\newcommand{\flow}[3]{%
+  \begin{scope}[shift={(#1,#2)}, rotate=#3]
+    \draw[cK, line width=2.5pt] (-0.9,0) -- (0,0);
+    \fill[cK] (0.2,0) -- (-0.1,0.16) -- (-0.1,-0.16) -- cycle;
+  \end{scope}}
+
+% Estrella: esdeveniment
+\newcommand{\estrella}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \a in {0,45,90,135}
+      \draw[cR, line width=1.2pt] (\a:#3) -- ({\a+180}:#3);
+  \end{scope}}
+
+% Rellotge
+\newcommand{\rellotge}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[cK, line width=0.9pt, fill=white] (0,0) circle (0.27);
+    \begin{scope}[rotate={-(#3)}]
+      \draw[cK, line width=1pt] (0,0) -- (0,0.13);
+      \fill[cK] (0,0.23) -- (-0.065,0.1) -- (0.065,0.1) -- cycle;
+    \end{scope}
+  \end{scope}}
+
+% Estructura del rellotge de llum
+\newcommand{\mirallV}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[cK, line width=1.2pt] (-0.23,0) -- (0.23,0);
+    \foreach \x in {-0.16,-0.04,0.08,0.2}
+      \draw[cK, line width=0.6pt] (\x,0) -- ({\x-0.09},#3*0.12);
+  \end{scope}}
+
+% Estructura del vagó
+\newcommand{\vago}[2]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[cK, line width=1.2pt, rounded corners=6pt]
+      (-3.5,-1.25) rectangle (3.5,1.35);
+    \foreach \x in {-2.7,-2.1,2.1,2.7}
+      \draw[cK, line width=0.9pt, fill=white]
+        (\x,-1.38) circle (0.13);
+  \end{scope}}
+  
+  % Vagó
+  \vago{0}{0}
+
+  % Rellotges
+  \rellotge{-3.05}{1.65}{90}
+  \rellotge{0}{1.65}{90}
+  \rellotge{3.05}{1.65}{90}
+
+  % Mirall superior i inferior
+  \mirallV{0}{0.85}{1}
+  \mirallV{0}{-0.85}{-1}
+
+  % Trajectòria vertical de la llum
+  \draw[cR, line width=1.5pt] (0,-0.85) -- (0,0.85);
+
+  % Sentit de propagació
+  \arr{0}{0.35}{90}
+  \arr{0}{-0.35}{-90}
+
+  % Esdeveniments
+  \estrella{0}{-0.85}{0.18}
+  \estrella{0}{0.85}{0.18}
+
+  % Anotacions
+  \node[cR, anchor=west] at (0.35,0.85) {reflexió};
+  \node[cR, anchor=west] at (0.35,-0.85) {emissió i retorn};
+
+  \node[cK, anchor=west] at (1.0,0.15) {$l$};
+  \draw[cK, <->, line width=0.8pt] (0.55,-0.85) -- (0.55,0.85);
+
+  % Velocitat de la llum
+  \node[cR, anchor=west] at (-1.0,0) {$c$};
+
+  %
+
+\end{tikzpicture}
+\end{center}
+  Ara bé si ens posem en moviment $l$ canvia i ara $c$ canvia i ara és $\sqrt{c^2 - v^2}$ i per tant $t = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}}2\frac{l}{c}$. Per tant vist des de fora un esdeveniment, \textbf{el seu temps es dilata.} $\Delta t' = \gamma\Delta t$
+  
+  \begin{center}
+\begin{tikzpicture}[scale=0.92, line cap=round, line join=round]
+\newcommand{\arr}[3]{%
+  \begin{scope}[shift={(#1,#2)}, rotate=#3]
+    \fill[cR] (0.12,0) -- (-0.1,0.07) -- (-0.1,-0.07) -- cycle;
+  \end{scope}}
+
+% Fletxa de moviment
+\newcommand{\flow}[3]{%
+  \begin{scope}[shift={(#1,#2)}, rotate=#3]
+    \draw[cK, line width=2.5pt] (-0.9,0) -- (0,0);
+    \fill[cK] (0.2,0) -- (-0.1,0.16) -- (-0.1,-0.16) -- cycle;
+  \end{scope}}
+
+% Estrella: esdeveniment
+\newcommand{\estrella}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \a in {0,45,90,135}
+      \draw[cR, line width=1.2pt] (\a:#3) -- ({\a+180}:#3);
+  \end{scope}}
+
+% Rellotge
+\newcommand{\rellotge}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[cK, line width=0.9pt, fill=white] (0,0) circle (0.27);
+    \begin{scope}[rotate={-(#3)}]
+      \draw[cK, line width=1pt] (0,0) -- (0,0.13);
+      \fill[cK] (0,0.23) -- (-0.065,0.1) -- (0.065,0.1) -- cycle;
+    \end{scope}
+  \end{scope}}
+
+% Estructura del rellotge de llum
+\newcommand{\mirallV}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[cK, line width=1.2pt] (-0.23,0) -- (0.23,0);
+    \foreach \x in {-0.16,-0.04,0.08,0.2}
+      \draw[cK, line width=0.6pt] (\x,0) -- ({\x-0.09},#3*0.12);
+  \end{scope}}
+
+% Estructura del vagó
+\newcommand{\vago}[2]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[cK, line width=1.2pt, rounded corners=6pt]
+      (-3.5,-1.25) rectangle (3.5,1.35);
+    \foreach \x in {-2.7,-2.1,2.1,2.7}
+      \draw[cK, line width=0.9pt, fill=white]
+        (\x,-1.38) circle (0.13);
+  \end{scope}}
+
+  % Contorn del sistema
+  \draw[cK, line width=1.2pt, rounded corners=5pt]
+    (-3.8,-1.65) rectangle (5.0,1.85);
+
+  % Posicions successives del rellotge
+  % Posició inicial
+  \draw[cK, line width=1.2pt] (-2.65,-0.85) rectangle (-2.2,0.85);
+
+  % Posició intermèdia
+  \draw[cK, line width=1.2pt] (-0.25,-0.85) rectangle (0.2,0.85);
+
+  % Posició final
+  \draw[cK, line width=1.2pt] (2.15,-0.85) rectangle (2.6,0.85);
+
+  % Miralls superiors i inferiors
+  \mirallV{-2.425}{0.85}{1}
+  \mirallV{-2.425}{-0.85}{-1}
+
+  \mirallV{-0.025}{0.85}{1}
+  \mirallV{-0.025}{-0.85}{-1}
+
+  \mirallV{2.375}{0.85}{1}
+  \mirallV{2.375}{-0.85}{-1}
+
+  % Trajectòria diagonal de la llum
+  \draw[cR, line width=1.5pt]
+    (-2.425,-0.85) -- (-0.025,0.85) -- (2.375,-0.85);
+
+  % Sentit dels raigs
+  \arr{-1.25}{-0.02}{35}
+  \arr{1.15}{0.02}{-35}
+
+  % Esdeveniments
+  \estrella{-2.425}{-0.85}{0.18}
+  \estrella{-0.025}{0.85}{0.18}
+  \estrella{2.375}{-0.85}{0.18}
+
+  % Etiquetes dels esdeveniments
+  \node[cR, anchor=north] at (-2.425,-1.0) {$t=0$};
+  \node[cR, anchor=south] at (-0.025,1.05) {$t=\Delta t/2$};
+  \node[cR, anchor=north] at (2.375,-1.0) {$t=\Delta t$};
+
+  % Distància vertical
+  \draw[cK, <->, line width=0.8pt]
+    (3.0,-0.85) -- (3.0,0.85);
+  \node[cK, anchor=west] at (3.1,0) {$l$};
+
+  % Velocitat del vagó
+  \flow{4.0}{1.35}{0}
+  \node[cK, anchor=west] at (4.25,1.35) {$v$};
+
+  % Velocitat de la llum
+  \node[cR] at (-1.35,0.5) {$c$};
+  \node[cR] at (1.35,0.5) {$c$};
+
+\end{tikzpicture}
+\end{center}
+
+\item \textbf{Contracció de la longitud}
+
+  Imaginem una barra de longitud pròpia $l_0=l'$, és a dir, una barra que es troba en repòs respecte del sistema de referència $S'$. Per mesurar-ne la longitud, podem fer que un fotó recorri la barra d'un extrem a l'altre i torni al punt inicial.
+
+  \textit{Dins del sistema $S'$}, com que la barra està en repòs, el fotó recorre dues vegades la seva longitud pròpia. Per tant:
+
+  \[l'=ct' \therefore l'=\frac{ct'}{2}\]
+
+
+\begin{center}
+
+  % ---------- MACROS ----------
+  \newcommand{\estrella}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \fill[cR] (0,0) circle (#3*0.48);
+      \foreach \a in {0,45,...,315}
+        \draw[cR, line width=1.5pt]
+          ({#3*0.5*cos(\a)},{#3*0.5*sin(\a)}) --
+          ({#3*cos(\a)},{#3*sin(\a)});
+    \end{scope}}
+
+  \newcommand{\rellotge}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \draw[cK, line width=1.5pt, fill=white] (0,0) circle (0.23);
+      \draw[cK, line width=1.2pt] (0,0) -- (0.16,0.12);
+      \fill[cK] (0,0) circle (0.035);
+    \end{scope}}
+
+  \newcommand{\barra}[4]{%
+    \draw[cK, fill=cK!25, line width=0.9pt]
+      (#1,#2) rectangle (#3,{#2+#4});}
+
+  % ---------- DIBUIX ----------
+  \begin{tikzpicture}[line cap=round, line join=round]
+
+    % Barra en repòs
+    \barra{0}{0}{7}{0.48}
+
+    % Esdeveniments als extrems
+    \estrella{0}{0.24}{0.28}
+    \estrella{7}{0.24}{0.28}
+
+    % Rellotge
+    \rellotge{0.9}{0.24}{0}
+
+    % Longitud pròpia
+    \draw[cK, <->, line width=0.9pt]
+      (0,0.95) -- (7,0.95);
+    \node[cK] at (3.5,1.22) {$l'$};
+
+
+
+  \end{tikzpicture}
+\end{center}
+
+  
+  Ara bé, si observem aquesta mateixa barra des d'un sistema de referència $S$, respecte del qual es mou amb una velocitat $v$, hem de tenir en compte els \textbf{efectes relativistes}. En aquest cas, la barra es desplaça mentre el fotó viatja i, per tant, les distàncies recorregudes per la llum en cada sentit són diferents.
+
+  \textit{Des del sistema $S$}, durant el recorregut d'anada, la llum ha de perseguir l'extrem de la barra que s'allunya, mentre que, durant el recorregut de tornada, l'extrem oposat s'apropa a la llum. Així, podem expressar els dos recorreguts com:
+
+  \[l_1=(c-v)t_1\]
+
+  \[l_2=(c+v)t_2\]
+
+
+\begin{center}
+
+  % ---------- MACROS ----------
+  \newcommand{\estrella}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \fill[cR] (0,0) circle (#3*0.48);
+      \foreach \a in {0,45,...,315}
+        \draw[cR, line width=1.5pt]
+          ({#3*0.5*cos(\a)},{#3*0.5*sin(\a)}) --
+          ({#3*cos(\a)},{#3*sin(\a)});
+    \end{scope}}
+
+  \newcommand{\rellotge}[3]{%
+    \begin{scope}[shift={(#1,#2)}]
+      \draw[cK, line width=1.5pt, fill=white] (0,0) circle (0.23);
+      \draw[cK, line width=1.2pt] (0,0) -- (0.16,0.12);
+      \fill[cK] (0,0) circle (0.035);
+    \end{scope}}
+
+  \newcommand{\barra}[4]{%
+    \draw[cK, fill=cK!25, line width=0.9pt]
+      (#1,#2) rectangle (#3,{#2+#4});}
+
+  \newcommand{\flow}[3]{%
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+      \draw[cK, line width=2.5pt] (-0.8,0) -- (0,0);
+      \fill[cK] (0.18,0) -- (-0.1,0.14) -- (-0.1,-0.14) -- cycle;
+    \end{scope}}
+
+  % ---------- DIBUIX ----------
+  \begin{tikzpicture}[line cap=round, line join=round]
+
+    % Primera posició de la barra: emissió
+    \barra{0}{0.8}{5.5}{0.42}
+
+    % Estrelles dels extrems
+    \estrella{0}{1.01}{0.27}
+    \estrella{5.5}{1.01}{0.27}
+
+    % Llum cap endavant
+    \draw[cK, line width=1.3pt, ->] (0.35,1.01) -- (1.7,1.01);
+    \node[cK] at (1.05,1.28) {$c$};
+
+    % Longitud de la barra
+    \draw[cK, <->, line width=0.9pt]
+      (0,1.75) -- (5.5,1.75);
+    \node[cK] at (2.75,2.02) {$l$};
+
+    % Velocitat de la barra
+    \flow{6.5}{1.01}{0}
+    \node[cK] at (6.5,1.38) {$v$};
+
+    % Rellotge: temps d'anada
+    \rellotge{0}{-0.15}{0}
+    \node[cK, anchor=west] at (0.38,-0.15) {$t_1$};
+
+    % Segona posició de la barra: retorn
+    \barra{2.5}{-1.0}{8.0}{0.42}
+
+    % Estrelles dels extrems
+    \estrella{2.5}{-0.79}{0.27}
+    \estrella{8.0}{-0.79}{0.27}
+
+    % Llum cap enrere
+    \draw[cK, line width=1.3pt, <-] (7.65,-0.79) -- (6.3,-0.79);
+    \node[cK] at (6.95,-0.52) {$c$};
+
+    % Rellotge: temps total
+    \rellotge{2.5}{-1.75}{0}
+    \node[cK, anchor=west] at (2.88,-1.75)
+      {$t_1+t_2$};
+
+
+  \end{tikzpicture}
+\end{center}
+
+
+  Per tant, aïllant la longitud mesurada des del sistema $S$:
+
+  \[l=l'\sqrt{1-\frac{v^2}{c^2}}\]
+  
+\end{itemize}
+
+\subsection{Transformades de Lorentz}
+
+Les \textbf{transformacions de Lorentz} ens ajuden a descriure les coordenades d'un esdeveniment $\varepsilon(ct, x,y,z)$ en un altre sistema S' $\varepsilon'(ct',x',y',z')$, bàsicament són formules que es poden derivar dels conceptes generals de la relativitat.
+
+\begin{center}
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{c|c|c}
+\textbf{Magnitud} & \textbf{Directa ($S \rightarrow S'$)} & \textbf{Inversa ($S' \rightarrow S$)} \\
+\hline
+Posició $x$ &
+$x'=\gamma(x-vt)$ &
+$x=\gamma(x'+vt')$ \\
+
+Posició $y$ &
+$y'=y$ &
+$y=y'$ \\
+
+Posició $z$ &
+$z'=z$ &
+$z=z'$ \\
+
+Temps $t$ &
+$t'=\gamma\left(t-\dfrac{\beta x}{c}\right)$ &
+$t=\gamma\left(t'+\dfrac{\beta x'}{c}\right)$ \\
+
+\hline
+
+Velocitat $v_x$ &
+$u'_x=\dfrac{u_x-v}{1-\dfrac{u_xv}{c^2}}$ &
+$u_x=\dfrac{u'_x+v}{1+\dfrac{u'_xv}{c^2}}$ \\
+
+Velocitat $v_y$ &
+$u'_y=\dfrac{u_y}{\gamma\left(1-\dfrac{u_xv}{c^2}\right)}$ &
+$u_y=\dfrac{u'_y}{\gamma\left(1+\dfrac{u'_xv}{c^2}\right)}$ \\
+
+Velocitat $v_z$ &
+$u'_z=\dfrac{u_z}{\gamma\left(1-\dfrac{u_xv}{c^2}\right)}$ &
+$u_z=\dfrac{u'_z}{\gamma\left(1+\dfrac{u'_xv}{c^2}\right)}$
+\end{tabular}
+\end{center}
+
+\[
+\boxed{\gamma=\frac{1}{\sqrt{1-\frac{v^2}{c^2}}}}\boxed{\beta = \frac{v}{c}}
+\]
+
+Màtematicament ho podem entendre com una transformació al espai (\textit{als diagrames espai-temps}) amb l'aplicació lineal (l'anomenem $\Lambda$) o també la podem escriure en funció de \textit{funcions hiperbòliques;}
+
+\[\begin{pmatrix}
+  x'\\
+  ct'
+\end{pmatrix} = \begin{pmatrix}
+  \gamma & -\gamma\beta\\
+  -\gamma \beta & \gamma
+\end{pmatrix}\begin{pmatrix}
+  x\\
+  ct
+\end{pmatrix}\]
+
+\[\Lambda(\lambda) = \begin{pmatrix}
+  \cosh\lambda & -\sinh \lambda\\
+  -\sinh \lambda & \cosh \lambda
+\end{pmatrix}\]
+
+On es dona que $\beta = \tanh \lambda$.
+
+\subsubsection{Velocitat Relativa entre dos Cossos}
+
+Si tenim dos cossos que es mouen en un mateix sistema en comptes de prendre \textit{les dos velocitats i estudiar per separat} podem \textbf{prendre la velocitat relativa} i estudiar com es comporten.
+
+\[\boxed{\beta_{rel} = \frac{\beta_2 - \beta_1}{1-\beta_2\beta_1}}\]
+
+\textcolor{red}{\textbf{Hem de tenir en compte que si una és més gran que l'altre per doppler s'allunyaran o s'aproparan.}}
+
+\subsubsection{Diagrama Espai-Temps}
+
+Un diagrama espai temps és \textit{una representació visual} d'aquestes transformades de Lorentz en una \textbf{grid}. Ara dibuixem un "gràfic" on en el eix de les x trobem la posició ($x$) i en el de les y el temps ($ct$). 
+
+Aquí podem dibuixar el que els hi diem \textbf{worldlines} que són les trajectories de cada objecte al espai. Podem visualitzar una \textit{transformada de Lorentz} com una aplicació lineal que apreta l'espai al voltant de la velocitat a la que volem fixar S'. 
+
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line cap=round, line join=round]
+
+  % Eixos S
+  \draw[cK,->,thick] (-3,0) -- (3,0) node[right] {$x$};
+  \draw[cK,->,thick] (0,-2.5) -- (0,2.7) node[above] {$ct$};
+
+  % Eixos S'
+  \draw[cB,->,thick] (-2.4,-2.1) -- (2.4,2.1) node[right] {$x'$};
+  \draw[cB,->,thick] (-1.5,-2.5) -- (1.5,2.5) node[above] {$ct'$};
+
+  % Cons de llum
+  \draw[cR,dashed,thick] (-2.3,-2.3) -- (2.3,2.3);
+  \draw[cR,dashed,thick] (-2.3,2.3) -- (2.3,-2.3);
+
+  % Origen
+  \fill[cK] (0,0) circle (2pt);
+
+  % Etiquetes
+  \node[cR] at (2.5,2.7) {$x=ct$};
+  \node[cR] at (2.5,-2.5) {$x=-ct$};
+
+\end{tikzpicture}
+\end{center}
+
+Una demostració molt xula és que els vectors propis d'aquest diagrama són els que \textbf{coincideixen amb els vectors de la llum} $<(1,1),(1,-1)$ és a dir que són els que no canvïen.
+
+\begin{proof}
+Considerem la matriu de Lorentz $\Lambda=\begin{pmatrix}\gamma&-\beta\gamma\\-\beta\gamma&\gamma\end{pmatrix}$. Calculem els valors propis:
+
+\[
+\det(\Lambda-\lambda I)=(\gamma-\lambda)^2-\beta^2\gamma^2=0
+\]
+
+D'aquí obtenim $\lambda_1=\gamma(1-\beta)$ i $\lambda_2=\gamma(1+\beta)$.
+
+Per a $\lambda_1$, tenim $(\Lambda-\lambda_1 I)\vec{v}_1=0$, d'on resulta $a=b$. Per tant, $\vec{v}_1=\begin{pmatrix}1\\1\end{pmatrix}$.
+
+Per a $\lambda_2$, tenim $(\Lambda-\lambda_2 I)\vec{v}_2=0$, d'on resulta $a=-b$. Per tant, $\vec{v}_2=\begin{pmatrix}1\\-1\end{pmatrix}$.
+
+Aquests autovectors corresponen a les dues direccions de propagació de la llum, ja que $x=ct$ i $x=-ct$.
+\end{proof}
+
 \subsection{Dinàmica}
+
+En relativitat Einstein va veure que \textbf{massa i energia són complementaries.} $E\propto m$ i que \textit{"La massa és l'energia que conté el sistema, és un invariant."}. És a dir que va observar que els sistemes més energetics (olla a més temperatura, baldufa girant més ràpid) tenien més massa.
+
+\subsubsection{Energia i Moment Relativista}
+
+\[E = \gamma(u)mc^2\]
+\[\vec{p} = \gamma(u)m\vec{u}\]
+
+Si el cos no es mou, no té moment i la seva energia és \textbf{energia en repòs} $E = mc^2$ com que coneixem $m, \vec{u}$ podem tractar;
+
+\[m^2c^4 = E^2 - c^2p^2 \quad \therefore \quad E = \sqrt{p^2c^2+m^2c^4}\]
+
+Com un invariant així podem dividir i obtenir la fórmula, $\vec{u} = \frac{c^2\vec{p}}{E}$.
+
+\subsection{Energia i moment dels fotons}
+
+Com que els fotons tenen massa en repòs nul·la ($m=0$), la seva energia i el seu moment lineal es relacionen mitjançant:
+
+\[
+\boxed{
+E=hf,\qquad
+\vec{p}=\frac{hf}{c}\vec{n},\qquad
+E=c|\vec{p}|
+}
+\]
+
+On $h$ és la constant de Planck, $f$ la freqüència i $\vec{n}$ el vector unitari que indica la direcció de propagació del fotó. En dues dimensions, podem descompondre el moment lineal en les components $p_x$ i $p_y$.
+
+Igual que les posicions i els intervals de temps, l'energia i el moment lineal també es transformen mitjançant les transformacions de Lorentz. Si considerem que el sistema $S'$ es mou respecte de $S$ amb velocitat $v$ en la direcció de l'eix $x$, obtenim:
+
+\[\boxed{\begin{aligned}
+E' &= \gamma(v)(E-vp_x),\\
+p'_x &= \gamma(v)\left(p_x-\frac{vE}{c^2}\right),\\
+p'_y &= p_y.
+\end{aligned}}\]
+
+Aquestes transformacions permeten obtenir l'energia i el moment del fotó des del sistema de referència $S'$, mantenint-se la relació $E'=c|\vec{p}\,'|$.
+\subsubsection{Col·lisons}
+
+En la dinàmica relativista es poden donar col·lisons, desintegracions i altres fenòmens que com s'estudien a la \textbf{dinàmica newtoniana} depènen de \textit{la conservació de l'energia i del moment}.
+
+\begin{examplebox}{Desintegració en dues partícules}
+
+\begin{center}
+\begin{tikzpicture}
+  % particles
+  \node[ball] (p1) at (1.5,0) {$m_1$};
+  \node[ball, minimum size=1.5cm] (M) at (3.5,0) {$M$};
+  \node[ball] (p2) at (5.5,0) {$m_2$};
+
+  % velocities (blue)
+  \draw[cK] (p1.180) -- ++(180:1.3)
+    node[midway, above] {$\vec{v}_1$};
+  \draw[cK] (p2.0) -- ++(0:1.3)
+    node[midway, above] {$\vec{v}_2$};
+
+  % initial particle
+  \draw[cK!70!black, thin] (M.east) -- (p2.west);
+  \draw[cK!70!black, thin] (p1.east) -- (M.west);
+\end{tikzpicture}
+\end{center}
+
+Considerem una partícula inicial de massa $M$, en repòs, que es desintegra en dues partícules de masses $m_1$ i $m_2$, les quals surten en sentits oposats.
+
+Per la conservació del moment lineal:
+
+\[
+\vec{p}_1+\vec{p}_2=0
+\quad\Longrightarrow\quad
+|p_1|=|p_2|=p
+\]
+
+Per la conservació de l'energia:
+
+\[
+Mc^2=E_1+E_2
+\]
+
+Com que $E^2=p^2c^2+m^2c^4$, substituïm:
+
+\[
+Mc^2=
+\sqrt{p^2c^2+m_1^2c^4}
++
+\sqrt{p^2c^2+m_2^2c^4}
+\]
+
+Aïllant el moment lineal, obtenim:
+
+\[
+\boxed{
+p=\frac{c}{2M}
+\sqrt{
+\left[M^2-(m_1+m_2)^2\right]
+\left[M^2-(m_1-m_2)^2\right]
+}
+}
+\]
+
+Les energies de cadascuna de les partícules són:
+
+\[
+\boxed{
+\begin{aligned}
+E_1&=\frac{M^2+m_1^2-m_2^2}{2M}c^2,\\[6pt]
+E_2&=\frac{M^2+m_2^2-m_1^2}{2M}c^2.
+\end{aligned}
+}
+\]
+
+Finalment, podem calcular les velocitats a partir de la relació entre el moment i l'energia:
+
+\[
+u_1=\frac{pc^2}{E_1},
+\qquad
+u_2=\frac{pc^2}{E_2}
+\]
+
+Per tant, tot i que els mòduls dels moments són iguals, les velocitats seran diferents si les masses de les partícules també ho són.
+
+\end{examplebox}
+
+\textcolor{red}{\textbf{Un fotó que no te massa no es pot descomposar en dos o una massa, tampoc en dos fotons en sentits oposats perque el foto ja va a c i el de darrera anira mes lent i la conservació del momennt no es donarà, però si en fotons en el mateix sentit}}
+
+En alguns cops no podrem tenir prous equacions com incògnites i usarem un concepte anomenat \textbf{efecte compton}. Aquest ens relaciona la diferencia de longituds d'ona amb l'angle que xoca un fotó i una particula amb massa;
+
+\[\Delta \lambda = \frac{h}{mc}(1-\cos(\theta))\]
+
+Sempre que tenim un cos amb massa ens posem al seu sistema centre de massa així $\Delta p = 0$ per a qualsevol cas 
+
 \subsection{Doppler Relativista}
-\subsection{Relativitat General}
+
+Ara amb doppler relativista estudiem el canvi de freqüència (i per tant de $\lambda$)que pot tenir un fotò quan la font que l'expulsa es mou a velocitat $v$. Ara com que el fotó \textit{actua com a particula o ona} podem descriure un angle $\phi$ que és l'angle entre la velocitat del fotó i de la font.
+
+Donat tot aixó si representem aquest doppler ens queda que $\lambda_R = \gamma\lambda_E (1-\beta\cos\phi)$, que si desenvolupem podem trobar una formula general per la longitud d'ona i desprès mitjançant $cf = \lambda$ trobem la freqüència.
+
+\[\lambda_R = \lambda_F \frac{1-\beta\cos\phi}{\sqrt{(1-\beta^2)}}\]
+
+\noindent Cas 1: ($\phi = 0$), Van en el mateix sentit. (S'apropen)
+
+\[\lambda_R = \lambda_F \sqrt{\frac{1-\beta}{1+\beta}}\]
+
+\noindent Cas 1: ($\phi = \pi$), Van sentits oposats. (S'allunyen)
+
+\[\lambda_R = \lambda_F \sqrt{\frac{1+\beta}{1-\beta}}\]
+
+\noindent Cas 1: ($\phi = \frac{\pi}{2}$), Van en sentits perpendiculars.
+
+\[\lambda_R = \lambda_F \gamma\] 
+
+És a dir que parlem de contracció espacial normal.
+
+\subsection{La Paradoxa de les Bessones}
 
 \end{document}
