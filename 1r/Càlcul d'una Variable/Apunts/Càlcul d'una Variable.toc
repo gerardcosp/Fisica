@@ -45,5 +45,6 @@
 \contentsline {subsubsection}{\numberline {6.5.4}Integrals amb Canvi de Variable}{38}{subsubsection.6.5.4}%
 \contentsline {subsection}{\numberline {6.6}Integrals Impròpies}{39}{subsection.6.6}%
 \contentsline {subsubsection}{\numberline {6.6.1}Criteris de Convergencia}{40}{subsubsection.6.6.1}%
-\contentsline {subsection}{\numberline {6.7}Apliacions de les Integrals}{40}{subsection.6.7}%
-\contentsline {subsubsection}{\numberline {6.7.1}Sòlids de Revolució}{41}{subsubsection.6.7.1}%
+\contentsline {subsection}{\numberline {6.7}Apliacions de les Integrals}{41}{subsection.6.7}%
+\contentsline {subsubsection}{\numberline {6.7.1}Sòlids de Revolució}{42}{subsubsection.6.7.1}%
+\contentsline {section}{\numberline {7}Successions}{42}{section.7}%

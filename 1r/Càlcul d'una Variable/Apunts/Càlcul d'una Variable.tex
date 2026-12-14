@@ -2196,6 +2196,29 @@ Cal tenir en compte que \textbf{sempre que tinguem una integral impropia amb dos
 
 Volem buscar una forma fàcil de comparar la nostra funció $f$ amb una altra per determinar si \textit{convergeix o divergeix} en un entorn.
 
+Hauriem de saber que per polinomis es dona que;
+
+
+\[
+\begin{cases}
+\displaystyle
+\int_a^c \frac{1}{(x-a)^\alpha}\,dx
+\begin{cases}
+\text{Convergeix si } \alpha < 1\\
+\text{Divergeix si } \alpha \geq 1
+\end{cases}
+\\[1em]
+\displaystyle
+\int_a^{+\infty} \frac{1}{x^\alpha}\,dx
+\begin{cases}
+\text{Convergeix si } \alpha > 1\\
+\text{Divergeix si } \alpha \leq 1
+\end{cases}
+\end{cases}
+\]
+
+\noindent $\boxed{\text{DIVISIÓ DE FUNCIONS}}$
+
 Una de les formes d'estudiar-ho és \textbf{estudiar la divisió d'aquestes;}
 
 \[
@@ -2219,6 +2242,61 @@ L=+\infty
 \displaystyle\int_0^b g(x)\,dx \text{ divergeix}
 \end{cases}
 \]
+
+\noindent $\boxed{\text{APROXIMACIÓ D'INTEGRALS A SIMPLES}}$
+
+Simplifiquem (Usant Taylor, mètodes numérics o altres) la nostra integral per trobar una funciño $g(x)$ màxima (és a dir sempre prenent els termes que es fan més grans en aquell punt). I estudiem \textbf{com es comporta aquesta;} ($f(x)\leq g(x)$)
+
+\[
+\begin{cases}
+\text{Si } \displaystyle\int_a^b g(x)\,dx \text{ convergeix}
+&\Longrightarrow
+\displaystyle\int_a^b f(x)\,dx \text{ també convergeix}
+\\[8pt]
+\text{Si } \displaystyle\int_a^b f(x)\,dx \text{ divergeix}
+&\Longrightarrow
+\displaystyle\int_a^b g(x)\,dx \text{ també divergeix}
+\end{cases}
+\]
+
+\begin{examplebox}{}
+    Estudiem la convergència de la integral impròpia:
+    $\displaystyle\int_0^1 \frac{\tan^2(x)}{(1-\cos x)\sqrt{x}}\,dx$.
+
+    Desenvolupant mitjançant Taylor al voltant de $x=0$:
+    $\tan(x)=x+o(x)$ i $\cos(x)=1-\frac{x^2}{2}+o(x^2)$.
+
+    Per tant:
+    $\displaystyle\frac{\tan^2(x)}{(1-\cos x)\sqrt{x}}
+    =\frac{x^2+o(x^2)}{(\frac{x^2}{2}+o(x^2))\sqrt{x}}
+    \sim\frac{2}{\sqrt{x}}$.
+
+    Prenem com a funció de comparació $g(x)=\frac{2}{\sqrt{x}}$.
+    Estudiem la seva convergència:
+    $\displaystyle\int_0^1\frac{2}{\sqrt{x}}\,dx
+    =\left[4\sqrt{x}\right]_0^1=4$.
+
+    Com que la integral de comparació convergeix, pel criteri
+    de comparació pel límit, la integral original també convergeix.
+\end{examplebox}
+
+\begin{examplebox}{}
+    Estudiem la convergència de la integral impròpia:
+    $\displaystyle\int_0^1\frac{1}{x+x^2}\,dx$.
+
+    Quan $x\to0^+$, tenim que $x^2=o(x)$. Per tant, el terme
+    dominant del denominador és $x$ (si $x\to+\infty$, seria $x^2$):
+    $x+x^2\sim x$.
+
+    Prenem com a funció de comparació $g(x)=\frac{1}{x}$.
+    Estudiem la seva convergència:
+    $\displaystyle\int_0^1\frac{1}{x}\,dx
+    =\lim_{a\to0^+}\left[\ln(x)\right]_a^1
+    =\lim_{a\to0^+}(-\ln a)=+\infty$.
+
+    Com que la integral de comparació divergeix, pel criteri
+    de comparació pel límit, la integral original també divergeix.
+\end{examplebox}
 
 \subsection{Apliacions de les Integrals}
 
@@ -2245,7 +2323,7 @@ Si volem calcular un volum en física, haurem de fer servir una integral triple 
 
 Però si podem separar el volum en llesques amb àrea $A(x)$ (amb un gruix infinitessimal) podem fer que l'integral volum sigui $\int_{a}^{b} A(x)dx$. per tant l'únic que ens queda és trobar la funció $A(x)$.
 
-\begin{examplebox}
+\begin{examplebox}{}
 
 Considerem una circumferència de radi $R$:
 \[
@@ -2276,5 +2354,7 @@ V&=\int_{-R}^{R}A(x)\,dx\\
 \boxed{V=\frac{4}{3}\pi R^3}
 \]
 \end{examplebox}
+
+\section{Successions}
 
 \end{document}
