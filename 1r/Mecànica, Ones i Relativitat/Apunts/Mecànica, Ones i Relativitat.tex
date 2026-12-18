@@ -369,7 +369,7 @@ En qualsevol sistema de coordenades, els vectors \textbf{$\vec{i}, \vec{j}, \vec
 \end{tikzpicture}
 \end{center}
 
-Quan algo es mou o canvia és degut al temps (esdevé funció del temps).
+Quan alguna cosa es mou o canvia és degut al temps (esdevé funció del temps).
 
 Per tant podem dir que;
 
@@ -378,14 +378,14 @@ Per tant podem dir que;
 I anomenem a aquesta igualtat, \textbf{equació del moviment}.
 
 \begin{examplebox}{1}
-    Una particula descriu una corba $\vec{r}(t) = R\cos(\omega t)\vec{i} + R\sin(\omega t)\vec{j}$ si pensem una mica, \textbf{és un document en dos dimensions}. Per saber la trajectoria calculem $\abs{\vec{r}(t)}$ i amb l'identitat pitagòrica ens queda que la trajectoria respecte l'origen és $R^2$ que no és més que una constant ($x = R\cos(\omega t), y = R\sin (\omega t) \therefore x^2 + y^2 = R^2$ i per tant $\forall t \abs{\vec{r}} = R$).
+    Una particula descriu una corba $\vec{r}(t) = R\cos(\omega t)\vec{i} + R\sin(\omega t)\vec{j}$ si pensem una mica, \textbf{és un moviment en dos dimensions}. Per saber la trajectoria calculem $\abs{\vec{r}(t)}$ i amb l'identitat pitagòrica ens queda que la trajectoria respecte l'origen és $R^2$ que no és més que una constant ($x = R\cos(\omega t), y = R\sin (\omega t) \therefore x^2 + y^2 = R^2$ i per tant $\forall t \abs{\vec{r}} = R$).
 
     Si pensem encara una mica més la trajectoria constant i que sempre té la mateixa distàncai és la circular per tant aquella igualtat determina un \textbf{moviment circular}
 \end{examplebox}
 
 \subsection{Velocitats}
 
-Quan hi ha un canvi en el temps i un canvi en la posició ($\Delta t, \Delta \vec{r}$) Apareix un vector $\vec{v}$ que també depèn de t i ens diu com ha canviar la posició en aquell temps. El vector apuntarà en direcció a la secant entre els vectors $\vec{r_0}, \vec{r_1}$ i és calcula de manera $v_m = \frac{\Delta \vec{r}}{\Delta t}$, tot i que si fem una volta circular i acabem al mateix lloc que començem no vol dir que $\vec{v}_m = \frac{\vec{r}_i - \vec{r}_f}{\Delta t} = \frac{0}{\Delta t} = 0$
+Quan hi ha un canvi en el temps i un canvi en la posició ($\Delta t, \Delta \vec{r}$) Apareix un vector $\vec{v}$ que també depèn de t i ens diu com ha canviar la posició en aquell temps. El vector apuntarà en direcció a la secant entre els vectors $\vec{r_0}, \vec{r_1}$ i és calcula de manera $v_m = \frac{\Delta \vec{r}}{\Delta t}$, tot i que si fem una volta circular i acabem al mateix lloc que començem vol dir que $\vec{v}_m = \frac{\vec{r}_f - \vec{r}_i}{\Delta t} = \frac{0}{\Delta t} = 0$
 
 \begin{center}
 \begin{tikzpicture}
@@ -399,11 +399,11 @@ Quan hi ha un canvi en el temps i un canvi en la posició ($\Delta t, \Delta \ve
 \end{tikzpicture}
 \end{center}
 
-Ara. \textbf{I si fem aquest intèrval $\Delta t$ infinitéssimament petit?} és a dir plantejem el límit.
+Ara. \textbf{I si fem aquest interval $\Delta t$ infinitéssimament petit?} és a dir plantejem el límit.
 
 $\vec{v}(t) \equiv \lim_{\Delta t \rightarrow 0} \frac{\Delta \vec{r}}{\Delta t} = \dot{\vec{r}}(t)$
 
-Que bàsicament ens dona el canvi de posició respeccte el petitíssim canvi de temps, donant així una \textbf{velocitat instantània}. Com que aquesta fa que l'intèrval de $\vec{r}(t)$ estigui més junt, el vector velocitat passa a \textit{ser tangent a la trajectoria}.
+Que bàsicament ens dona el canvi de posició respecte el petitíssim canvi de temps, donant així una \textbf{velocitat instantània}. Com que aquesta fa que l'interval de $\vec{r}(t)$ estigui més junt, el vector velocitat passa a \textit{ser tangent a la trajectoria}.
 
 \begin{center}
 \begin{tikzpicture}
@@ -422,7 +422,7 @@ Parlem de \textbf{celeritat o rapidesa} quan fem el mòdul del vector velocitat.
 
 \subsection{Acceleracions}
 
-Quan hi ha un canvi en el temps i un canvi en la velocitat ($\Delta t, \Delta \dot{\vec{r}}$) Apareix un vector $\vec{a}$ que també depèn de t i ens diu com ha canviar la velocitat en aquell temps. El vector no sempre apuntarà en direcció a la secant entre els vectors $\dot{\vec{r_0}}, \dot{\vec{r_1}}$ i és calcula de manera $a_m = \frac{\Delta \dot{\vec{r}}}{\Delta t}$.
+Quan hi ha un canvi en el temps i un canvi en la velocitat ($\Delta t, \Delta \dot{\vec{r}}$) Apareix un vector $\vec{a}$ que també depèn de t i ens diu com ha canviar la velocitat en aquell temps. El vector apuntarà en direcció a la secant entre els vectors $\dot{\vec{r_0}}, \dot{\vec{r_1}}$ i és calcula de manera $a_m = \frac{\Delta \dot{\vec{r}}}{\Delta t}$.
 
 \begin{center}
 \begin{tikzpicture}
@@ -433,11 +433,11 @@ Quan hi ha un canvi en el temps i un canvi en la velocitat ($\Delta t, \Delta \d
 \end{tikzpicture}
 \end{center}
 
-Ara. \textbf{I si fem aquest intèrval $\Delta t$ infinitéssimament petit?} és a dir plantejem el límit.
+Ara. \textbf{I si fem aquest interval $\Delta t$ infinitéssimament petit?} és a dir plantejem el límit.
 
 $\vec{a}(t) \equiv \lim_{\Delta t \rightarrow 0} \frac{\Delta \dot{\vec{r}}}{\Delta t} = \ddot{\vec{r}}(t)$
 
-Que bàsicament ens dona el canvi de velocitat respeccte el petitíssim canvi de temps, donant així una \textbf{acceleració instantània}. Aquest vector $\vec{a}$ no ha d'apuntar a la tangent de trajectoria, de fet apunta a la tangent de velocitat i el seu sentit és totalment arbitrari. Podem \textbf{desglossar} l'acceleració (al igual que fem amb les components d'una força) en \textit{$a_t$} que és l'acceleració tangencial que segueix la tangent del moviment i \textit{$a_n$} que és la normal que forma un angle de $\frac{\pi}{2}rad$ amb la tangencial.
+Que bàsicament ens dona el canvi de velocitat respecte el petitíssim canvi de temps, donant així una \textbf{acceleració instantània}. Aquest vector $\vec{a}$ apunta cap a la concavitat de la corba. Podem \textbf{desglossar} l'acceleració (al igual que fem amb les components d'una força) en \textit{$a_t$} que és l'acceleració tangencial que segueix la tangent del moviment i \textit{$a_n$} que és la normal que forma un angle de $\frac{\pi}{2}rad$ amb la tangencial.
 
 \begin{center}
 \begin{tikzpicture}
@@ -503,7 +503,7 @@ Aquí l'acceleració és constant per tant hem de trobar una expressió en funci
 
 \subsection{Canvis en els sistemes de referència}
 
-Podem escollir el nostre sistema de referència com vulguem pero estem \textbf{obligats a donar la referència}. Per crear el nostre sistema de referència fem ús de dos axiomes que no funcionen en la Relativitat d'Einstein; 
+Podem escollir el nostre sistema de referència com vulguem però estem \textbf{obligats a donar la referència}. Per crear el nostre sistema de referència fem ús de dos axiomes que no funcionen en la Relativitat d'Einstein; 
 
 \begin{itemize}
     \item Axioma I: El temps és absolut (\textit{transcorre al mateix ritme per tothom})
@@ -528,13 +528,13 @@ Si definim 2 bases (R i R') que es diferencien pel vector que depèn del temps $
 \end{tikzpicture}
 \end{center}
 
-Si el nostre sistema R' es mou a una velocitat V' constant, només necesitarem que $\vec{R'} = \vec{V'}t$ on V' pot ser qualsevol velocitat en el nostre sistema inicial per facilitar-nos la feina.
+Si el nostre sistema R' es mou a una velocitat V' constant, només necessitarem que $\vec{R'}(t) = \vec{V'}t$ on V' pot ser qualsevol velocitat en el nostre sistema inicial per facilitar-nos la feina.
 
 Podem distingir \textbf{dos tipus de sistema}.
 
 \begin{itemize}
     \item \textbf{Inercials}; El sistema \textit{es troba o en repòs o en velocitat constant}, per tant la 2a Llei de Newton no es veu alterada de cap manera. $\Sigma \vec{F} = m\vec{a}$
-    \item \textbf{No Inercials}; El sistema \textit{experimenta una acceleració} $\ddot{\vec{R'}}$ i per tant, en un sistema de referència no inercial, la segona llei de Newton es pot aplicar introduint les forces fictícies corresponents. Aquestes forces apareixen a causa de l’acceleració del sistema de referència i no són forces d’interacció entre dos cossos. La 2a es manté pero hem d'afegir $\Sigma \vec{F} - m\ddot{\vec{R'}} = m\vec{a}$ on podem dir que $-m\ddot{\vec{R'}} = F_{\text{inèrcia}}$ que és una força "inventada" (\textbf{no existeix pero s'experimenta}).
+    \item \textbf{No Inercials}; El sistema \textit{experimenta una acceleració} $\ddot{\vec{R'}}$ i per tant, en un sistema de referència no inercial, la segona llei de Newton es pot aplicar introduint les forces fictícies corresponents. Aquestes forces apareixen a causa de l’acceleració del sistema de referència i no són forces d’interacció entre dos cossos. La 2a es manté però hem d'afegir $\Sigma \vec{F} - m\ddot{\vec{R'}} = m\vec{a}$ on podem dir que $-m\ddot{\vec{R'}} = F_{\text{inèrcia}}$ que és una força "inventada" (\textbf{no existeix però s'experimenta}).
 \end{itemize}
 
 \begin{center}
@@ -552,7 +552,7 @@ Podem distingir \textbf{dos tipus de sistema}.
 \end{center}
 
 \begin{proof}
-    Si tenim les coordenades \textbf{R} i \textbf{R'}, un sistema inercial té unes cordenades;
+    Si tenim les coordenades \textbf{R} i \textbf{R'}, un sistema inercial té unes coordenades;
 
     $ \begin{pmatrix}
 \vec{r} = \vec{r'} + \vec{R} \\
@@ -561,16 +561,16 @@ Podem distingir \textbf{dos tipus de sistema}.
 \end{pmatrix}  $
 
 En els sistemes inercials sabem que $\frac{\vec{F}}{m} = \ddot{\vec{r'}} + \ddot{\vec{R}}$ com que $\ddot{\vec{R}}$ és 0 $\vec{F} = m\ddot{\vec{r'}}= m \ddot{\vec{r}}$
-En els sistemes no inercials com que $\ddot{\vec{R}} \neq 0$, obtenim que $\vec{F} -m\ddot{\vec{R}} = m \ddot{\vec{r}}$ on podem anomenar,
+En els sistemes no inercials com que $\ddot{\vec{R}} \neq 0$, obtenim que $\vec{F} -m\ddot{\vec{R}} = m \ddot{\vec{r}'}$ on podem anomenar,
 
-\[\text{Força Intercial =} -m \ddot{\vec{R}}\]
+\[\text{Força Inercial =} -m \ddot{\vec{R}}\]
 
-De manera que obtenim $\vec{F} + \vec{F_i} = m \ddot{\vec{r}}$
+De manera que obtenim $\vec{F} + \vec{F_i} = m \ddot{\vec{r}'}$
 \end{proof}
 
 \subsection{MCU i MCUA}
 
-Poso el MCU i MCUA dins d'aquesta secció ja que per aquests moviments hem de fer un petit canvi de base a cordenades polars.
+Poso el MCU i MCUA dins d'aquesta secció ja que per aquests moviments hem de fer un petit canvi de base a coordenades polars.
 
 \begin{center}
 \begin{tikzpicture}
@@ -586,30 +586,31 @@ Poso el MCU i MCUA dins d'aquesta secció ja que per aquests moviments hem de fe
 \end{tikzpicture}
 \end{center}
 
-Si en les \textbf{cordenades cartesianes} necesitem \textit{(x,y)}, en les polars necessitem \textit{(r, $\varphi$)}, on r és el mòdul del vector posició i definim que,
+Si en les \textbf{coordenades cartesianes} necessitem \textit{(x,y)}, en les polars necessitem \textit{(r, $\varphi$)}, on r és el mòdul del vector posició i definim que,
 
 $x = r\cos \varphi$
 
 $y = r\sin \varphi$
 
-Com tota base, necesita \textbf{vectors unitaris}, si en la grafica 1 dibuixem els vectors directors, ens surten seguint la linea del vector r i el normal a la linea, definim cadascun com.
+Com tota base, necessita \textbf{vectors unitaris}, si en la grafica 1 dibuixem els vectors directors, ens surten seguint la linea del vector r i el normal a la linea, definim cadascun com.
 
 $e_r = (\cos \varphi, \sin \varphi)$
 
 $e_\varphi = (-\sin \varphi, \cos \varphi)$
 
-Recordem que per molt que hi hagi una velocitat tangencial que existeixi $v$ es crea una acceleració centripeta de manera que \textbf{es crea una força}.
+Recordem que per molt que hi hagi una velocitat tangencial que existeixi $v$ aquest canvi de sentit de la velocitat \textbf{genera una força.}
 
 Podem veure fàcilment que $\vec{e_r}, \vec{e_{\varphi}}$ depenen de $\varphi$ i del temps, de manera que $\dv{}{t}\vec{e_r} = \dot{\varphi} \vec{e_{\varphi}}$ i que $\dv{}{t}\vec{e_{\varphi}} = -\dot{\varphi} \vec{ e_{r}}$ de manera que podem descriure un vector \textbf{$\vec{r} = r\vec{e_r}$} i derivar-lo respecte del temps per \textbf{obtenir la velocitat.}
 
 \begin{proof}
+Donat un radi $r$ constant ($\dot{r} = 0$).
 \[\vec{v} = \dot{\vec{r}} = \dv{}{t}r\vec{e_r} = r \dot{\varphi}\vec{e_\varphi}\]
 \[\dot{\varphi} \equiv \omega\]
 \end{proof}
 
 Equivalentment si volem trobar la velocitat a un lloc diferent del centre de masses d'un cos podem fer $\vec{v_e} = \vec{v}_{cm} + \vec{\omega}\cross\vec{r}$.
 
-En coordenades polars, la velocitat té una component radial, associada al canvi de distància respecte de l’origen, i una component tangencial, associada al canvi de l’angle. Si el radi és constant, la velocitat és exclusivament tangencial i el seu mòdul és $v=R\omega$. Ara, quan apareix un canvi en la velocitat apareix una acceleració, tal i com hem descrit als altres moviments, pero ara com que $\omega$ i $\vec{e_{\varphi}}$ depenen de temps és dona la regla del producte
+En coordenades polars, la velocitat té una component radial, associada al canvi de distància respecte de l’origen, i una component tangencial, associada al canvi de l’angle. Si el radi és constant, la velocitat és exclusivament tangencial i el seu mòdul és $v=R\omega$. Ara, quan apareix un canvi en la velocitat apareix una acceleració, tal i com hem descrit als altres moviments, però ara com que $\omega$ i $\vec{e_{\varphi}}$ depenen de temps és dona la regla del producte
 
 \begin{center}
 \begin{tikzpicture}
@@ -626,6 +627,7 @@ En coordenades polars, la velocitat té una component radial, associada al canvi
 \end{center}
 
 \begin{proof}
+    Donat un radi $r$ constant ($\dot{r} = 0$).
     \[\vec{a} = \dot{\vec{v}} = \ddot{\vec{r}} = r\ddot{\varphi}\vec{e_{\varphi}} - r\dot{\varphi}\dot{\varphi} \vec{e_r}\]
     \[\ddot{\varphi} \equiv \alpha\]
 \end{proof}
@@ -675,15 +677,15 @@ Donat $r(t)$ podem trobar $v(t)$ fàcilment derivant la posció. Amb això podem
 \end{center}
 
 \begin{proof}
-    \[\abs{\vec{e_1}}^2 = 1\]
-    \[\dv{}{t}\abs{\vec{e_1}}^2 = 1  \]
-    \[2 \abs{\dot{\vec{e_1}}} \cdot \abs{\vec{e_1}} = 0\]
+    \[\vec{e_1}^2 = 1\]
+    \[\dv{}{t}\vec{e_1}^2 = 1  \]
+    \[2 \dot{\vec{e_1}} \cdot \vec{e_1} = 0\]
 \end{proof}
 
 Quan ja tenim la nostra base, per definició donem la velocitat com $\vec{v}(t) = v\vec{e_1}$. I simplement si volem trobar l'acceleració derivem usant la regla de la cadena;
 
 \[\vec{a}(t) = \dot{\vec{v}}(t) = \dot{v}\vec{e_1} + v\dot{\vec{e_1}}\]
-\[R = \frac{\vec{v}}{\vec{e_2}}\]
+\[R = \frac{\abs{\vec{v}}}{\abs{\vec{e_2}}}\]
 \[\vec{a}(t) = \dot{\vec{v}}(t) = \dot{v}\vec{e_1} + \frac{v^2}{R}{\vec{e_2}}\]
 
 On un altre cop tenim l'acceleració tangencial i l'acceleració normal una apuntant en cada direcció i el mòdul d'aquestes indica l'acceleració del nostre cos.
@@ -692,13 +694,13 @@ Denominem $\kappa$ al recíproc del Radi de corbatura, $\kappa$ (en $m^-1$) ens 
 
 Si ens fixem amb com definim \textbf{els vectors de frenet} en l'espai amb $\varphi$, $\vec{e_1} = \vec{i}\cos \varphi + \vec{j} \sin \varphi$, de manera que $\abs{\vec{e_1}} = \dot{\varphi}$, per tant;
 
-\[\boxed{k = \frac{\abs{\vec{e_1}}}{\abs{\vec{v}}}}, \boxed{R = \frac{\abs{\vec{v}}}{\abs{\vec{e_1}}}}\]
+\[\boxed{k = \frac{\abs{\dot{\vec{e_1}}}}{\abs{\vec{v}}}}, \boxed{R = \frac{\abs{\vec{v}}}{\abs{\dot{\vec{e_1}}}}}\]
 
 Aquest radi de corbatura normalment s'escriu $R(t)$, ja que com hem vist \textbf{els vectors de frenet depenen del temps} i de la velocitat, si R no canvia estem parlant d'un moviment circular, sinó  el radi canvia i la corbatura també.
 
 \subsection{Distàncies}
 
-Si sabem que $\vec{v} = \dv{\vec{r}}{t}$ doncs quan afegim tots els trossos \textbf{dr} en una integral podem obtenir la distància recorregura $\int_{t_0}^{t} v(t) dt$. 
+Si sabem que $\vec{v} = \dv{\vec{r}}{t}$ doncs quan afegim tots els trossos \textbf{dr} en una integral podem obtenir la distància recorregura $\int_{t_0}^{t} \abs{v(t)} dt$. 
 
 \begin{center}
 \begin{tikzpicture}
@@ -712,11 +714,11 @@ Si sabem que $\vec{v} = \dv{\vec{r}}{t}$ doncs quan afegim tots els trossos \tex
 \end{tikzpicture}
 \end{center}
 
-Pero que fem quan no ens parlen de temps i ens donen una funció arbitraria? Doncs proposem x = t, de manera que desenvolupant.
+Però que fem quan no ens parlen de temps i ens donen una funció arbitraria? Doncs proposem x = t, de manera que desenvolupant.
 
 \begin{proof}
     \[\dot{x} = \dv{x}{x} = 1, \dot{y} = \dv{y}{x} = y'\]
-    \[\int_{x_0}^{x} \abs{\dot{x}\vec{i} + \dot{y}\vec{j}} = \int_{x_0}^{x} \sqrt{1+y'}\]
+    \[\int_{x_0}^{x} \abs{\dot{x}\vec{i} + \dot{y}\vec{j}} dx = \int_{x_0}^{x} \sqrt{1+y'^2}dx\]
 \end{proof}
 
 Per acabar podem distingir magnituds que \textbf{depenen del temps} com;
@@ -735,11 +737,11 @@ Dels que \textbf{no depenen del temps};
 
 \subsection{Casos Particulars}
 
-Aquests són problemes típics o cassos particulars que poden aparèixer al examen i tenen una forma sistemàtica de resoldre
+Aquests són problemes típics o casos particulars que poden aparèixer al examen i tenen una forma sistemàtica de resoldre
 
 \subsubsection{Politjes}
 
-En un sistema de politjes \textbf{asumim que la longitud $L$ de la corda és constant}, de manera que podem crear un sistema d'equacions amb $s_n \leftrightarrow \Sigma s_n = L$ on relacionem les longituds $s_n$ amb $y_n$ que és la posició de les politjes i que $\dot{y_n} = v_n$ per trobar la relació entre velocitats.
+En un sistema de politjes \textbf{assumim que la longitud $L$ de la corda és constant}, de manera que podem crear un sistema d'equacions amb $s_n \leftrightarrow \Sigma s_n = L$ on relacionem les longituds $s_n$ amb $y_n$ que és la posició de les politjes i que $\dot{y_n} = v_n$ per trobar la relació entre velocitats.
 
 \begin{center}
 \begin{tikzpicture}
@@ -757,7 +759,7 @@ En un sistema de politjes \textbf{asumim que la longitud $L$ de la corda és con
 \end{center}
 
 \[ \dot{y_1} \equiv \mp v_1\]
-\[\dot{y_1} \equiv \pm v_2\]
+\[\dot{y_2} \equiv \pm v_2\]
 
 \section{Dinàmica}
 
@@ -793,12 +795,12 @@ El que realment es vol trobar és la força que pertorba aquell cos i li dona un
 \begin{itemize}
     \item $F = G\frac{Mm}{r^2}$
     \item $F = -k\Delta x$
-    \item $F = qvB$
+    \item $F = qvB (\leftrightarrow v \perp B)$
 \end{itemize}
 
 \subsection{Forces}
 
-Sobre qualsevol cos pot actuar una força. A prop de la superfície terrestre, la Terra exerceix sobre un cos una força gravitatòria anomenada pes. Quan el cos està en contacte amb una superfície, aquesta pot exercir-hi una força normal perpendicular a la superfície de contacte. El pes i la força normal actuen sobre el mateix cos, de manera que no constitueixen un parell d’acció-reacció. La força de reacció al pes és la força gravitatòria que el cos exerceix sobre la Terra, aquesta força, naturalment, genera una força en sentit oposat com a reacció d'aquella. L'acceleració que obté la terra del pes d'un objecte X és infinitéssimament petita per això mai es té en compte.
+Sobre qualsevol cos pot actuar una força. A prop de la superfície terrestre, la Terra exerceix sobre un cos una força gravitatòria anomenada pes. Quan el cos està en contacte amb una superfície, aquesta pot exercir-hi una força normal perpendicular a la superfície de contacte. El pes i la força normal actuen sobre el mateix cos, de manera que no constitueixen un parell d’acció-reacció. La força de reacció al pes és la força gravitatòria que el cos exerceix sobre la Terra. L'acceleració que obté la terra del pes d'un objecte X és infinitéssimament petita per això mai es té en compte.
 
 \[P = P' \leftrightarrow m_T \cdot a_t = m_X \cdot g\]
 
@@ -839,7 +841,7 @@ On agafa el vector director entre els dos cossos (Cos Origen - Cos Afectat), li 
 
 \subsubsection{Gravetat Artificial}
 
-Es pot crear un \textbf{pes artficial} si tenim una esfera on el producte $R\omega^2 = g$ que és la força de la gravetat sempre i quant el moviment del observador sigui solidari al de la roda.
+Es pot crear un \textbf{pes artficial} si tenim una esfera on el producte $R\omega^2 = g$ que és l'acceleració de la gravetat sempre i quant el moviment del observador sigui solidari al de la roda.
 
 Si $R\downarrow, P\downarrow$
 
@@ -847,7 +849,7 @@ Si $\omega \downarrow (\text{ha de}), R \uparrow$
 
 \subsubsection{Cancelació de la Gravetat}
 
-En alguns moments, els efectes de la gravetat $g$ poden semblar indistingibles (\textbf{caiguda lliure}). Segons un teorema la \textit{massa gravitatoria (la massa d'un cos que experimenta la gravetat)} i la \textit{massa inercial (la massa que obté una acceleració)} són les mateixes de manera que en $F = ma = G\frac{Mm}{r^2}$ es simplifiquen i obtenim $\vec{a} = -G\frac{M}{r^2} \vec{u_r}$
+En alguns moments, els efectes de la gravetat $g$ poden semblar indistingibles (\textbf{caiguda lliure}). Segons un principi d'equivalència la \textit{massa gravitatoria (la massa d'un cos que experimenta la gravetat)} i la \textit{massa inercial (la massa que obté una acceleració)} són les mateixes de manera que en $F = ma = G\frac{Mm}{r^2}$ es simplifiquen i obtenim $\vec{a} = -G\frac{M}{r^2} \vec{u_r}$
 
 En caiguda lliure, un cos està sotmès essencialment a la força gravitatòria i té una acceleració $\vec a=\vec g$. Si tant el cos com el seu entorn cauen amb la mateixa acceleració, la força normal pot ser nul·la i es produeix una situació d’ingravidesa aparent. Això no significa que la gravetat hagi desaparegut.
 
@@ -875,13 +877,14 @@ mg-N=mg
 
 \subsection{Forces de Fregament}
 
-En qualevol cos que es mou \textbf{sobre una superficie}. Com que les superficies mai són completament regulars, experimenta \textit{una restricció} alhora de moure's. Si dibuixem la força de fregament en sentit oposat no vol dir que es mou la contrari, ja que \textbf{és proporcional a la força que fa moure l'objecte}.
+En qualevol cos que es mou \textbf{sobre una superficie}. Com que les superficies mai són completament regulars, experimenta \textit{una restricció} alhora de moure's. Si dibuixem la força de fregament en sentit oposat no vol dir que es mou la contrari, ja que \textbf{és proporcional a la força normal que rep l'objecte}.
 
 La força de fregament s’oposa al lliscament relatiu o a la tendència al lliscament entre les superfícies en contacte. El fregament estàtic pot existir encara que el cos estigui en repòs i no hi hagi cap força horitzontal aplicada, i s’ajusta al valor necessari per impedir el lliscament fins a un màxim.
 
 S'ha vist que $F_f \propto F_N$ de manera que;
 
-\[F_f = \mu_{e/d}N\]
+\[F_f \leq \mu_e N\]
+\[F_f = \mu_d N\]
 
 \begin{center}
 \begin{tikzpicture}
@@ -898,7 +901,7 @@ Sabem que $\mu_e, \mu_d \exists$ i que $\mu_e > \mu_d$. On definim $\mu_e$ com a
 
 \subsection{Casos Particulars}
 
-En aquests apartats estudiarem els \textbf{cassos particulars que ens podem trobar en mecànica}.
+En aquests apartats estudiarem els \textbf{casos particulars que ens podem trobar en mecànica}.
 
 \subsubsection{Cordes Ideals}
 
@@ -940,7 +943,7 @@ Podem diferenciar 2 situacions d'una roda;
     \item \textbf{Llisca};(és troba en fregament dinàmic $\mu_d$)
 \end{itemize}
 
-Una roda es mou \textbf{transversalment} amb una velocitat $v = \omega R$ pero cada punt pren una suma de vectors i adalt surt $v = 2v = 2\omega R$ i abaix $v = v-v = 0$. En el rodament sense lliscament sobre una superfície fixa, el punt de contacte de la roda amb la superfície té velocitat instantània nul·la respecte de la superfície. Això no implica que la força de fregament sigui nul·la: pot existir fregament estàtic. Si hi ha lliscament relatiu al punt de contacte, el fregament és dinàmic, hauria de ser $\leq \mu_e N$
+Una roda es mou \textbf{transversalment} amb una velocitat $v = \omega R$ però cada punt pren una suma de vectors i adalt surt $v = 2v = 2\omega R$ i abaix $v = v-v = 0$. En el rodament sense lliscament sobre una superfície fixa, el punt de contacte de la roda amb la superfície té velocitat instantània nul·la respecte de la superfície. Això no implica que la força de fregament sigui nul·la: pot existir fregament estàtic. Si hi ha lliscament relatiu al punt de contacte, el fregament és dinàmic, hauria de ser $\leq \mu_e N$
 
 \[
 v_{\mathrm{CM}}=\omega R
@@ -950,14 +953,14 @@ v_{\mathrm{CM}}=\omega R
 
 \subsection{Estàtica de Sòlids}
 
-En un inici les lleis de Newton estan formulades \textbf{per punts al espai en 0D}, pero com és que ho apliquem a un conjunt de punts \textbf{0D} que formen un $\R^3$?
+En un inici les lleis de Newton estan formulades \textbf{per punts al espai en 0D}, però com és que ho apliquem a un conjunt de punts \textbf{0D} que formen un $\R^3$?
 
 \subsection{Moment Lineal}
 
 Considerem una particula de massa $m$ amb velocitat $\vec{v}$ i es pot definit el \textbf{moment lineal com}; $\vec{p} = m\vec{v}$;
 
 \begin{proof}
-    Segons la 3ª Llei de Newton; $\vec{f} = m\vec{a} = m \dv{\vec{v}}{t} = \dv{m\vec{v}}{t} = \dv{\vec{p}}{t} $
+    Segons la 2ª Llei de Newton; $\vec{f} = m\vec{a} = m \dv{\vec{v}}{t} = \dv{m\vec{v}}{t} = \dv{\vec{p}}{t} $
 
     La segona llei de Newton estableix \textbf{que la força resultant externa sobre una partícula és igual a la derivada temporal del seu moment lineal}. Si la massa és constant, aquesta expressió equival a \(\vec F_{\mathrm{resultant}}=m\vec a\).
 
@@ -1024,7 +1027,7 @@ Si $\vec{F}_{total}^{externa} = 0$, el moment no varia i $\vec{P}$ és constant.
 
     Si no tenen cap velocitat inicial a cap cantó, es queden eternament quiets ja que el moment lineal inicial és igual al finalue és 0.
 
-    Ara, si volen apropar-se necessiten que algo els hi doni velocitat, tots dos llençen una moneda que tenen i en cada persona apareix un sistema Persona-Moneda diferent.
+    Ara, si volen apropar-se necessiten que alguna cosa els hi doni velocitat, tots dos llençen una moneda que tenen i en cada persona apareix un sistema Persona-Moneda diferent.
 
     \[\vec{P_{A+m1+B+m2}} = \vec{P_{A+m1}} = \vec{P_{B+m2}}\]
     
@@ -1052,7 +1055,7 @@ Si $\vec{F}_{total}^{externa} = 0$, el moment no varia i $\vec{P}$ és constant.
 \end{examplebox}
 
 \begin{examplebox}{Xoc Inelàstic}
-    Si tenim al inici una \textbf{superficie amb fregament} com que és força no conservativa, $\Delta \vec{P} \neq 0$.
+    Si tenim al inici una \textbf{superficie amb fregament} com que és força externa, $\Delta \vec{P} \neq 0$.
 
     Si al col·lisionar (en un terra ara si sense fregament ($\Delta \vec{P} = 0$))els dos cossos \textbf{s'ajunten}, al final, per cada persona $\vec{P_i} = \vec{P_f}$, de manera que;
 
@@ -1064,7 +1067,7 @@ Si $\vec{F}_{total}^{externa} = 0$, el moment no varia i $\vec{P}$ és constant.
     \[mv - MV = (m+M)V'\]
 
 
-    Si fem $\Delta K$ (Llegir Tema 5), obtenim $K_f - K_i = \frac{1}{2} (M+m) (\frac{mv-MV}{(M+M)})^2 -(\frac{1}{2}m v^2 + \frac{1}{2} MV'^2)$, observem que $\Delta K \neq 0$ de fet $\Delta K < 0$.
+    Si fem $\Delta K$ (Llegir Tema 5), obtenim $K_f - K_i = \frac{1}{2} (M+m) (\frac{mv-MV}{(M+m)})^2 -(\frac{1}{2}m v^2 + \frac{1}{2} MV^2)$, observem que $\Delta K \neq 0$ de fet $\Delta K < 0$.
 
     Podem afirmar que \textbf{l'energia es dissipa en forma de calor}.
 \end{examplebox}
@@ -1082,7 +1085,7 @@ Si $\vec{F}_{total}^{externa} = 0$, el moment no varia i $\vec{P}$ és constant.
     \[m(v+v') = M(V+V')\]
     \[m(v^2 - v'^2) = M(V'^2 -V^2) = v-v' = V'-V\]
 
-    D'aqui podem treure dos cassos;
+    D'aqui podem treure dos casos;
 
     \begin{itemize}
         \item \textbf{Masses iguals}
@@ -1103,7 +1106,7 @@ Anomenem centre de masses d'un sistema $M = (m_1, \dots, m_n)$. El centre de mas
 
 I descrivim el sistema com a $\vec{P} = M\dot{\vec{R}}$ i $\vec{F} = M \ddot{\vec{R}}$ (Així reduïm el moviment d'un sistema a un únic lloc).
 
-Parlem del \textbf{sistema centre de masses a aquell sistema} que uneix totes les particules. El moviment del centre de masses depèn de la força resultant externa sobre el sistema. Les forces internes no determinen l’acceleració del centre de masses quan es consideren les interaccions internes en el sistema complet.
+Parlem del \textbf{sistema centre de masses a aquell sistema} que té la posició respecte la ponderació. El moviment del centre de masses depèn de la força resultant externa sobre el sistema. Les forces internes no determinen l’acceleració del centre de masses quan es consideren les interaccions internes en el sistema complet. (De manera que en el CM $\Delta P= 0$)
 
 \[
 \vec R_{\mathrm{CM}}
@@ -1139,7 +1142,7 @@ Tenim un cub trencat a trossos amb massa $dm$ i volum $dV$, sabem que; $dm = \rh
 
 Si recordem que el centre de masses total és la suma ininita de posicions, podem determinar $\vec{R} = \frac{1}{M}\int_V \vec{r} \, dm = \frac{1}{M}\int_V \vec{r}\rho \, dV$
 
-Trivialment, en una bara de massa uniforme, un cercle, un cub \dots, \textbf{el centre de masses es troba al centre del objecte.}
+Trivialment, en una bara de densitat uniforme, un cercle, un cub \dots, \textbf{el centre de masses es troba al centre del objecte.}
 
 \subsection{Repàs: Producte Vectorial}
 
@@ -1183,7 +1186,7 @@ Sabem que $\vec{F}_{total}^{externa} = M \ddot{R}$, podriem pensar que al aplica
 \end{tikzpicture}
 \end{center}
 
-Si veiem en el dibuix, l'objecte no gira $\Leftrightarrow$ les forçes s'apliquen a la mateixa distància, si s'apliquen en diverses pot apareixer un \textbf{torque}, aixó si i només si són perpendiculars a l'eix central (el que passa pel CM)
+Si veiem en el dibuix, l'objecte no gira $\Leftrightarrow$ les forçes s'apliquen a la mateixa línea d'acció ($M_0 = 0$), si s'apliquen en diverses pot apareixer un \textbf{torque}, aixó si i només si són perpendiculars a l'eix central (el que passa pel CM)
 
 El moment d’una força respecte d’un punt mesura la tendència d’aquesta força a produir rotació al voltant del punt. Depèn del vector que va des del punt de referència fins al punt d’aplicació de la força, i del vector força.
 
@@ -1205,7 +1208,7 @@ M_O=rF\sin\theta
 \end{tikzpicture}
 \end{center}
 
-Anomenem \textbf{moment angular} al $\vec{L} = \vec{r} \cross \vec{p}$ per cada moment que actua en un cos i per tant $\vec{L_t} = \sum \vec{L_i}$. El moment angular d’una partícula respecte d’un punt \(O\) és el producte vectorial entre el seu vector de posició respecte d’aquest punt i el seu moment lineal. En general, el moment angular d’un sòlid no ha de ser paral·lel a la seva velocitat angular (és a dir perpendicular al moviment).
+Anomenem \textbf{moment angular} al $\vec{L} = \vec{r} \cross \vec{p}$ per cada moment que actua en un cos i per tant $\vec{L_t} = \sum \vec{L_i}$. El moment angular d’una partícula respecte d’un punt \(O\) és el producte vectorial entre el seu vector de posició respecte d’aquest punt i el seu moment lineal. En general, el moment angular d’un sòlid no ha de ser paral·lel a la seva velocitat angular.
 
 \textbf{Teorema}: 
 
@@ -1217,7 +1220,7 @@ Podem demostrar que ja que si tenim una particula a distància $\vec{r}$, amb un
 \[\vec{l_0} = \vec{r} \cross \vec{p}\]
 \[\vec{\dot{l_0}} = \vec{\dot{r}} \cross \vec{p} + \vec{r} \cross \vec{\dot{p}} = \vec{r} \cross \vec{f} = \vec{m_0}\]
 
-Com en el cas del moment lineal, podem negligir els moment angulars inters ja que les forçes internes passen dins de les línees dels centres de massa i $f_{i,j} \cross \vec{r}_{i,j} = 0$. 
+Com en el cas del moment lineal, podem negligir els moment angulars inters ja que les forçes internes passen dins de les línees que les uneixen i $f_{i,j} \cross \vec{r}_{i,j} = 0$. 
 
 Si $\vec{M_0}^{ext} = 0 \rightarrow \Delta \vec{L_0} = 0$ i el moment angular es mantè constant.
 
@@ -1228,7 +1231,7 @@ Si $\vec{M_0}^{ext} = 0 \rightarrow \Delta \vec{L_0} = 0$ i el moment angular es
     \item $\vec{M_0}^{ext} = 0$
 \end{itemize}
 
-\textcolor{red}{\textbf{El moment de les forçes no depèn del punt d'origen per tant usem el més convenient tal que $F\cross\vec{r} = 0$}}
+\textcolor{red}{\textbf{El moment de les forçes no depèn del punt d'origen (si $F_{ext} =0$) per tant usem el més convenient tal que $\vec{r}\cross F = 0$}}
 
 [Anomentem quantitats \textit{conservades} a aquelles $x \mid \Delta x = 0$]
 
@@ -1272,7 +1275,7 @@ Però només ens importa la projecció en l'eix e ja que és la que determina el
 
 \[l_e = m(xv_y - yv_x) = m\eta v = m\omega\eta^2\] 
 
-Diem que $(xv_y - yv_x) = \eta v$ ja que si fem el producte vectorial un altre cop pero ara treiem la massa ens queda $\vec{\eta} \cross \vec{v} = (xv_y - yv_x) = \abs{\vec{\eta}} \cdot \abs{\vec{v}} \sin\theta$ i com que $\theta = 90 \therefore \sin \theta = 1$. Sumant obtenim que:
+Diem que $(xv_y - yv_x) = \eta v$ ja que si fem el producte vectorial un altre cop però ara treiem la massa ens queda $\vec{\eta} \cross \vec{v} = (xv_y - yv_x) = \abs{\vec{\eta}} \cdot \abs{\vec{v}} \sin\theta$ i com que $\theta = 90 \therefore \sin \theta = 1$. Sumant obtenim que:
 
 \[L_e = \sum l_i = \omega(m_1\eta_1^2 + m_2\eta_2^2 + \dots)\]
 
@@ -1280,17 +1283,17 @@ Anomenem a la suma de $\sum m_i\eta_i^2 = I_e$ \textbf{moment d'inèrcia respect
 
 Ara si tenim un sólid rígid compost per \textit{moltíssimes masses individuals el podem descomposar de manera que};
 
-Podem dividir el cos en petits increments de massa $dm$ i volum $\rho dV$ i cadascun rep una $\vec{\eta}$ i una moment lineal $dm \cdot \vec{v} = dm \vec{\eta}\omega$, podem definir el seu \textbf{moment inercial} com;
+Podem dividir el cos en petits increments de massa $dm$ i volum $dV$ i cadascun rep una $\vec{\eta}$ i una moment lineal $dm \cdot \vec{v} = dm \vec{\eta}\omega$, podem definir el seu \textbf{moment inercial} com;
 
 \[I_e = \int_V \eta^2 dm = \int_V \eta^2 \rho dV\]
 
 \textcolor{red}{\textbf{Els moment d'inèrcia de diverses figures ja estan pre-calculats, no cal calcular-los degut a la seva complexitat}}.
 
-Si $\vec{L_e} = \eta\cross \vec{P}$, i derivem $\dot{\vec{L_e}} = \dot{\eta}\cross \dot{\vec{P}}$ que si recordem, $\eta$ és constant ja que és un cercle i $\dot{\vec{P}} = \vec{F^{ext}}$ per tant $\dot{\vec{L_e}} = \vec{M_e}^{ext}$ (comprovem el que en el tema anterior hem suposat).
+Si $\vec{L_e} = \eta\cross \vec{P}$, i derivem $\dot{\vec{L_e}} = \eta\cross \dot{\vec{P}} + \dot{\eta}\cross \vec{P}$ que si recordem, $\eta$ és constant ja que és un cercle i $\dot{\vec{P}} = \vec{F^{ext}}$ per tant $\dot{\vec{L_e}} = \vec{M_e}^{ext}$ (comprovem el que en el tema anterior hem suposat).
 
 Llavors si podem afirmar que $\vec{M_e}^{ext} = 0$ podem afirmar que \textbf{moment angular es manté constant ja que} $\dv{\vec{L_e}}{t} = \vec{M_e}^{ext} = 0$
 
-Si en un sistema on no hi ha moment de forçes externes, com el de la ballerina (només actua el pes pero prenem el $\vec{0}$ al CM i s'envà amb la normal), de manera que $\vec{M_e}^{ext} = 0$ i $\vec{L_0} = cte.$.
+Si en un sistema on no hi ha moment de forçes externes, com el de la ballerina (només actua el pes però prenem el $\vec{0}$ al CM i s'envà amb la normal), de manera que $\vec{M_e}^{ext} = 0$ i $\vec{L_0} = cte.$.
 
 Si aquesta ballerina gira amb les cames obertes (amb un radi de gir $\eta$) i una $\omega$, si canvia el seu radi de gir (tanca les cames) $\eta' < \eta$, com que el moment és constant apareix $\omega' > \omega$.
 
@@ -1341,7 +1344,7 @@ I com que les podem igualar, \textbf{fins i tot si el CM es troba accelerat};
 
 \section{Treball I Energies}
 
-L'enegia i el treball són \textbf{unitats escalars} és a dir que només tenen una magnitud sense \textit{sentit, ni direcció}.
+L'enegia i el treball són \textbf{magnituds escalars} és a dir que només tenen una magnitud sense \textit{sentit, ni direcció}.
 
 \subsection{Treball}
 
@@ -1371,14 +1374,14 @@ El treball d’una força és una magnitud escalar que quantifica l’energia tr
 
 Podem veure que en tot moment \textbf{el treball no esta associat a la particula}, no hi apareix cap massa o velocitat, només la força i el desplaçament.
 
-Anomenem \textit{potència}, a la magnitud que estudia el canvi de treball respecte el temps; $\boxed{W = \frac{W}{\Delta t} \mid \frac{J}{s} = W}$, on suposem que el treball es dona en un temps $\Delta t$ i que no és instantani.
+Anomenem \textit{potència}, a la magnitud que estudia el canvi de treball respecte el temps; $\boxed{P = \frac{W}{\Delta t} \mid \frac{J}{s} = W}$, on suposem que el treball es dona en un temps $\Delta t$ i que no és instantani.
 
 Anomenem \textit{potència instantània}, a $\dv{W}{t} = \dv{\vec{F} \cdot \vec{R}}{t}$, si F és constant $P = \vec{F} \dv{\vec{r}}{t} = \vec{F} \cdot \vec{v}$
 Ara si considerem una \textbf{força no constant} i una \textbf{posició variable}, com una corba (C) on la força que actua cap a dins canvia cada instant.
 
 Podem aproximar el treball si dividim la corba i $W \approx \vec{F_1}\Delta \vec{r_1} + \vec{F_2}\Delta \vec{r_2} + \dots$
 
-Pero podem igualar-ho si fem aquests $\Delta \vec{r_i}$ infinitéssimament petits i els convertíssim a $d\vec{r}$ és a dir quan prens el límit de $\Delta r \rightarrow 0$;
+Però podem igualar-ho si fem aquests $\Delta \vec{r_i}$ infinitéssimament petits i els convertíssim a $d\vec{r}$ és a dir quan prens el límit de $\Delta r \rightarrow 0$;
 
 \[W = \int_C \vec{F} \cdot d\vec{r}\] (\textit{integral de camí})
 \[W = \int_{t_0}^t \vec{F} \cdot v(t)dt\]
@@ -1420,13 +1423,13 @@ Al contrari que el treball, l'energia cinètica \textbf{si que esta associada a 
 
     $W = \int_{\tau} \vec{F}_{tot}\cdot d\vec{r}$, amb la següent equació de newton ($F = m\dv{\vec{v}}{t}$) i ($d\vec{r} = \vec{v} dt$). 
 
-    \[W = m\int_{t_i}^{t_f} \dv{\vec{v}}{t} \vec{v}dt = \frac{1}{2}m \int_{t_i}^{t_f} \dv{v^2}{t}dt = \frac{1}{2}m[v(t)]^{t_f}_{t_i}  = \frac{1}{2}mv^2\]
+    \[W = m\int_{t_i}^{t_f} \dv{\vec{v}}{t} \vec{v}dt = \frac{1}{2}m \int_{t_i}^{t_f} \dv{v^2}{t}dt = \frac{1}{2}m[v(t)^2]^{t_f}_{t_i}  = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2 = \Delta K\]
 
 \end{proof}
 
 \subsubsection{\texorpdfstring{Energia Potencial ($\exists$ Per Forçes Conserviatives)}{Energia Potencial (Per Forçes Conserviatives)}}
 
-Per a una força conservativa $\vec F$, anomenem energia potencial $V$ la funció tal que $\vec F = -\nabla U$, és a dir, $V(\vec r) = -\int \vec F\cdot d\vec r$.
+Per a una força conservativa $\vec F$, anomenem energia potencial $U$ la funció tal que $\vec F = -\nabla U$, és a dir, $U(\vec r) = -\int \vec F\cdot d\vec r$.
 
 \begin{examplebox}{}
     Tenim una molla, que es contrau $\Delta x$ amb una força $F = -k\Delta x$, volem calcular el treball de la \textbf{força contrària} de la particula
@@ -1447,7 +1450,7 @@ Per a una força conservativa $\vec F$, anomenem energia potencial $V$ la funci�
 
     \[W = \int_{x_1}^{x_2} -F dx = \int_{x_1}^{x_2} kx dx = [\frac{1}{2}kx^2]_{x_1}^{x_2}\]
 
-    Anomenem energia potencial $U$ a la funció $\frac{1}{2}kx^2$, on $-\dv{V}{t} = F$ si $x_1=x_2$ el treball i l'energia són zero.
+    Anomenem energia potencial $U$ a la funció $\frac{1}{2}kx^2$, on $-\dv{U}{t} = F$ si $x_1=x_2$ el treball i l'energia són zero.
 \end{examplebox}
 
 Que passa quan treballem amb una força no conservativa? (Com $F_f$)
@@ -1458,7 +1461,7 @@ Si movem una partícula per una superficie en un sentit, es mou en sentit positi
 
 \subsection{Energia Mecànica}
 
-Suposem que una particula es mou sota l'acció d'una \textbf{força conservativa} $F$, el treball fet en contra es pot descriure com $W_{-F}= \Delta V = U_f-U_i$ per tant el treball de F $W_F = -\Delta U$. Pero haviem dit que $W_F = \Delta K$, obtenim que $\Delta K = - \Delta U$ i que $K+ E$ defineix una \textbf{nova magnitud}, \textit{energia mecànica} que si no apareixen forçes conservatives, és constant i es conserva, $\boxed{E = K + V}$.
+Suposem que una particula es mou sota l'acció d'una \textbf{força conservativa} $F$, el treball fet en contra es pot descriure com $W_{-F}= \Delta V = U_f-U_i$ per tant el treball de F $W_F = -\Delta U$. Però haviem dit que $W_F = \Delta K$, obtenim que $\Delta K = - \Delta U$ i que $K+ U$ defineix una \textbf{nova magnitud}, \textit{energia mecànica} que si no apareixen forçes conservatives, és constant i es conserva, $\boxed{E = K + V}$.
 
 Si $\exists$ Forçes no conservatives, $\Delta E = W_F$
 
@@ -1537,7 +1540,7 @@ Sempre podem dibuixar la gràfica de \textbf{Energia respecte posició}. Recorde
 \begin{examplebox}{}
     Suposem que la particula es mou radialment i té una energia E.
 
-    Denominem $r_{max}$ al lloc on $U = E$ i $K = 0$, per tant la particula es troba tancada dins del sistema.
+    Denominem $r_{max}$ al lloc on $U = E$ i $K = 0$, per tant la particula es troba tancada (Si $E<0$) dins del sistema.
 
     Si volem llençar una massa i que s'escapi la llençem amb \textbf{velocitat d'escapament} on $K = 0, U = E, U \rightarrow 0$ per tant $E = 0$
 
@@ -1572,7 +1575,7 @@ I la de rotació $K = \frac{1}{2} I \omega^2$
 
 \subsubsection{Teorema d'Steiner}
 
-Si volem calcular el moment d'Inèrcia en un eix paral·lel al d'un altre $e$ podem fer-ho; $I_{e'} = I_e + M\cdot R^2$, on $I_e$ pot ser el centre de masses per tant podem calcular el moment d'inèrcia en qualsevol lloc.
+Si volem calcular el moment d'Inèrcia en un eix paral·lel al d'un altre $e$ podem fer-ho; $I_{e'} = I_e + M\cdot R^2$, on $I_e$ ha de passar pel centre de masses per tant podem calcular el moment d'inèrcia en qualsevol lloc.
 
 Amb això podem demostrar que $L_{e'} = L_e + \vec{R} \cross \vec{P}$ per a qualsevol punt del nostre sistema.
 
@@ -1587,20 +1590,20 @@ P.D, Anomenem $\dot{q}(x,t)$ quan parlem de $\pdv{q}{t}$ i parlem de $q'(x,t)$ q
 
 \subsection{Definició d'una Ona}
 
-Com hem dit abans una ona \textit{transporta una pertorbació}, aquesta es mou a velocitat constant $\therefore \ddot{q} = 0$ (anomenada velocitat de propagació). El qui genera l'ona és \textbf{l'emissor} i pot estar polaritzada \textbf{verticalment o horitzontalment} en el sentit en que es doni el moviment en $q(0,t)$ (si el sentit de la pertorbació no és paral·lel al del moviment de l'ona).
+Com hem dit abans una ona \textit{transporta una pertorbació}, aquesta es mou a velocitat constant (anomenada velocitat de propagació). El qui genera l'ona és \textbf{l'emissor} i pot estar polaritzada \textbf{verticalment o horitzontalment} en el sentit en que es doni el moviment en $q(0,t)$ (si el sentit de la pertorbació no és paral·lel al del moviment de l'ona).
 
-Hi ha dos tipus de moviment en les ones;
+Hi ha 5 tipus de moviment en les ones;
 
 \begin{itemize}
     \item \textbf{Ones transversals}: Ona en què la vibració és perpendicular a la direcció de propagació.
     \item \textbf{Ones longitudinals}: Ona en què la vibració és paral·lela a la direcció de propagació.
     \item \textbf{Ones en 2D}: Com les ones d'aigua
     \item Un \textbf{front d’ona} és el conjunt de punts d’un medi que tenen la mateixa fase en un instant determinat. En dues dimensions és una línia i en tres dimensions és una superfície.
-    \item \textbf{Ones en 3D}: Com el só dels altaveus que s'expandeixen esfèricament
+    \item \textbf{Ones en 3D}: Com el so dels altaveus que s'expandeixen esfèricament
     Aquí poden haver \textbf{variacions de pressió i densitat de l'aigua}
 \end{itemize}
 
-Una ona mecànica, que és la que treballarem en Ones I, és aquella que és material (Una corda, l'aigua, el só, \dots). En Ones II treballarem amb la llum, ones electromagnètiques \dots
+Una ona mecànica, que és la que treballarem en Ones I, és aquella que és material (Una corda, l'aigua, el so, \dots). En Ones II treballarem amb la llum, ones electromagnètiques \dots
 
 Però que és una ona i que no ho és?
 
@@ -1866,10 +1869,18 @@ $q_n(x,t) \propto \sin\!\left(n\pi\frac{ct}{L} + \varphi_0\right) \sin\!\left(n\
 \[
 \boxed{
 \begin{aligned}
-&\text{Si tenim dos cantons tancats o oberts, treballem amb } q(x,t)=2A\sin(\omega t)\cos(kx),\\
-&\text{imposem que } q(0,t), q(L,t)=0 \text{ si és fix, o } q'(0,t), q'(L,t)=0 \text{ si està lliure,}\\
-&\text{i si un està obert i l'altre tancat, treballem amb } 2A\sin(\omega t)\sin(kx) \text{ i imposem que } q'(a,t)=0\\
-&\text{en el lloc obert i } q(b,t)=0 \text{ en el lloc tancat.}
+&\textbf{Dos extrems fixos:}\\
+&\quad q(x,t)=2A\sin(\omega t)\sin(kx),
+&&q(0,t)=q(L,t)=0,
+&&kL=n\pi.\\[6pt]
+&\textbf{Dos extrems lliures:}\\
+&\quad q(x,t)=2A\sin(\omega t)\cos(kx),
+&&q'(0,t)=q'(L,t)=0,
+&&kL=n\pi.\\[6pt]
+&\textbf{Un extrem fix i un de lliure:}\\
+&\quad q(x,t)=2A\sin(\omega t)\sin(kx),
+&&q(0,t)=0,\quad q'(L,t)=0,
+&&kL=\frac{(2n+1)\pi}{2}.
 \end{aligned}
 }
 \]
@@ -1883,7 +1894,7 @@ Però com trobem $\varepsilon(x,t)$; aquesta és l'energia mecànica deguda al s
 \[\varepsilon(x,t) = dK + dU\]
 \[dK = \frac{1}{2}dm[\dot{q}(x)]^2 = \frac{1}{2}\rho dx [\dot{q}(x)]\]
 
-Per la 3a llei de Newton la potencial és la integral de la menys força que fa l'objecte, per tant $T_y = T\sin\theta \approx T \dv{q}{x} (\text{pendent})$.
+Per l'energia potencial és la integral de la menys força que fa l'objecte, per tant $T_y = T\sin\theta \approx T \dv{q}{x} (\text{pendent})$.
 
 \[F = - T \dv{q}{x}\]
 \[dU = \frac{1}{2} (\frac{T}{dx})dq^2\]
@@ -1900,7 +1911,7 @@ Per la tercera llei de Newton i el treball $P(x) = F(x)\vec{v}$, a partir de la 
 
 \textcolor{red}{\textbf{Sempre s'ha de complir que $\pdv{\varepsilon(x,t)}{t} + \pdv{P(x,t)}{x} = 0$ i a això se li anomena equació de continuïtat}}.
 
-També podem demostrar que l'energia de la corda es manté però també es trasllada;
+També podem demostrar que l'energia de la corda es manté però també es trasllada (varia el flux);
 
 \[\dv{E(t)}{t} = \dv{}{t}\int_{x_1}^{x_2} \varepsilon(x,t) dx = \int_{x_1}^{x_2} \pdv{\varepsilon(x,t)}{x} dx = -\int_{x_1}^{x_2}\pdv{P(x,t)}{x} dx = P(x_1) - P(x_2)\]
 \[dE = (P(x_1) - P(x_2)) dt\]
@@ -1954,9 +1965,9 @@ Per tant el canvi d'energia no només és constant sinò que es trasllada al lla
 
 \section{Ones II}
 \subsection{Ones Sonores}
-En aquesta part tractarem d'ones \textbf{no mecàniques} com el so o més endavant la llum, tot i que seguirem utilitzant la definició d'ones de l'apartat anterior. Les ones que tractarem en aquest apartat son totes \textbf{longitudinals.}
+En aquesta part tractarem d'ones com el so o més endavant \textbf{no mecàniques} com la llum, tot i que seguirem utilitzant la definició d'ones de l'apartat anterior. Les ones que tractarem en aquest apartat son totes \textbf{longitudinals.}
 
-Quan una ona es transmet per un material adquireix una velocitat $v = \sqrt{\frac{P}{\rho}}$ on P és la pressió en gassos pero podem anomenar-la universalment \textbf{mòdul de compressibilitat} (B);
+Quan una ona es transmet per un material adquireix una velocitat $v = \sqrt{\frac{P}{\rho}}$ on P és la pressió en gassos però podem anomenar-la universalment \textbf{mòdul de compressibilitat} (B);
 
 \[\boxed{B = -\Delta P \frac{\Delta v}{v}}\]
 
@@ -1974,15 +1985,15 @@ Si volem calcular \textit{la densitat} a que transforma l'ona \textbf{derivem l'
 
 \subsubsection{Pressió d'Ona}
 
-Si volem calcula \textit{la pressió de l'ona}, sabem que $P \propto \frac{n}{v}$ per l'equació dels gassos que alhora $\propto \rho$ per tant;
+Si volem calcula \textit{la pressió de l'ona}, sabem que $P \propto \frac{n}{V}$ per l'equació dels gassos que alhora $\propto \rho$ per tant;
 
 \[P(x,t) = P_0\sin(kx - \omega t)\]
 
-Ara bé si volem relacionar $P$ amb $\rho$ (en sòlids $B$). podem recordar que $P = -B \dv{s(x,t)}{x}$ que és l'equació general pero en una ona harmònica. $P = -B \rho_0 s_0 k \cos(kx-\omega t) = c^2 s_0 \rho_0 \frac{\omega}{c} = s_0 \rho_0 \omega c$ on c és la velocitat de l'ona.
+Ara bé si volem relacionar $P$ amb $\rho$ (en sòlids $B$). podem recordar que $P = -B \dv{s(x,t)}{x}$ que és l'equació general però en una ona harmònica. $P = -B s_0 k \cos(kx-\omega t) = c^2 s_0 \rho_0 \frac{\omega}{c} = s_0 \rho_0 \omega c$ on c és la velocitat de l'ona.
 
 \subsubsection{Densitat d'Energia d'Ona}
 
-Si calculem \textbf{la mitjana de la densitat d'energia d'una ona} (és a dir la quantitat d'energia per superficie) obtenim $<\frac{\Delta E}{\Delta x}> = \frac{1}{2}\rho \omega^2 A^2$ em una corda pero en un medi $<\frac{\Delta E}{\Delta x}> = \frac{1}{2}\rho_0 \omega^2 s_0^2$, també es pot escriure en termes de $P_0$.
+Si calculem \textbf{la mitjana de la densitat d'energia d'una ona} (és a dir la quantitat d'energia per longitud) obtenim $<\frac{\Delta E}{\Delta x}> = \frac{1}{2}\rho \omega^2 A^2$ em una corda però en un medi $<\frac{\Delta E}{\Delta x}> = \frac{1}{2}\rho_0 \omega^2 s_0^2$, també es pot escriure en termes de $P_0$.
 
 \subsubsection{Potència d'Ona}
 
@@ -1990,7 +2001,7 @@ Com sabem; Potència $P = \vec{F} \cdot \vec{v} = (P\cdot S) \pdv{s}{t}$;
 
 \[P = S s_0^2 \omega^2 c \rho \cos^2(kx-\omega t)\]
 
-\textcolor{red}{\textbf{Si calculem la mitjana (pel teorema del valor mijà) $<P> = \frac{1}{2} S s_0^2 \omega^2 c \rho$}}
+\textcolor{red}{\textbf{Si calculem la mitjana (pel teorema del valor mijà en un periode) $<P> = \frac{1}{2} S s_0^2 \omega^2 c \rho$}}
 
 \subsubsection{Intensitat d'Ona}
 
@@ -1998,7 +2009,7 @@ Definim l'intensitat com potència per supericie $\frac{\text{Energia}}{\text{Te
 
 \[I = s_0^2 \omega^2 c\rho \cos^2(kx-\omega t); <I> = \frac{1}{2} s_0^2 \omega^2c\rho\]
 
-De manera anàloga, $<I> = \frac{1}{2} \frac{P_0^2}{\rho c}$. Com podem veure, hi ha una relació entre la intensitat d'energia que és $\frac{1}{2} \omega \rho_0 \omega^2 s_0^2$ i és que bàsicament;
+De manera anàloga, $<I> = \frac{1}{2} \frac{P_0^2}{\rho c}$. Com podem veure, hi ha una relació entre la intensitat d'energia que és $\frac{1}{2} \rho_0 \omega^2 s_0^2$ i és que bàsicament;
 
 \[\boxed{I = \frac{\Delta \varepsilon}{\Delta x}c}\]
 
@@ -2006,7 +2017,7 @@ La nostra percepció no és proporcional a l'intensitat per això creem una nova
 
 \[\beta = 10 \log \frac{I}{I_0}dB\] 
 
-On $I_0$ és l'intensitat llindar a la que nosaltres escoltem algo $I_0 = 10^{-12} \frac{W}{m^2}$
+On $I_0$ és l'intensitat llindar a la que nosaltres escoltem alguna cosa $I_0 = 10^{-12} \frac{W}{m^2}$
 
 \subsection{Efecte Doppler}
 
@@ -2049,13 +2060,13 @@ Quan un emissor es mou a una velocitat $\vec{v_F} = 0 / k$, un receptor que es m
 \end{tikzpicture}
 \end{center}
 
-Per calcular com es mou, i els diferents paràmetres $T, \lambda$, podem distingir diversos cassos.
+Per calcular com es mou, i els diferents paràmetres $T, \lambda$, podem distingir diversos casos.
 
-\subsubsection{Front Movent-se}
+\subsubsection{Fron Movent-se}
 
 \noindent\boxed{T}
 
-El front emet polsos amb periode $T$, a $t = 0$ la font emet un pols que tarda $t_1 = \frac{d}{c}$, el segon temps (respecte el primer) es dona en $t_2 = T + \frac{d - T\vec{v_F}}{c}$.
+La font emet polsos amb periode $T$, a $t = 0$ la font emet un pols que tarda $t_1 = \frac{d}{c}$, el segon temps (respecte el primer) es dona en $t_2 = T + \frac{d - T\vec{v_F}}{c}$.
 
 Per tant $T_R = t_2 - t_1 = T \frac{c \pm {v_F}}{c}$.
 
@@ -2138,7 +2149,7 @@ Si en un medi (diferent al buit) es dona que \textbf{la velocitat de la ona és 
    \includegraphics[width = 0.45 \textwidth]{Ones de Xoc.png}%
 \end{center}
 
-I diem que és una ona de xoc on podem calcular la relació Amplitud-Distància amb el angle que forma.
+I diem que és una ona de xoc on podem calcular la relació Agnle-Velocitat amb el angle que forma.
 
 \[\sin(\theta) = \frac{c}{u}\]
 
@@ -2198,9 +2209,9 @@ La velocitat de la llum $c = 299792458 m/s$ és una velocitat molt gran (ara ja 
 
   \textbf{Røemer},
 
-  - Un satèit de Júpiter té un periode constant però que nosaltres percebem diferent segons més aprop o més lluny de la terra es trobi aixi que queda la grafica sinusoidal tal que;
+  - Un satèl·lit de Júpiter té un periode constant però que nosaltres percebem diferent segons més aprop o més lluny de la terra es trobi aixi que queda la grafica sinusoidal tal que;
   
-  El temps acomulat en mig any és de $\sum = 22'$. Entre dos periodes iguals la distància D que s'ha mogut la terra respecte Júpiter (el que s'ha allunyat) és $D \sum = v$ on v és la velocitat a la que veiem la llum des del planeta $v=c$.
+  El temps acomulat en mig any és de $\sum = 22'$. Entre dos periodes iguals la distància D que s'ha mogut la terra respecte Júpiter (el que s'ha allunyat) és $c = \frac{D}{\sum}v$ on v és la velocitat a la que veiem la llum des del planeta $v=c$.
 
 \end{tcolorbox}
 \begin{tcolorbox}[
@@ -2282,7 +2293,7 @@ La velocitat de la llum $c = 299792458 m/s$ és una velocitat molt gran (ara ja 
     arc=0pt 
   ]           
 
-  \textbf{Focault}, faa el mateix que adalt pero substituint la roda per miralls giratoris que només reflecten la llum quan els hi incideix pels cantons rectes amb un cert angle.
+  \textbf{Foucault}, fa el mateix que adalt però substituint la roda per miralls giratoris que només reflecten la llum quan els hi incideix pels cantons rectes amb un cert angle.
 
   \begin{center}
     \begin{tikzpicture}[line cap=round, line join=round,
@@ -2431,7 +2442,7 @@ La velocitat de la llum $c = 299792458 m/s$ és una velocitat molt gran (ara ja 
     arc=0pt 
   ]           
 
-  \textbf{Michaelson-Morley}, van desenvolupar \textit{l'interferòmetre}
+  \textbf{Michelson-Morley}, van desenvolupar \textit{l'interferòmetre}
 
   \begin{center}
       \newcommand{\arr}[3]{%
@@ -2488,7 +2499,12 @@ La velocitat de la llum $c = 299792458 m/s$ és una velocitat molt gran (ara ja 
 
   Ells suposaven que totes les ones necessitaven un medi per a propagar-se: el so, l'aire, ... De manera que van entendre que \textbf{la llum es movia per l'èter}. Una substància de la qual tot el univers esta enfonsat. Ells van intentar detectr l'existència del èter, amb el moviment de la llum.
 
-  Ells volien detectar si la terra es movia i per tant si el seu èter es movia, pero en comparació amb la velocitat de la llum la del èter seria molt petita, però tenien l'interferòmetre.
+  Ells volien detectar si la terra es movia i per tant si el seu èter es movia, però en comparació amb la velocitat de la llum la del èter seria molt petita, però tenien l'interferòmetre.
+
+  \textbf{Resultat nul:} No van observar cap desplaçament significatiu de
+  les franges d'interferència en girar l'interferòmetre. Això indicava
+  que no es detectava cap diferència de temps entre els dos braços ni
+  moviment de la Terra respecte de l'èter.
 \end{tcolorbox}
 
 \section{Relativitat}
@@ -2497,7 +2513,7 @@ El problema de la relativitat va sorgir quan a partir de la pre-relativitat es v
 
 \textcolor{red}{\textbf{En un mateix sistema S o S' tots els seus rellotges estan sincronitzats només canvien quan canviem de sistema.}}
 
-En relativitat un \textbf{esdeveniment} és un punt puntual en l'espai amb coordenades, $\varepsilon (ct, x, y, z)$ aquest és un \textit{quadrivector} format per 4 components 1 temporal i 3 espacials.
+En relativitat un \textbf{esdeveniment} és un punt puntual en l'espai-temps amb coordenades, $\varepsilon (ct, x, y, z)$ aquest és un \textit{quadrivector} format per 4 components 1 temporal i 3 espacials.
 
 \subsection{Principis i Conseqüències}
 
@@ -2886,7 +2902,7 @@ Aquests postulats sobretot el (2.) implica un canvi en com entenem l'espai-temps
 
   \textit{Dins del sistema $S'$}, com que la barra està en repòs, el fotó recorre dues vegades la seva longitud pròpia. Per tant:
 
-  \[l'=ct' \therefore l'=\frac{ct'}{2}\]
+  \[2l'=ct' \therefore l'=\frac{ct'}{2}\]
 
 
 \begin{center}
@@ -3055,15 +3071,15 @@ $t=\gamma\left(t'+\dfrac{\beta x'}{c}\right)$ \\
 
 \hline
 
-Velocitat $v_x$ &
+Velocitat $u_x$ &
 $u'_x=\dfrac{u_x-v}{1-\dfrac{u_xv}{c^2}}$ &
 $u_x=\dfrac{u'_x+v}{1+\dfrac{u'_xv}{c^2}}$ \\
 
-Velocitat $v_y$ &
+Velocitat $u_y$ &
 $u'_y=\dfrac{u_y}{\gamma\left(1-\dfrac{u_xv}{c^2}\right)}$ &
 $u_y=\dfrac{u'_y}{\gamma\left(1+\dfrac{u'_xv}{c^2}\right)}$ \\
 
-Velocitat $v_z$ &
+Velocitat $u_z$ &
 $u'_z=\dfrac{u_z}{\gamma\left(1-\dfrac{u_xv}{c^2}\right)}$ &
 $u_z=\dfrac{u'_z}{\gamma\left(1+\dfrac{u'_xv}{c^2}\right)}$
 \end{tabular}
@@ -3165,7 +3181,9 @@ Si el cos no es mou, no té moment i la seva energia és \textbf{energia en rep�
 
 Com un invariant així podem dividir i obtenir la fórmula, $\vec{u} = \frac{c^2\vec{p}}{E}$.
 
-\subsection{Energia i moment dels fotons}
+Si l'objecte no es mou només té $E_0 = m_0c^2$ ja que la gamma és 1. En canvi si es mou podem \textbf{expandir per taylor} i trobem que $E = m_0c^2 + \frac{1}{2}mu^2$. De manera que l'energia total d'un cos és $E = \gamma(u)mc^2$.
+
+\subsubsection{Energia i moment dels fotons}
 
 Com que els fotons tenen massa en repòs nul·la ($m=0$), la seva energia i el seu moment lineal es relacionen mitjançant:
 
@@ -3279,13 +3297,19 @@ En alguns cops no podrem tenir prous equacions com incògnites i usarem un conce
 
 \[\Delta \lambda = \frac{h}{mc}(1-\cos(\theta))\]
 
-Sempre que tenim un cos amb massa ens posem al seu sistema centre de massa així $\Delta p = 0$ per a qualsevol cas 
+Sempre que tenim un cos amb massa ens posem al seu sistema \textbf{centre de massa} així $\Delta p = 0$ per a qualsevol cas.
+
+Per acabar la \textbf{fòrmula general} de la descomposició en dos cossos:
+
+\[p = \frac{\sqrt{[M^2-(m_1+m_2)^2][M^2-(m_1 - m_2)^2]}}{2M}c\]
+\[E_1 = \frac{M^2+m_1^2-m_2^2}{2M}c^2\]
+\[E_2 = \frac{M^2+m_2^2-m_1^2}{2M}c^2\]
 
 \subsection{Doppler Relativista}
 
 Ara amb doppler relativista estudiem el canvi de freqüència (i per tant de $\lambda$)que pot tenir un fotò quan la font que l'expulsa es mou a velocitat $v$. Ara com que el fotó \textit{actua com a particula o ona} podem descriure un angle $\phi$ que és l'angle entre la velocitat del fotó i de la font.
 
-Donat tot aixó si representem aquest doppler ens queda que $\lambda_R = \gamma\lambda_E (1-\beta\cos\phi)$, que si desenvolupem podem trobar una formula general per la longitud d'ona i desprès mitjançant $cf = \lambda$ trobem la freqüència.
+Donat tot aixó si representem aquest doppler ens queda que $\lambda_R = \gamma\lambda_E (1-\beta\cos\phi)$, que si desenvolupem podem trobar una formula general per la longitud d'ona i desprès mitjançant $c = \lambda f$ trobem la freqüència.
 
 \[\lambda_R = \lambda_F \frac{1-\beta\cos\phi}{\sqrt{(1-\beta^2)}}\]
 
@@ -3293,16 +3317,14 @@ Donat tot aixó si representem aquest doppler ens queda que $\lambda_R = \gamma\
 
 \[\lambda_R = \lambda_F \sqrt{\frac{1-\beta}{1+\beta}}\]
 
-\noindent Cas 1: ($\phi = \pi$), Van sentits oposats. (S'allunyen)
+\noindent Cas 2: ($\phi = \pi$), Van sentits oposats. (S'allunyen)
 
 \[\lambda_R = \lambda_F \sqrt{\frac{1+\beta}{1-\beta}}\]
 
-\noindent Cas 1: ($\phi = \frac{\pi}{2}$), Van en sentits perpendiculars.
+\noindent Cas 3: ($\phi = \frac{\pi}{2}$), Van en sentits perpendiculars.
 
 \[\lambda_R = \lambda_F \gamma\] 
 
 És a dir que parlem de contracció espacial normal.
-
-\subsection{La Paradoxa de les Bessones}
 
 \end{document}
