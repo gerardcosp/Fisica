@@ -64,3 +64,5 @@
 \contentsline {subsection}{\numberline {6.1}Cinètica}{52}{subsection.6.1}%
 \contentsline {subsubsection}{\numberline {6.1.1}Velocitat de Reacció}{52}{subsubsection.6.1.1}%
 \contentsline {subsubsection}{\numberline {6.1.2}Equació de Velocitat}{53}{subsubsection.6.1.2}%
+\contentsline {section}{\numberline {7}Presentacions}{54}{section.7}%
+\contentsline {subsection}{\numberline {7.1}\dots }{54}{subsection.7.1}%

@@ -232,49 +232,20 @@
 \vspace{1em}
 \rule{2.2cm}{0.4pt}\par
 
-\vspace{2.5cm}
+\vspace{1cm}
 
-% ---- Logo UAB ----
-\begin{tikzpicture}[x=1pt,y=1pt,scale=0.1]
-    % ---- U ----
-    \fill
-      (0,265) -- (0,90)
-      .. controls (0,40) and (53,0) .. (118,0)
-      .. controls (183,0) and (238,40) .. (238,90)
-      -- (238,265) -- (177,265) -- (177,95)
-      .. controls (177,67) and (151,45) .. (118,45)
-      .. controls (85,45) and (60,67) .. (60,95)
-      -- (60,265) -- cycle;
-    % ---- A (con el trazo curvo de la barra) ----
-    \fill[even odd rule]
-      (255,0) -- (365,265) -- (442,265) -- (552,0) -- (494,0)
-      -- (469,60) -- (380,60)
-      .. controls (345,60) and (320,25) .. (315,0)
-      -- cycle
-      (403,223) -- (451,105)
-      .. controls (405,105) and (362,90) .. (340,65)
-      -- cycle;
-    % ---- B ----
-    \fill[even odd rule]
-      (573,0) -- (573,265) -- (725,265)
-      .. controls (768,265) and (803,236) .. (803,195)
-      -- (803,180)
-      .. controls (803,158) and (775,146) .. (750,135)
-      .. controls (775,124) and (803,112) .. (803,87)
-      -- (803,65)
-      .. controls (803,29) and (774,0) .. (738,0)
-      -- cycle
-      (635,153) -- (635,220) -- (703,220)
-      .. controls (721,220) and (735,206) .. (735,188)
-      -- (735,185)
-      .. controls (735,167) and (721,153) .. (703,153)
-      -- cycle
-      (635,45) -- (635,113) -- (713,113)
-      .. controls (730,113) and (743,100) .. (743,83)
-      -- (743,75)
-      .. controls (743,58) and (730,45) .. (713,45)
-      -- cycle;
-\end{tikzpicture}\par
+% ---- LOGOTIP FÍSICA: φψK ----
+\begin{tikzpicture}[baseline=(logo.base)]
+
+    \node[
+        inner sep=0pt,
+        outer sep=0pt,
+        text=black,
+        font=\normalfont\fontsize{76}{84}\selectfont
+    ] (logo)
+    {{\boldmath$\phi\mkern 3mu\psi\mkern 3mu\mathbf{K}$}};
+
+\end{tikzpicture}
 
 \vfill
 
@@ -290,7 +261,7 @@
 
 \newpage
 
-\section{Definicions Bàsiques d'Algebra}
+\section{Definicions Bàsiques d'Àlgebra}
 
 D'aqui en endavant anomenem a qualsevol cos \textbf{K}, un cos és aquella llista d'elements que tenen dues operacions bàsiques $(K, +, \cdot)$ on (al contrari que els anells) pots dvidir $\forall k \in K - 0$
 
@@ -319,9 +290,9 @@ Aquestes operacions compleixen les seves \textbf{propietats habituals a $\Q, \R$
     \item \textbf{Element oposat}; $\forall k, \exists k^-1 \mid k \cdot k^-1 = 1$
 \end{itemize}
 
-Com a cossos tenim per exemple $f(x), \R, \Q, F_2 = \Z/2\Z$ on en l'ultim només existeix 0, 1 on $1 + 1 = 0$.
+Com a cossos tenim per exemple $f(x) (\text{no racionals}), \R, \Q, F_2 = \Z/2\Z$ on en l'ultim només existeix 0, 1 on $1 + 1 = 0$.
 
-Anomenem \textbf{grup abelià} aquell cos que permet una operació que commuta, com $(K, +)$ o $(K, \cdot)$.
+Anomenem \textbf{grup abelià} un conjunt amb una operació (associativa, amb neutre, amb oposat i commutativa). $(K,\cdot)$ ho és només sense el 0.
 
 Un conjunt de dues operacions és un \textbf{anell}; per exemple, $\R = (K, +, \cdot)$.
 
@@ -334,7 +305,7 @@ Dins de cada matriu es troba un element A = ($a_{ij}$) on $ 1 \leq i \leq m, 1 \
 \begin{itemize}
     \item Canviar una fila per una altra, $F_i \leftrightarrow F_j$
     \item Multipliquem una fila per un escalar $\lambda \in K$, $kF_i$
-    \item Li sumem a una fila una altra multiplicada per un escalar, $F_i \rightarrowtail kF_j$
+    \item Li sumem a una fila una altra multiplicada per un escalar, $F_i + kF_j$
 \end{itemize}
 
 Qualsevol cosa es pot fer amb \textbf{columnes} de la mateixa manera. 
@@ -371,7 +342,7 @@ Una operació interesant és que \textbf{la matriu inversa} és l'operació cont
 Podem usar aquesta propietat per dur a terme una matriu $P = \prod_{i = 0}^{n} E_i = E_{1} \dots E_n$ on quan apliquem la matriu P es dona una serie de \textbf{transformacions lineals} aquesta la podem usar per trobar una matriu que multiplicada per P ens dona la forma \textbf{reduïda} de la matriu original.
 
 \begin{proposicio}
-    Cal remarcar que les matrius $K^{n\cross n} \supset GL_n(K) = \{A \in K{n\cross n} | \exists A^{-1}\}$ Aixó vol dir que totes les matrius quadrades sense relacions lineals entre files o columnes tenen una inversa $AA^{-1} = A^{-1}A = Id_n$ de manera que $Rang(A) = n$
+    Cal remarcar que les matrius $K^{n\cross n} \supset GL_n(K) = \{A \in K{n\cross n} | \exists A^{-1}\}$ Això vol dir que totes les matrius quadrades sense relacions lineals entre files o columnes tenen una inversa $AA^{-1} = A^{-1}A = Id_n$ de manera que $Rang(A) = n$
 \end{proposicio}
 
 Si tenim una matriu al costat d'una identitat i apliquem uns canvis per obtenir $A'$ tindrem a l'identitat una matriu $P$ que \textbf{ens donara tot el conjunt de transformacions lineals que hem d'aplicar a A per obtenir A'}. Que pot ser la forma reduïda o la forma normal de Gauss-Jordan
@@ -460,7 +431,7 @@ Ens trobem amb un \textbf{sistema homogeni}, i n'hi ha dos tipus.
     \item SCI amb infinites solucions. - \textit{Compatible}
 \end{itemize}
 
-Per resoldre un sistema també podem fer ús del mètode de cràmer;
+Per resoldre un sistema també podem fer ús del mètode de Cramer;
 
 \begin{proposicio}
 
@@ -1005,7 +976,7 @@ Aquest és el subespai vectorial \textbf{més petit} que ajunta $F \text{ i } W$
 \[W = <w_1, \dots, w_n>\]
 \[F + W = <f_1 , \dots, f_n, w_1, \dots, w_n>\]
 
-I amb la fòrmula de \textbf{Grassman} podem relacionar \textit{Suma amb Intersecció} de manera que $\dim F + \dim W = \dim F+W + \dim F \cap W$.
+I amb la fòrmula de \textbf{Grassmann} podem relacionar \textit{Suma amb Intersecció} de manera que $\dim F + \dim W = \dim F+W + \dim F \cap W$.
 
 \begin{examplebox}{}
     Donat $F = <(1,0,-1),(0,1,2)>$ i $W = <(1,1,0), (0,0,1)>$.
@@ -1030,7 +1001,7 @@ I amb la fòrmula de \textbf{Grassman} podem relacionar \textit{Suma amb Interse
 
     \textbf{Base $F \cap W$}
 
-    Amb la fòrmula de \textbf{Grassman} ja podem trobar $\dim F\cup W$ i esperar \#vectors base
+    Amb la fòrmula de \textbf{Grassmann} ja podem trobar $\dim F\cup W$ i esperar \#vectors base
 
     \[\dim F \cap W = \dim F + \dim W - \dim F + W = 2 + 2 - 3 = 1\]
 
@@ -1067,7 +1038,7 @@ I amb la fòrmula de \textbf{Grassman} podem relacionar \textit{Suma amb Interse
         (1,0,\dots,0), (0,1,\dots,0), (0,\dots,1,\dots,0), (0,\dots,1,0), (0,\dots,1)
         \]
     \item Cas $K[x] = \{\text{polinomis de grau }\leq N\} \dim K[X] = N + 1$
-        \textit{Base Stàndard}
+        \textit{Base Estàndard}
         \[
         (1, x, x^2, \dots, x^N)
         \]
@@ -1400,7 +1371,7 @@ Una aplicació és \textbf{exhaustiva} sempre que:
 
 \[\forall w \in E_2 \exists e \in E_1 \mid  f(e) = w\]
 
-I l'anomenem \textit{eplomorfisme}
+I l'anomenem \textit{epimorfisme}
 
 És exhaustiva si $\dim Im(f) = \dim E - \dim F$ i sabem que $\dim Im(f) = Rang(f)$
 
@@ -1604,7 +1575,7 @@ Finalment si tenim $M(B_1 \xleftarrow{f} B_2)$ podem passar a coordenades invers
 
 \section{Diagonalització}
 
-Anomenem diagonalització a la tècnica de \textbf{diagonalitzar una matriu}, és a dir transformarla en una linea horitzontal. \textcolor{red}{\textbf{Per poder diagonalitzar una matriu ha de ser cuadrada}}.
+Anomenem diagonalització a la tècnica de \textbf{diagonalitzar una matriu}, és a dir transformarla en una linea horitzontal (diagonal). \textcolor{red}{\textbf{Per poder diagonalitzar una matriu ha de ser quadrada}}.
 
 Això ho fem amb els autovalors i autovectors, (una forma diagonal és aquella dels autovalors en diagonal).
 
@@ -1612,7 +1583,7 @@ Això ho fem amb els autovalors i autovectors, (una forma diagonal és aquella d
 
 Donada una aplicació lineal;
 
-\[f: F \rightarrow E\]
+\[f: E \rightarrow E\]
 \[\vec{x} \rightarrow A \vec{x}\]
 
 Definim que \textbf{un vector propi} ($\vec{e}$) que ve donat per un \textbf{valor propi} ($\mu$) és $\mu\vec{e} \propto \vec{e}$ on $\vec{e} \neq \vec{0}$ i es compleix que $f(\vec{e}) = \mu e$. 
@@ -1687,7 +1658,7 @@ On trobarem $\lambda_i$ i això són els \textbf{autovalors}, per computar els a
 
 \subsection{Traça}
 
-Anomenem \textbf{traça} a la suma de tots els autovalors que té una matriu; $\tr(A) = \sum_{i = 1}^{n} \lambda_1$
+Anomenem \textbf{traça} a la suma de tots els autovalors que té una matriu; $\tr(A) = \sum_{i = 1}^{n} \lambda_i$
 
 Això pot ser molt útil a l'hora de trobar els \textbf{autovalors} d'una matriu sense haver de calcular explícitament el \textbf{polinomi característic}.
 
@@ -1727,10 +1698,10 @@ Obtenim que $x = \lambda_1 = 9 $ i $y = \lambda_2 = 1$ que són els nostres auto
 
 Una funció diagonalitza si $\exists B$ de $E = (v_1, \dots, v_n)$ tal que $\dim E = n$. Aquesta base B és aquella base \textbf{formada pels vectors propis de f que compleixen} $f(v) = \mu v$. En aquesta base, podem escriure la matriu com una \textit{matriu de forma diagonal}. És a dir amb elements només a la diagonal i tot lo altre zeros ja que en base B;
 
-\[f(v_1) = 0v_1 + 0 v_2 + \dots 0 v_n\]
-\[f(v_1) = 0 v_1 + \lambda_2 v_2 + \dots 0 v_n\]
+\[f(v_1) = \lambda_1 v_1 + 0 v_2 + \dots 0 v_n\]
+\[f(v_2) = 0 v_1 + \lambda_2 v_2 + \dots 0 v_n\]
 \[\vdots\]
-\[f(v_1) = 0 v_1 + 0 v_2 + \dots \lambda_n v_n\]
+\[f(v_n) = 0 v_1 + 0 v_2 + \dots \lambda_n v_n\]
 
 De manera que anomenem forma diagonal: \[
 \boxed{
@@ -1760,9 +1731,9 @@ Aquesta es pot obtenir com $M(B\xrightarrow{f}B) = M(C \xrightarrow{Id} B)M(B \x
 Si tenim una aplicació composta i la volem calcular:
 \[
 \begin{aligned}
-f^{2026} &= M(C \xrightarrow{Id} B)\\
-&\quad\cdot M(B \xrightarrow{f} B)^{2026}\\
-&\quad\cdot M(B \xrightarrow{Id} C)
+f^{2026} &= M(C \xleftarrow{Id} B)\\
+&\quad\cdot M(B \xleftarrow{f} B)^{2026}\\
+&\quad\cdot M(B \xleftarrow{Id} C)
 \end{aligned}
 \]
 
@@ -1771,7 +1742,7 @@ f^{2026} &= M(C \xrightarrow{Id} B)\\
 
     \[f^{2026} = PDP^{-1}PDP^{-1}PDP^{-1}\cdots PDP^{-1}\]
 
-    Els elements del mig $PP^{-1} = Id$ llavors $f^{2026} = PDP^{-1}$.
+    Els elements del mig $PP^{-1} = Id$ llavors $f^{2026} = PD^{2026}P^{-1}$.
 \end{proof}
 
 \textcolor{red}{\textbf{Si tenim una matriu diagonal en potència, el resultat és les potències de la diagonal.}}
@@ -1911,7 +1882,7 @@ Si volem comprovar que es bilineal podem fixar la matriu fila o la matriu column
 
 \subsection{Producte Escalar}
 
-Una forma bilineal sobre E és una \textbf{aplicació lineal que pren dos espais d'entrada i surt un de sortida amb dimensió 1}. En física podem dir que \textit{pren dos vectors de mateixes dimensions i torna un escalar};
+Una forma bilineal sobre E és una \textbf{aplicació bilineal (lineal per les dues bandes) que pren dos espais d'entrada i surt un de sortida amb dimensió 1}. En física podem dir que \textit{pren dos vectors de mateixes dimensions i torna un escalar};
 
 \[\phi: E \cross E \rightarrow K\]
 
@@ -1920,7 +1891,7 @@ Una forma bilineal sobre E és una \textbf{aplicació lineal que pren dos espais
     \item $\forall v \in E$ fix, $\phi (_,v): E\rightarrow K$ és lineal
 \end{itemize}
 
-Físicament a això li diem producte vectorial que ens ajuda a calcular la norma entre dos vectors $\abs{\abs{\vec{v}}} = x^2 + y^2 + z^2$. És a dir que ens torna un nombre que si li prenem d'arrel quadrada és la distància (o mòdul d'aquest).
+Físicament a això li diem producte escalar que ens ajuda a calcular la norma entre dos vectors $\abs{\abs{\vec{v}}} = x^2 + y^2 + z^2$. És a dir que ens torna un nombre que si li prenem d'arrel quadrada és la distància (o mòdul d'aquest).
 
 \noindent $E = \R^N$, $A \in M_N (\R)$
 
@@ -1933,9 +1904,9 @@ $(\alpha_1, \dots, \alpha_N), (\beta_1, \dots, \beta_N) \rightarrow \begin{pmatr
     \beta_N
 \end{pmatrix}$
 
-On A és la matriu de l'aplicació. En el cas del producte escalar es dona quan $A = Id$
+On A (ha de ser simètrica $A = A^t$ i positiva) és la matriu de l'aplicació. En el cas del producte escalar es dona quan $A = Id$
 
-\noindent \textit{Com passem de forma lineal a associada?}
+\noindent \textit{Com passem de forma bilineal a associada?}
 
 Donades $\phi: E\cross E \rightarrow \R$ i fixem $B = \{v_1, \dots, v_N\}$ una base de E tal que $\dim E = N$, volem calcular la matriu associada de l'aplicació definida per dos vectors $e_1, e_2$ $\phi(e_1,e_2)$. 
 
@@ -1990,7 +1961,7 @@ Ara bé si tenim dues matrius $A,B \in M_N (\R)$ tal que $A = P^t BP$ diem que s
 
 Tenim $M(C\xleftarrow{f}C)$, $M(B\xleftarrow{f}B)$, recordem que podem definir; $M(C\xleftarrow{f}C) = M(C\xleftarrow{Id}B)M(B\xleftarrow{f}B)M(B\xleftarrow{Id}C)$
 
-\noindent Fet: Si $\phi$ forma bilineal sobre E i 2 bases B, C. Si dos funcions $M(\phi, B), M(\phi, C)$ són conjungats tenim que;
+\noindent Fet: Si $\phi$ forma bilineal sobre E i 2 bases B, C. Si dos funcions $M(\phi, B), M(\phi, C)$ són congruents tenim que;
 
 \[M(\phi, C) = P^t M(\phi, B)P\]
 
@@ -2009,7 +1980,7 @@ $f$ conserva el producte escalar si $<e,v> = <f(e),f(v)>$ per a tots $e,v\in E$.
 
 \section{Geometries}
 
-\noindent Definició: Si $<,>$ és una forma bilineal simètrica sobre E. Un $\R$ espai vectorial es diu que es una forma ortogonal per $(E, <>)$
+\noindent Definició: Si $<,>$ és una forma bilineal simètrica sobre E. Un $\R$ espai vectorial es diu que es una geometria ortogonal per $(E, <>)$
 
 \noindent Idea: Vectors $< v,v>_\R$ ens dona en mòdul la distància del vector i així podem treballar amb geometria.
 
@@ -2033,7 +2004,7 @@ $f$ conserva el producte escalar si $<e,v> = <f(e),f(v)>$ per a tots $e,v\in E$.
 
 \noindent Definició: Una isometria entre 2 geometries ortogonals $(E, <,>),(E',<,>')$ és $f: E \rightarrow E'$ un isomorfisme (lineal + bijectiva) de manera qye $<f(u), f(v)>' = < u,v>$
 
-Si tenim una geometria ortogonal $(E, <,>)$ fixe, una base $B$ de $E$ que tenim $M(<,>; B) = <e_1, \dots, e_N>$ i s'ens forma la matriu de la funció en coordenades de $B$ de la forma;
+Si tenim una geometria ortogonal $(E, <,>)$ fixa, una base $B$ de $E$ que tenim $M(<,>; B) = <e_1, \dots, e_N>$ i s'ens forma la matriu de la funció en coordenades de $B$ de la forma;
 
 \[\begin{pmatrix}
     <e_1,e_1> &\dots& <e_1, e_N>\\
@@ -2158,7 +2129,7 @@ Llavors $\dim \operatorname{Rad} (\R^N, <,>_A) = N - \operatorname{rang}(A)$
 
 \begin{enumerate}
     \item Si $F \cap \operatorname{Rad}(F) = \{0_E\} \rightarrow \dim F + \dim F^{\perp} = \dim E$ [En un espai no-singular ja que $\operatorname{Rad}(F) = \{0_E\}$]
-    \item Si $E$ és no singular es dona que $(F^{\perp})^{\perp}$
+    \item Si $E$ és no singular es dona que $(F^{\perp})^{\perp} = F$
     \item Si $F$ és no singular es dona que $E = F\perp F^{\perp}$
 \end{enumerate}
 
@@ -2232,10 +2203,10 @@ Donada una base $(u_1, \dots, u_N)$ de $(E, <,>)$
 \begin{enumerate}
     \item Si $<,>$ és Id zero o tenim $u_1,\dots, u_N$ isotrops, \textbf{ja tenim base ortogonal}.
     \item Reduïm la base per tal que $u_1$ no isotrop (en la fòrmula dividim per $<u_i, u_i>$ i ha de ser $\neq 0$).
-    \item Apliquem la fórmula de Grahm Schmidt a $u_1$ no isòtrop generant així uns vectors perpendiculars $<u_1>^{\perp}$ i obtindrem un espai de dimensió inferior, ara amb aquest altre espai $<v_2,v_3>$ perpendicular a $u_1$ haurem de trobar la projecció perpendicular de $v_2, v_3$ i donarem una base $B' = \{u_1, v_2 , t_3\}$
+    \item Apliquem la fórmula de Gram Schmidt a $u_1$ no isòtrop generant així uns vectors perpendiculars $<u_1>^{\perp}$ i obtindrem un espai de dimensió inferior, ara amb aquest altre espai $<v_2,v_3>$ perpendicular a $u_1$ haurem de trobar la projecció perpendicular de $v_2, v_3$ i donarem una base $B' = \{u_1, v_2 , t_3\}$
 \end{enumerate}
 
-\noindent \boxed{\text{Fòrmula de Grahm Schmidt}}
+\noindent \boxed{\text{Fòrmula de Gram Schmidt}}
 
 Donats 3 vectors $u_1, u_2, u_3$ per trobar una base ortogonal $v_1,v_2,v_3$.
 
@@ -2277,7 +2248,7 @@ Per tant $e = (\frac{<e,v_1>}{<v_1,v_1>}, \frac{<e,v_2>}{<v_1,v_2>}, \dots, \fra
 
 \noindent Fet: $(E, <,>)$ geometria ortogonal.
 
-$F \subseteq E$ seu no singular $\abs{A} \neq 0$ tenim base ortogonal $(v_1, \dots, v,_N)$ a $(F, <,>\mid F)$ Com que els vectors són no singulars tenim $E = F \perp F^{\perp}$. Volem definir;
+$F \subseteq E$ seu no singular $\abs{A} = 0$ tenim base ortogonal $(v_1, \dots, v,_N)$ a $(F, <,>\mid F)$ Com que els vectors són no singulars tenim $E = F \perp F^{\perp}$. Volem definir;
 
 \[pr_F:E\rightarrow F\]
 \[e (f+f^{\perp}) \rightarrow f\]
@@ -2288,14 +2259,14 @@ Si tenim una base ortogonal podem definir una matriu (B en base dels vectors)\[M
 < v_1,v_1> & 0 & \cdots & 0\\
 0 & < v_2,v_2>& \cdots & 0\\
 \vdots & \vdots & \ddots & \vdots\\
-0 & 0 & \cdots &<v_N,v_N>
+0 & 0 & \cdots &<u_N,v_N>
 \end{pmatrix}\]
 
 Que es una \textbf{matriu diagonal}.
 
-\subsection{Teorema de Silvester}
+\subsection{Teorema de Sylvester}
 
-Una \textbf{base de Silvester} per a $(E, <,>)$ geometria ortogonal és una base ortogonal B tal que $M(<,>; B) = \begin{pmatrix}
+Una \textbf{base de Sylvester} per a $(E, <,>)$ geometria ortogonal és una base ortogonal B tal que $M(<,>; B) = \begin{pmatrix}
     I_{r^+} & 0 & 0\\
     0 & -I_{r^-} &0 \\
     0 & 0 & 0_r
@@ -2389,14 +2360,14 @@ Denotem per $R_0, R_+, R_-$ i no depenen de la base de Sylvester \textbf{els val
 
 Si tenim \textit{un espai vectorial} $E$, té $\dim E = N$ i existeix una relació d'isomorfisme amb $(\R^N, <,>)$.
 
-\noindent Fet: Dos geometries ortogonals \textbf{son isomeres si i només si} tenen els \textit{mateixos vectors de Sylvester}.
+\noindent Fet: Dos geometries ortogonals \textbf{son isomètriques si i només si} tenen els \textit{mateixos vectors de Sylvester}.
 
 Donats $(E, <,>), (E', <,>')$, $f: E \rightarrow E'$ amb base $B = \{v_1, \dots, v_N\}$ es té que.
 
 \[M(<,>; B) = M(<,>'; f(B))\]
 \[<v_i, v_i> = <f(v_i), f(v_i)>\]
 
-Si son isomeres \textbf{les bases de Sylvester} $M(<,>; B), M(<,>', f(B))$ \textit{son iguals.}
+Si son isomètriques \textbf{les bases de Sylvester} $M(<,>; B), M(<,>', f(B))$ \textit{son iguals.}
 
 Observem $(E, <,>) \xrightarrow{C_B} (\R^N, <,>_A)$ podem comprovar lo esmentat anteriorment definint dos $C_{B_i}$ i aplicant dos canvis;
 
@@ -2420,7 +2391,7 @@ Diem que si $\norm{u} = 1$ és unitari.
 \begin{itemize}
     \item $\norm{u} = 0 \leftrightarrow u= 0_E$
     \item $\norm{u\cdot v} =  \norm{u} \cdot \norm{v}$
-    \item (Cauchy-Schwatz) $\abs{<u,v>} \leq \norm{u}\cdot \norm{v}$
+    \item (Cauchy-Schwarz) $\abs{<u,v>} \leq \norm{u}\cdot \norm{v}$
     \item (Desigualtat Triangular) $norm{u+v} \leq \norm{u} + \norm{v}$
     \item $<u,v> = 0 \leftrightarrow \norm{u+v}^2 = \norm{u}^2 + \norm{v}^2$
 \end{itemize}
@@ -2434,7 +2405,7 @@ Donats $v,u \in E \ 0_E$, l'angle $\theta$ entre els dos vectors sempre es pot c
 Els ortomorfismes de $(\R^N, <,>_{Id})$ són quells que mantenen \textbf{el producte escalar}:
 \[<f(u), f(v)> = <u,v>\]
 
-Si $f=T_p$ ve donat per una matriu cuadrada i invertible $\exists P$ invertible on:
+Si $f=T_p$ ve donat per una matriu quadrada i invertible $\exists P$ invertible on:
 
 Llavors \textit{les matrus ortogonals son les que compleixen} $P^tP = PP^t = Id$
 
@@ -2581,6 +2552,533 @@ Enomenem espai dual a \textbf{un espai (E*) format per les aplicacions lineals d
 
 \[\mathfrak{L} (E^*,K) = \{f:E\rightarrow K\}\]
 
-Un espai dual és un K-Espai Vecotrial format per $\operatorname{Apl}(E,V) = \{f:E\rightarrow E (\text{lineal})\}$
+Un espai dual és un K-Espai Vecotrial format per $\operatorname{Apl}(E,V) = \{f:E\rightarrow E (\text{lineal})\}$. Com tot espai vectorial també compleix \textbf{suma d'apliacions i producte per escalar.}
 
+$f: V\rightarrow E$ es pot considerar una \textbf{bijecció} a es matrius $M_{\dim V\cross \dim E}(\R)$ de manera que $\dim(\operatorname{Apl}(V,E)) = \dim(M_{\dim V\cross \dim E}(\R)) = \dim V \cross \dim E$
+
+\begin{examplebox}{}
+    En $\R^3$ poddem definir l'espai dual $(\R^3)^* = \{f: \R^3 \rightarrow \R\} $ amb vecotrs $e_1,e_2,e_3$ canònics;
+    
+    Definim que;
+
+    \[e_1^* (x,y,z) = x\]
+    \[e_2^* (x,y,z) = y\]
+    \[e_3^* (x,y,z) = z\]
+
+    Aquests vectors són base de $(\R^3)^*$ i es compleix que $\dim (\R^3)^* = \dim \R^3$.
+
+\end{examplebox}
+
+\noindent Noció: $\varepsilon = (e_1, \dots, e_N)$ base de $E$, la base de $\varepsilon$ és $\varepsilon^* = (e_1^*,\dots,e_N^*)$ i es compleix sempre que;
+
+\[e_i^*(e_j) = \delta_{ij} = \begin{cases}
+    1, i=j\\
+    0, i\neq j
+\end{cases}\]
+
+\noindent Lema: Si donem $\mu_1,\dots,\mu_N$ base d'$E$ per qualsevol $\omega \in E^*$ (una aplicació) $\omega: E\rightarrow K \text{lineal}$.
+
+Tenim $\boxed{\omega = \omega(\mu_1)\mu_1^* +\dots+\omega(\mu_N)\mu_N^*}$. on $\mu_i^*$ és la base dual de $\mu_i$. Llavors es dona que;
+
+\[\mu = (\mu_1)^*\mu\mu_1 + \dots+(\mu_N)^*\mu\mu_N\]
+
+\textit{Perquè?}
+
+\noindent $\omega = \omega(\mu_1)\mu_1^* +\dots+\omega(\mu_N)\mu_N^*$ on $(\mu_1)\mu_1^*$ són \textbf{números de la funció}.
+
+Son la mateixa funció lineal que coincideix en una base d'$E$ i treu $B = \{\mu_1,\dots,\mu_N\}$ $\omega(\mu_i)\in K$.
+
+\[\mu = (\mu_1)^*\mu\mu_1 + \dots+(\mu_N)^*\mu\mu_N\]
+
+On $(\mu_i)^*(\mu_i) = \delta_{ij}$.
+
+Si sabem una base $(\mu_1, \dots, \mu_N)$ s'obtenen coordenades de $(\mu_1,\dots,\mu_N)$.
+
+\begin{examplebox}{}
+    Donada una base $B = \{(1,1),(2,3)\}$ base de $\R^2$ calculem $(\R^2)^*$. Sabem que la $\operatorname{can} =\{(1,0),(0,1)\}$, podem calcular automaticament $\operatorname{can}^* = \{(e_1^*(x,y) = x),(e_2^*(x,y) = y)\}$. Volem calcular $\mu_1^*, (\R^2)^*$
+
+    $\R$ es defineix per $\mu_1^*(1,1) = 1$ i $\mu_2^*(2,3) = 0$;
+    
+    \[\boxed{\mu_1^* = \mu_1^*(1,0)e_1^* + \mu_1^*(0,1)e_2^*}\]
+    \[\boxed{\mu_2^* = \mu_2^*(1,0)e_1^* + \mu_2^*(0,1)e_2^*}\]
+
+    Llavors definim $\mu_1(1,0) = \mu_1^*(\lambda(1,1) + \beta(2,3))$ de manera que resolem el sistema $(1,0) = \lambda (1,1) + \beta(2,3)$ on $\lambda = 3$ i $\beta = -2$.
+
+    A més si posem els vectors de la base podem definr una matriu per trobar el invers i trobar $\mu_1^*$;
+
+    \[M(can \xleftarrow{Id} B) = \begin{pmatrix}
+        1 & 2\\
+        1 & 3
+    \end{pmatrix}, M(B\xleftarrow{Id} can) =  M(can \xleftarrow{Id} B)^{-1} = \begin{pmatrix}
+        2 & -3\\
+        -1 & 1
+    \end{pmatrix}\]
+
+    \[\mu_1^*(0,1) = \mu_1^*(\lambda(1,1) + \beta(2,3))\]
+
+    Arribem a igual que abans i trobem que beta i lamda són iguals que abans. $\mu_1^* = 3e_1^* -2e_2^* = 3x-2y$ i $\mu_2 = \mu_2^*(1,1)e_1^* + \mu_2^*(0,1)e_2^* = -1e_1^* + 1e_2^* = -x+y$.
+\end{examplebox}
+
+\noindent Fet: Tenim $f: V \rightarrow E \text{lineal}$ tenim
+
+\[
+\boxed{
+\begin{aligned}
+f^* : E^* &\longrightarrow V^*\\
+\omega &\longmapsto \omega \circ f
+\end{aligned}
+}
+\]
+
+\[
+\boxed{f^*(\omega)(v)=\omega(f(v))}
+\]
+
+És una aplicació lineal entre \textbf{dos espais duals.}
+
+\noindent Fet: Si $f: V \rightarrow E$ lineal i existeix $f^*: E^* \rightarrow V^*$ (això vol dir que $f^{-1} = f^*$). Llavors es dona que;
+
+\begin{enumerate}
+    \item $f^*$ és aplicació lineal (compleix totes les propietats).
+    \item Si $g:  \omega\rightarrow v$ es té que $(gof)^* = f^*og^*$
+    \item $(Id_E)^* = Id$
+    \item Si $B_E = \{\mu_1, \dots, \mu_N\}$ base d'$E$ i base de $V$ $B_V = \{\omega_1, \dots, \omega_N\}$.
+
+    \[M(B_E^* \xLeftarrow{f^*} B_V^*) = M(B_V \xLeftarrow{f} B_E)\]
+
+\end{enumerate}
+
+\begin{examplebox}{}
+    Considerem l'aplicació lineal:
+
+    \[
+    f:\mathbb{R}^3\longrightarrow\mathbb{R}^2
+    \]
+
+    \[
+    f(x,y,z)=(x-z,2z-2x)
+    \]
+
+    Volem trobar la matriu associada a l'aplicació dual:
+
+    \[
+    f^*:(\mathbb{R}^2)^*\longrightarrow(\mathbb{R}^3)^*
+    \]
+
+    1. Expressar una forma lineal de l'espai dual
+
+    Una forma lineal \(\omega\in(\mathbb{R}^2)^*\) es pot escriure com:
+
+    \[
+    \omega(x,y)=ax+by
+    \]
+
+    on \(a,b\in\mathbb{R}\).
+
+    2. Calcular l'aplicació dual
+
+    Per definició:
+
+    \[
+    f^*(\omega)=\omega\circ f
+    \]
+
+    Per tant, apliquem primer \(f\) i després \(\omega\):
+
+    \[
+    \begin{aligned}
+    f^*(\omega)(x,y,z)
+    &=\omega(f(x,y,z))\\
+    &=\omega(x-z,2z-2x)\\
+    &=a(x-z)+b(2z-2x)\\
+    &=(a-2b)x+0y+(-a+2b)z
+    \end{aligned}
+    \]
+
+    Així, obtenim una forma lineal de \((\mathbb{R}^3)^*\).
+
+    3. Trobar la matriu de l'aplicació original
+
+    Respecte de les bases canòniques:
+
+    \[
+    M(f)=
+    \begin{pmatrix}
+    1&0&-1\\
+    -2&0&2
+    \end{pmatrix}
+    \]
+
+    4. Trobar la matriu de l'aplicació dual
+
+    La matriu de l'aplicació dual és la transposada de la matriu de l'aplicació original:
+
+    \[
+    M(f^*)=M(f)^T
+    \]
+
+    Per tant:
+
+    \[
+    \boxed{
+    M(f^*)=
+    \begin{pmatrix}
+    1&-2\\
+    0&0\\
+    -1&2
+    \end{pmatrix}
+    }
+    \]
+
+    5. Interpretació mitjançant les bases duals
+
+    Siguin \((e_1^*,e_2^*)\) i \((g_1^*,g_2^*,g_3^*)\) les bases duals de les bases canòniques de \(\mathbb{R}^2\) i \(\mathbb{R}^3\), respectivament.
+
+    Les columnes de la matriu ens donen les imatges dels vectors de la base dual del domini:
+
+    \[
+    \boxed{
+    \begin{aligned}
+    f^*(e_1^*)&=g_1^*-g_3^*\\
+    f^*(e_2^*)&=-2g_1^*+2g_3^*
+    \end{aligned}
+    }
+    \]
+\end{examplebox}
+
+\subsection{Espais Biduals}
+
+Definim algebràicament $E^{**} = \operatorname{Apl}(E^*,K)$ com un espai del espai d'aplicaions lineals d'un espai $E$ amb una funció $\varphi$;
+
+\[E^*\cross E \xrightarrow{\varphi} K\] 
+\[f , e \rightarrow f(e)\]
+
+$<,>$ no es troba degenerada i es pot escriure com $\varphi: E \rightarrow E^{**}$ on $\varphi$ és \textbf{lineal i bijectiva}.
+
+\section{Subespais Incidents}
+
+Tenim $F\subseteq E$ subespai vectorial de $E$ amb una forma bilineal $<,>: E^* \cross E \rightarrow K$ tal que transforma $<h,e> \rightarrow <h,e> = h(e)$. Sent h ua aplicació lineal.
+
+Es defineix per \textbf{subespai incident} a:
+
+\[F^\circ = \{\omega \in E^* \mid \omega(f) = 0 \forall f \in F \subseteq E^*\}\]
+
+Ara també definim $\omega \subseteq E^*$ un subespai vecorial que es defineix;
+
+\[\omega^\circ \{u \in E \mid \omega(u) \subseteq E \forall \omega \in W\}\]
+
+Busquem totes les formes lineals que donen zero quan les apliquem a qualsevol vector de $F$.
+
+\begin{examplebox}{}
+Donat el subespai:
+\[
+F=\{(u,u,0),(0,u,u)\}
+\]
+
+Volem trobar $F^\circ$.
+
+Prenem una forma lineal genèrica:
+\[
+\omega(x,y,z)=ax+by+cz
+\]
+
+Imposem que s'anul·li sobre els vectors generadors de $F$:
+\[
+\begin{cases}
+\omega(u,u,0)=0\\
+\omega(0,u,u)=0
+\end{cases}
+\]
+
+Substituïm:
+\[
+\begin{cases}
+au+bu=0\\
+bu+cu=0
+\end{cases}
+\]
+
+Resolem el sistema:
+\[
+\begin{cases}
+a+b=0\\
+b+c=0
+\end{cases}
+\Longrightarrow
+(a,b,c)=t(-1,1,-1)
+\]
+
+Per tant:
+\[
+\boxed{
+F^\circ=
+\operatorname{span}\{-e_1^*+e_2^*-e_3^*\}
+}
+\]
+\end{examplebox}
+
+\noindent Propietats: ($F,G \subseteq E$)
+
+\begin{itemize}
+    \item $F\subseteq G \rightarrow G^\circ \subseteq F^\circ$ 
+    \item $\dim F^\circ + \dim F = \dim E$
+    \item $(F^\circ)^\circ = F$
+    \item $(F+G)^\circ = F^\circ \cap G^\circ$ 
+    \item $(F\cap G)^\circ = F^\circ + G^\circ$ 
+    \item Si $E = F \oplus G \rightarrow E^* = F^\circ \oplus G^\circ$
+\end{itemize}
+
+\section{Producte Tensorial d'Espais Vectorials \texorpdfstring{$\R$}{R}}
+
+Donats dos espais $E,V$ de $\dim E = M$ i $\dim V = N$ amb entrades $\R$ de bases;
+
+\[B_E = \{u_1, \dots, u_N\}\]
+\[B_V = \{v_1,\dots,v_N\}\]
+
+Podem definir una nova operació \textbf{producte tensorial} com a $E\otimes V$ amb $\dim = N\cdot M$ que té per símbols $u_1 \otimes v_j$.
+
+És a dir $E \otimes V$ té l'expressió:
+
+\[\sum_{i = 1}^{N} \sum_{j=1}^{N} a_{ij} \mu_i \otimes v_j\]
+
+\begin{examplebox}{}
+
+    Si volem calcular $\R^2 \otimes \R^3$ la matriu resultant tindrà $\dim = 3\cdot 2 = 6$.
+
+    \[\R^3 = \{(1,0,0),(0,1,0),(0,0,1)\}\]
+    \[\R^2 = \{(1,0),(0,1)\}\]
+
+    El tensorial serà;
+
+    \[\lambda_1 e_1 \otimes v_1 + \lambda_2 e_1 \otimes v_2 + \lambda_3 e_2 \otimes v_1 + \lambda_4 e_2 \otimes v_2 + \lambda_5 e_3 \otimes v_1 + \lambda_6 e_3 \otimes v_2\].
+
+    El resulat serà $\R^6$;
+
+    \[
+    \begin{aligned}
+        \R^6 = \{&(1,0,0,0,0,0),(0,1,0,0,0,0),(0,0,1,0,0,0),\\
+        &(0,0,0,1,0,0),(0,0,0,0,1,0),(0,0,0,0,0,1)\}
+    \end{aligned}
+    \]
+
+\end{examplebox}
+
+\textcolor{red}{\textbf{També es pot fer el producte tensorial entre vectors i no sub espais.}}
+
+Donat un vector en la base $E$ i un altre en la base $V$
+
+\[u = a_1 u_1 + \dots + a_N u_N\]
+\[v = b_1 v_1 + \dots + b_N v_N\]
+
+El vector $u\otimes v$ és isotrop \textbf{natural} ja que \textit{no depèn de les bases escollides}.
+
+\begin{proof}
+Considerem dues construccions del producte tensorial:
+\[
+(E\otimes V,\otimes)
+\qquad\text{i}\qquad
+(E\otimes' V,\otimes')
+\]
+
+Per la propietat universal del producte tensorial,
+existeix una única aplicació lineal
+\[
+\varphi:E\otimes V\longrightarrow E\otimes' V
+\]
+tal que:
+\[
+\varphi(u\otimes v)=u\otimes' v
+\qquad \forall u\in E,\ v\in V.
+\]
+
+De la mateixa manera, existeix una aplicació lineal
+\[
+\psi:E\otimes' V\longrightarrow E\otimes V
+\]
+tal que:
+\[
+\psi(u\otimes' v)=u\otimes v
+\qquad \forall u\in E,\ v\in V.
+\]
+
+Comprovem que són inverses:
+\[
+\begin{aligned}
+(\psi\circ\varphi)(u\otimes v)
+&=\psi(u\otimes' v)\\
+&=u\otimes v.
+\end{aligned}
+\]
+
+Anàlogament:
+\[
+(\varphi\circ\psi)(u\otimes' v)
+=u\otimes' v.
+\]
+
+Com que els tensors elementals generen els espais
+tensorials, obtenim:
+\[
+\psi\circ\varphi=\operatorname{id}_{E\otimes V}
+\]
+\[
+\varphi\circ\psi=\operatorname{id}_{E\otimes' V}.
+\]
+
+Per tant, les dues aplicacions són inverses i tenim
+un isomorfisme:
+\[
+\boxed{E\otimes V\cong E\otimes' V}
+\]
+
+Així doncs, el producte tensorial no depèn de
+les bases escollides, sinó únicament dels espais
+vectorials $E$ i $V$.
+\end{proof}
+
+$u\otimes v = (a_1u_1 + \dots + a_Nu_N) \otimes (b_1 v_1 + \dots +b_Nv_N)$ podem definir per qualsevol terme $a_iu_i\otimes b_ju_j = a_ib_j(u_i\otimes v_j)$.
+
+Tots els elements de $u\otimes v$ en $E\otimes V$ s'anomenen \textbf{tensors propis} i tot element pertany a $E\otimes V$ que anomenem tensor.
+
+\begin{examplebox}{}
+
+Considerem els vectors:
+\[
+u=u_1e_1+u_2e_2+0e_3\in E,
+\qquad
+v=v_1f_1+v_2f_2\in V
+\]
+
+Fem el producte tensorial:
+\[
+u\otimes v=
+(u_1e_1+u_2e_2+0e_3)
+\otimes(v_1f_1+v_2f_2)
+\]
+
+Aplicant la distributivitat:
+\[
+\begin{aligned}
+u\otimes v={}&
+u_1v_1(e_1\otimes f_1)
++u_1v_2(e_1\otimes f_2)\\
+&+u_2v_1(e_2\otimes f_1)
++u_2v_2(e_2\otimes f_2)
+\end{aligned}
+\]
+
+\textbf{Tots els tensors són propis?}
+
+No. Un tensor és propi si es pot expressar com el producte tensorial d'un únic vector de cada espai.
+
+En aquest cas, el tensor que hem construït és propi perquè és precisament $u\otimes v$.
+
+En canvi, considerem:
+\[
+T=e_1\otimes f_1+e_2\otimes f_2
+\]
+
+Aquest tensor no és propi, ja que no existeixen
+$\alpha,\beta,\gamma,\delta\in\mathbb{R}$ tals que:
+\[
+T=(\alpha e_1+\beta e_2)
+\otimes(\gamma f_1+\delta f_2)
+\]
+
+En efecte, desenvolupant:
+\[
+\begin{aligned}
+T={}&\alpha\gamma(e_1\otimes f_1)
++\alpha\delta(e_1\otimes f_2)\\
+&+\beta\gamma(e_2\otimes f_1)
++\beta\delta(e_2\otimes f_2)
+\end{aligned}
+\]
+
+Igualant coeficients, obtenim:
+\[
+\begin{cases}
+\alpha\gamma=1\\
+\alpha\delta=0\\
+\beta\gamma=0\\
+\beta\delta=1
+\end{cases}
+\]
+
+Aquest sistema no té solució, ja que les dues primeres equacions impliquen
+$\alpha\neq 0$ i $\delta=0$, mentre que la quarta exigeix
+$\beta\delta=1$.
+
+Per tant:
+\[
+\boxed{T=e_1\otimes f_1+e_2\otimes f_2
+\text{ no és propi}}
+\]
+
+\end{examplebox}
+
+El producte tensorial permet representar qualsevol aplicació
+lineal com una combinació de tensors elementals:
+
+\[
+\boxed{
+E^*\otimes V\cong\mathcal L(E,V)
+}
+\]
+
+En particular, si $E$ és un espai vectorial de dimensió $n$:
+
+\[
+\boxed{
+E^*\otimes E
+\cong\operatorname{End}(E)
+\cong M_n(\mathbb R)
+}
+\]
+\begin{proof}
+    
+Siguin $\mathcal B=(u_1,\ldots,u_n)$ una base de $E$
+i $\mathcal B^*=(u_1^*,\ldots,u_n^*)$ la seva base dual.
+
+Sigui $F:E\to E$ una aplicació lineal qualsevol.
+Li associem el tensor:
+
+\[
+\boxed{
+T_F=\sum_{i=1}^{n}u_i^*\otimes F(u_i)
+}
+\]
+
+Aquest tensor determina l'aplicació $F$, ja que:
+
+\[
+\begin{aligned}
+T_F(u)
+&=\sum_{i=1}^{n}u_i^*(u)F(u_i)\\
+&=F\left(\sum_{i=1}^{n}u_i^*(u)u_i\right)\\
+&=F(u)
+\end{aligned}
+\]
+
+Per tant, cada aplicació lineal queda representada
+per un únic tensor de $E^*\otimes E$.
+
+Així obtenim:
+
+\[
+\boxed{
+E^*\otimes E\cong\operatorname{End}(E)
+}
+\]
+
+I, escollint una base, cada endomorfisme es pot
+representar mitjançant una matriu:
+
+\[
+\boxed{
+\operatorname{End}(E)\cong M_n(\mathbb R)
+}
+\]
+\end{proof}
+    
 \end{document}

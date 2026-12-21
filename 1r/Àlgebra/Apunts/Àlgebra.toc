@@ -1,4 +1,4 @@
-\contentsline {section}{\numberline {1}Definicions Bàsiques d'Algebra}{3}{section.1}%
+\contentsline {section}{\numberline {1}Definicions Bàsiques d'Àlgebra}{3}{section.1}%
 \contentsline {section}{\numberline {2}Matrius}{4}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Sistemes d'Equacions}{5}{subsection.2.1}%
 \contentsline {section}{\numberline {3}Espais Vectorials}{7}{section.3}%
@@ -37,9 +37,12 @@
 \contentsline {subsection}{\numberline {7.3}Radical}{37}{subsection.7.3}%
 \contentsline {subsubsection}{\numberline {7.3.1}Projecció}{39}{subsubsection.7.3.1}%
 \contentsline {subsubsection}{\numberline {7.3.2}Crear una Base Ortogonal}{39}{subsubsection.7.3.2}%
-\contentsline {subsection}{\numberline {7.4}Teorema de Silvester}{42}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.4}Teorema de Sylvester}{42}{subsection.7.4}%
 \contentsline {subsubsection}{\numberline {7.4.1}Com Trobem P?}{44}{subsubsection.7.4.1}%
 \contentsline {subsection}{\numberline {7.5}Matrius Ortogonals i Ortomorfismes}{45}{subsection.7.5}%
 \contentsline {subsubsection}{\numberline {7.5.1}Diagonalització Ortogonal}{46}{subsubsection.7.5.1}%
 \contentsline {subsection}{\numberline {7.6}Teorema Espectral}{46}{subsection.7.6}%
 \contentsline {section}{\numberline {8}Espai Dual}{48}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Espais Biduals}{52}{subsection.8.1}%
+\contentsline {section}{\numberline {9}Subespais Incidents}{52}{section.9}%
+\contentsline {section}{\numberline {10}Producte Tensorial d'Espais Vectorials $\mathbb {R}$}{53}{section.10}%

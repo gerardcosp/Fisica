@@ -10,7 +10,7 @@
 \contentsline {subsection}{\numberline {4.1}Tipus de Funcions}{9}{subsection.4.1}%
 \contentsline {subsection}{\numberline {4.2}Funció Inversa}{10}{subsection.4.2}%
 \contentsline {subsubsection}{\numberline {4.2.1}Funció Inversa de l'exponencial. El Logaritme}{10}{subsubsection.4.2.1}%
-\contentsline {section}{\numberline {5}Successions Numériques}{11}{section.5}%
+\contentsline {section}{\numberline {5}Successions Numèriques}{11}{section.5}%
 \contentsline {subsection}{\numberline {5.1}Convergència de Successions}{11}{subsection.5.1}%
 \contentsline {subsubsection}{\numberline {5.1.1}Propietats dels límits de les Successions}{12}{subsubsection.5.1.1}%
 \contentsline {subsubsection}{\numberline {5.1.2}Successions de Cauchy}{13}{subsubsection.5.1.2}%
@@ -29,7 +29,7 @@
 \contentsline {subsubsection}{\numberline {6.1.6}Discontinuïtats}{24}{subsubsection.6.1.6}%
 \contentsline {subsection}{\numberline {6.2}Derivades}{24}{subsection.6.2}%
 \contentsline {subsubsection}{\numberline {6.2.1}Definició de Derivada}{24}{subsubsection.6.2.1}%
-\contentsline {subsubsection}{\numberline {6.2.2}Derivada Enèssima}{28}{subsubsection.6.2.2}%
+\contentsline {subsubsection}{\numberline {6.2.2}Derivada n-èssima}{28}{subsubsection.6.2.2}%
 \contentsline {subsubsection}{\numberline {6.2.3}Derivada de la Funció Inversa}{28}{subsubsection.6.2.3}%
 \contentsline {subsubsection}{\numberline {6.2.4}Creixement i Decreixement}{29}{subsubsection.6.2.4}%
 \contentsline {subsubsection}{\numberline {6.2.5}Teorema del Valor Mitjà}{29}{subsubsection.6.2.5}%
@@ -37,7 +37,7 @@
 \contentsline {subsubsection}{\numberline {6.2.7}Series de Taylor}{31}{subsubsection.6.2.7}%
 \contentsline {subsubsection}{\numberline {6.2.8}Estudi de les Funcions}{33}{subsubsection.6.2.8}%
 \contentsline {subsection}{\numberline {6.3}Integrals}{34}{subsection.6.3}%
-\contentsline {subsection}{\numberline {6.4}Teorema de Riemman}{35}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.4}Teorema de Riemann}{35}{subsection.6.4}%
 \contentsline {subsection}{\numberline {6.5}Tècniques d'Integració}{36}{subsection.6.5}%
 \contentsline {subsubsection}{\numberline {6.5.1}Integrals Immediates}{37}{subsubsection.6.5.1}%
 \contentsline {subsubsection}{\numberline {6.5.2}Integrals per Parts}{37}{subsubsection.6.5.2}%
@@ -45,6 +45,10 @@
 \contentsline {subsubsection}{\numberline {6.5.4}Integrals amb Canvi de Variable}{38}{subsubsection.6.5.4}%
 \contentsline {subsection}{\numberline {6.6}Integrals Impròpies}{39}{subsection.6.6}%
 \contentsline {subsubsection}{\numberline {6.6.1}Criteris de Convergencia}{40}{subsubsection.6.6.1}%
-\contentsline {subsection}{\numberline {6.7}Apliacions de les Integrals}{41}{subsection.6.7}%
+\contentsline {subsection}{\numberline {6.7}Aplicacions de les Integrals}{41}{subsection.6.7}%
 \contentsline {subsubsection}{\numberline {6.7.1}Sòlids de Revolució}{42}{subsubsection.6.7.1}%
-\contentsline {section}{\numberline {7}Successions}{42}{section.7}%
+\contentsline {section}{\numberline {7}Series Numèriques}{42}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Convergència de Series}{43}{subsection.7.1}%
+\contentsline {subsubsection}{\numberline {7.1.1}Series Alternes}{44}{subsubsection.7.1.1}%
+\contentsline {subsubsection}{\numberline {7.1.2}Series de Funcions i Series de Taylor}{45}{subsubsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.2}Radi de Convergència}{46}{subsection.7.2}%

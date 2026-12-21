@@ -226,54 +226,25 @@
 \vspace*{1cm}
 
 % ---- Títol ----
-{\fontsize{32}{38}\selectfont\textls[250]{CÀLCUL D'VARIABLE}\par}
+{\fontsize{32}{38}\selectfont\textls[250]{CÀLCUL D'UNA VARIABLE}\par}
 
 \vspace{1em}
 \rule{2.2cm}{0.4pt}\par
 
-\vspace{2.5cm}
+\vspace{1cm}
 
-% ---- Logo UAB ----
-\begin{tikzpicture}[x=1pt,y=1pt,scale=0.1]
-    % ---- U ----
-    \fill
-      (0,265) -- (0,90)
-      .. controls (0,40) and (53,0) .. (118,0)
-      .. controls (183,0) and (238,40) .. (238,90)
-      -- (238,265) -- (177,265) -- (177,95)
-      .. controls (177,67) and (151,45) .. (118,45)
-      .. controls (85,45) and (60,67) .. (60,95)
-      -- (60,265) -- cycle;
-    % ---- A (con el trazo curvo de la barra) ----
-    \fill[even odd rule]
-      (255,0) -- (365,265) -- (442,265) -- (552,0) -- (494,0)
-      -- (469,60) -- (380,60)
-      .. controls (345,60) and (320,25) .. (315,0)
-      -- cycle
-      (403,223) -- (451,105)
-      .. controls (405,105) and (362,90) .. (340,65)
-      -- cycle;
-    % ---- B ----
-    \fill[even odd rule]
-      (573,0) -- (573,265) -- (725,265)
-      .. controls (768,265) and (803,236) .. (803,195)
-      -- (803,180)
-      .. controls (803,158) and (775,146) .. (750,135)
-      .. controls (775,124) and (803,112) .. (803,87)
-      -- (803,65)
-      .. controls (803,29) and (774,0) .. (738,0)
-      -- cycle
-      (635,153) -- (635,220) -- (703,220)
-      .. controls (721,220) and (735,206) .. (735,188)
-      -- (735,185)
-      .. controls (735,167) and (721,153) .. (703,153)
-      -- cycle
-      (635,45) -- (635,113) -- (713,113)
-      .. controls (730,113) and (743,100) .. (743,83)
-      -- (743,75)
-      .. controls (743,58) and (730,45) .. (713,45)
-      -- cycle;
-\end{tikzpicture}\par
+% ---- LOGOTIP FÍSICA: φψK ----
+\begin{tikzpicture}[baseline=(logo.base)]
+
+    \node[
+        inner sep=0pt,
+        outer sep=0pt,
+        text=black,
+        font=\normalfont\fontsize{76}{84}\selectfont
+    ] (logo)
+    {{\boldmath$\phi\mkern 3mu\psi\mkern 3mu\mathbf{K}$}};
+
+\end{tikzpicture}
 
 \vfill
 
@@ -296,7 +267,7 @@ Tenim diferents conjunts de Nombres;
 \begin{itemize}
     \item $\N$: Naturals, $\{1,2,3 \dots\}$
     \item $\Z$: Enters, $\{\dots -2,-1,0,1,2 \dots\}$
-    \item $Q$: Racionals $\leftrightarrow \{\frac{n}{m}\}$ on $n,m \in \Z - 0$, (tenir en compte que: \textbf{racional - racional = racional} i \textbf{racional/racional = racional}) més d'una fracció pot representar el mateix nombre racional (les anomenem \textit{fraccions equivalents} $\frac{1}{2} = \frac{2}{4}$)
+    \item $\Q$: Racionals $\leftrightarrow \{\frac{n}{m}\}$ on $n,m \in \Z - 0$, (tenir en compte que: \textbf{racional - racional = racional} i \textbf{racional/racional = racional}) més d'una fracció pot representar el mateix nombre racional (les anomenem \textit{fraccions equivalents} $\frac{1}{2} = \frac{2}{4}$)
     
     Una fracció pot ser:
     \begin{itemize}
@@ -318,7 +289,7 @@ Tenim diferents conjunts de Nombres;
 Necessitem el conjunt $\R$, ja que els nombres irracionals no els podem obtenir d'una \textbf{fracció} com és $\frac{n}{m}$
 
 \begin{proof}
-    Si volem demostrar perque $\sqrt{2}$ és irracional, podem demostrar per l'absurd (dir el contrari).
+    Si volem demostrar perquè $\sqrt{2}$ és irracional, podem demostrar per l'absurd (dir el contrari).
     \begin{align*}
         q &= \sqrt{2} = \frac{n}{m} \\
         q^2 &= 2 = (\frac{n}{m})^2\\
@@ -350,7 +321,7 @@ Propietats de $\R$
         \item Commutativa, $x \cdot y = y \cdot x$
         \item Distributiva, $x \cdot (y + z) = x\cdot y + x\cdot z$
         \item Element Neutre, $\exists 1 \in \R \mid x \cdot 1 = 1 \cdot x = x$
-        \item Element Simètric, $\forall x \in \R \exists x^-1 \in \R \mid x \cdot (x^-1) = (x^-1) \cdot x = 1$ (És l'element neutre)
+        \item Element Simètric, $\forall x \in \R \exists x^{-1} \in \R \mid x \cdot (x^{-1}) = (x^{-1}) \cdot x = 1$ (És l'element neutre)
     \end{itemize}
 \end{itemize}
 
@@ -375,8 +346,8 @@ Les propietats del valor absolut són les següents;
     \item $\abs{x} \geq 0$
     \item $\text{Si} \abs{x} = 0 \therefore x = 0$
     \item $\abs{x\cdot y} = \abs{x} \cdot \abs{y}$
-    \item $\abs{x+y} \neq \abs{x} + \abs{y}$
-    \item $\abs{x} \leq y / -y \leq x \leq y $
+    \item $\abs{x+y} \leq \abs{x} + \abs{y}$
+    \item $\abs{x} \leq y \Leftrightarrow -y \leq x \leq y $
 \end{itemize}
 
 \section{Inducció Matemàtica}
@@ -443,7 +414,7 @@ I això ho podem comprovar per exemple:
 
 \section{Igualtats}
 
-Anomenem igualtats a un \textit{"statement"} que formulem cert, de manera que $1+1=2$ i sabem que els dos bàndols són idèntics. Ara ens podem preguntar amb quins valor de algun nombre $x$ és cert un statement, de manera que $1+x = 2$ trivialment sabem que $x = 1$ però quan es complica no ho podem fer de cap, \textbf{hem d'aplicar transformacions lineals a tota l'equació}.
+Anomenem igualtats a un \textit{"statement"} que formulem cert, de manera que $1+1=2$ i sabem que els dos membres són idèntics. Ara ens podem preguntar amb quins valor de algun nombre $x$ és cert un statement, de manera que $1+x = 2$ trivialment sabem que $x = 1$ però quan es complica no ho podem fer de cap, \textbf{hem d'aplicar transformacions lineals a tota l'equació}.
 
 Per exemple, si s'ens dona $2x+3 = 0$,
 
@@ -477,13 +448,13 @@ Com totes les operacions matemàtiques, les desigualtats tenen \textbf{propietat
 
 En una desigualtat es poden aplicar les seguents \textbf{normes}:
 
-- Multiplicar els dos bàndols per un nombre ($\lambda$), si ($\lambda > 0$) la desigualtat segueix però si ($\lambda < 0$) girem la desigualtat
+- Multiplicar els dos membres per un nombre ($\lambda$), si ($\lambda > 0$) la desigualtat segueix però si ($\lambda < 0$) girem la desigualtat
 
-- Sumar i Restar els dos candons per un nombre ($a$)
+- Sumar i Restar els dos membres per un nombre ($a$)
 
 \subsubsection{Inequacions}
 
-Una inequació és una equació amb una desigualtat on el resultat és \textbf{un conjunt} i apliquem transformacions lineals als dos bàndols respectant lo mencionat anteriorment.
+Una inequació és una equació amb una desigualtat on el resultat és \textbf{un conjunt} i apliquem transformacions lineals als dos membres respectant allò esmentat anteriorment.
 
 També si ens trobem amb una \textit{inequació amb valor absolut}, podem usar la propietat del valor absolut i separar-ho en dues equacions com es veu en el exemple.
 
@@ -497,7 +468,7 @@ També si ens trobem amb una \textit{inequació amb valor absolut}, podem usar l
 
     I la solució és \textbf{l'intersecció de solucions entre les dues equacions}.
 
-    Un altre mètode és el de aïllar la x al mig del "\textit{bocata}" i definir l'intèrval;
+    Un altre mètode és el de aïllar la x al mig del "\textit{bocata}" i definir l'interval;
 
     \[ -1 \leq 2x + 3 \leq 1\]
     \[ -4 \leq 2x  \leq 2\]
@@ -548,7 +519,7 @@ Que vol dir \textit{prenem un input a al conjunt A i li assignem un output f(a) 
 
 Diem que una funció és injectiva quan una \textbf{sola imatge té un valor associat} ($x^2$ no ho és, $3x+2$ ho és)
 
-En aquesta assignatura prenem funcións de $\R \rightarrow \R$ ja que són funcions en 2D i no toquem $\R^3$. Ara bé, no totes les funcións funcionen $\forall x \in \R$, si prenem la funció $f: \frac{1}{x}$ i la passem de $\R \rightarrow \R$ obtenim el conjunt input = $\{-\infty, \dots, 0, \dots, \infty\}$ peró en el output no hi ha cap numero que multiplicat per zero dongui 1 per tant per $x = 0$ la \textbf{funció es trenca}. De manera que hem de \textit{definir un conjunt D que s'anomena \textbf{domini de la funció}} on pertanyen tots els valors als que s'hi associa un valor.
+En aquesta assignatura prenem funcións de $\R \rightarrow \R$ ja que són funcions en 2D i no toquem $\R^3$. Ara bé, no totes les funcións funcionen $\forall x \in \R$, si prenem la funció $f: \frac{1}{x}$ i la passem de $\R \rightarrow \R$ obtenim el conjunt input = $\{-\infty, \dots, 0, \dots, \infty\}$ però en el output no hi ha cap numero que multiplicat per zero dongui 1 per tant per $x = 0$ la \textbf{funció es trenca}. De manera que hem de \textit{definir un conjunt D que s'anomena \textbf{domini de la funció}} on pertanyen tots els valors als que s'hi associa un valor.
 
 \[f: D \rightarrow \R\]
 \[x \rightarrow f(x)\]
@@ -616,21 +587,21 @@ Si hi ha alguna funció injectiva i \textbf{volem conèixer la inversa} reduïm 
 
 Com que \textbf{les funcions exponencials} són creixents, \textit{trivialment} són injectives i $\exists f^{-1}$ i són els logaritmes;
 
-\[a^x = y \leftrightarrow x = log_ay\]
+\[a^x = y \leftrightarrow x = \log_ay\]
 
 On log \textbf{és creixent} si $a > 0$ i \textbf{és decreixent} si $a < 0$
 
 Els logaritmes com tota operació matemàtica tenen \textit{propietats};
 
 \begin{itemize}
-    \item $log_a(y) + log_a(y') = log_a(y\cdot y')$
-    \item $log_a(y)^n = n log_a(y)$
-    \item $log_a(y) = \frac{log_b(y)}{log_b(a)}$
+    \item $log_a(y) + \log_a(y') = \log_a(y\cdot y')$
+    \item $log_a(y)^n = n \log_a(y)$
+    \item $log_a(y) = \frac{\log_b(y)}{\log_b(a)}$
 \end{itemize}
 
-\section{Successions Numériques}
+\section{Successions Numèriques}
 
-Si volem aproximar un valor $x$ per exemple $x = \sqrt{2}$, podem fer una \textbf{succeció d'acotaments a un intèrval}, ja que podem trobar;
+Si volem aproximar un valor $x$ per exemple $x = \sqrt{2}$, podem fer una \textbf{succeció d'acotaments a un interval}, ja que podem trobar;
 
 \begin{align}
     1^2 &< x^2 < 2^2\\
@@ -638,7 +609,7 @@ Si volem aproximar un valor $x$ per exemple $x = \sqrt{2}$, podem fer una \textb
     y_n&< x < y_n'
 \end{align}
 
-I així acotem $x$ fent una succesí de canvis als intèrvals. Com que podem demostrar que $\sqrt{2}$ és irracional, aquesta succeció és infinita i mai acaba és a dir que $\lim_{n \rightarrow \infty} a_n$.
+I així acotem $x$ fent una succesí de canvis als intervals. Com que podem demostrar que $\sqrt{2}$ és irracional, aquesta succeció és infinita i mai acaba és a dir que $\lim_{n \rightarrow \infty} a_n$.
 
 Si tenim un conjunt de nombres $a_n = \{a_1, a_2, \dots, a_n\}$ que tendeix a infinit, aquesta $a_n$ és una succesió on els elements són anomenats \textit{termes}, per exemple $a_n = n^2 = 1, 4, 9, 16, \dots$ on a cada $a_n \in \N \exists (output) \in \Q, \R$
 
@@ -658,7 +629,7 @@ Si volem saber si dues successions \textbf{convergeixen o divergeixen}, volem ve
     $\lim_{n \rightarrow \infty} \frac{1}{n} + 1 = 0 + 1$. És a dir que la serie s'aproxima a 1. 
 \end{examplebox}
 
-En cada punt podem pendre un $\varepsilon$ que ens mesura la distància entre el valor actual i el convergent, és a dir si $n = 1000$ ens trobem a un $\frac{1}{n} = \frac{1}{1000} = 10^{-3}$ dècimes de diferencia.
+En cada punt podem pendre un $\varepsilon$ que ens mesura la distància entre el valor actual i el convergent, és a dir si $n = 1000$ ens trobem a un $\frac{1}{n} = \frac{1}{1000} = 10^{-3}$ dècimes de diferència.
 
 Podem definir que;
 
@@ -738,21 +709,21 @@ Podem definir que;
 
     \end{tikzpicture}
 
-    \item Si $\{a_n\} \rightarrow l$ llavors la successió esta acotada (finita), pot tenir nombres grans pero \textbf{hi ha un punt $\exists k > 0 | \abs{a_n} < k$}.
-    \item Operacions aritmétiques [$Si \{a_n\} \rightarrow \alpha$, i $Si \{b_n\} \rightarrow \beta$]
+    \item Si $\{a_n\} \rightarrow l$ llavors la successió esta acotada (finita), pot tenir nombres grans però \textbf{hi ha un punt $\exists k > 0 | \abs{a_n} < k$}.
+    \item Operacions aritmètiques [$Si \{a_n\} \rightarrow \alpha$, i $Si \{b_n\} \rightarrow \beta$]
     \begin{itemize}
         \item + $\{a_n + b_n\} \rightarrow \alpha + \beta$
         \item $\cdot$ $\{a_n \cdot b_n\} \rightarrow \alpha \cdot \beta$
         \item $/$ $\{a_n / b_n\} \rightarrow \frac{\alpha}{\beta}$ [$Si b_n \neq 0, \beta \neq 0$]
         \begin{examplebox}{}
-            Si tenim una successió de la forma $a_n = \frac{2n+1}{n+3}$, podem dividir tot per n $\frac{2+\frac{1}{n}}{1+\frac{3}{n}}$ com que $\lim_{n\rightarrow \infty} \frac{1}{n} = 0$, $\lim_{n\rightarrow 0} a_n = \frac{2+0}{1+0} = 2$
+            Si tenim una successió de la forma $a_n = \frac{2n+1}{n+3}$, podem dividir tot per n $\frac{2+\frac{1}{n}}{1+\frac{3}{n}}$ com que $\lim_{n\rightarrow \infty} \frac{1}{n} = 0$, $\lim_{n\rightarrow \infty} a_n = \frac{2+0}{1+0} = 2$
         \end{examplebox}
     \end{itemize}
 \end{itemize}
 
 \subsubsection{Successions de Cauchy}
 
- \textit{Successions de Caucy}, ara mateix per determinar si es convergent o no pel primer lema, hem de saber $l$ per determinar si cau en un valor. Però amb les series de Caucy podem determinar \textbf{si és convergent o no} sense saber el límit (ja el determinem desprès)
+ \textit{Successions de Cauchy}, ara mateix per determinar si es convergent o no pel primer lema, hem de saber $l$ per determinar si cau en un valor. Però amb les series de Cauchy podem determinar \textbf{si és convergent o no} sense saber el límit (ja el determinem desprès)
 
     Aquest diu que per molt petita que sigui la distància \(\varepsilon\) que jo demani, arriba un moment \(n_0\) a partir del qual TOTS els termes de la successió estan a una distància entre ells menor que \(\varepsilon\).
     
@@ -788,20 +759,20 @@ Podem definir que;
     
     És a dir, matemàticament $\forall \varepsilon >0 \exists n_0 \in \N | \forall m,n > n_0 |a_n - a_m| < \varepsilon$
 
-    No trobem el límit, pero si es compleix la proposició podem \textbf{determinar que és convergent},
+    No trobem el límit, però si es compleix la proposició podem \textbf{determinar que és convergent},
 
     - Convergent $\rightarrow$ De Cauchy
 
-    - De caucy $\neq \rightarrow$ Límit
+    - De Cauchy $\neq \rightarrow$ Límit
 
     \begin{examplebox}{}
-        $a_n = 1,41\dots = \sqrt{2}$ si prenem la serie només per $\Q$ $\nexists$ límit pero convergeix perque es va aproximant a $\sqrt{2}$
+        $a_n = 1,41\dots = \sqrt{2}$ si prenem la serie només per $\Q$ $\nexists$ límit però convergeix perquè es va aproximant a $\sqrt{2}$
     \end{examplebox}
 
 
     En Cauchy, no trobem el límit, per tant hem de veure si la distància cada cop que avançem una mica augmenta o disminueix;
 
-    L'exemple següent no és de Cauchy perque \textbf{prenem el seguent terme $a_{n+1}$} quan hauria de ser per qualsevol terme $a_m > a_n$
+    L'exemple següent no és de Cauchy perquè \textbf{prenem el següent terme $a_{n+1}$} quan hauria de ser per qualsevol terme $a_m > a_n$
     
     \begin{examplebox}{}
         Volem veure que $\abs{a_{n+1} - a_n}<\varepsilon$; de manera que si $a_n = \sqrt{n}$ de manera que;
@@ -809,7 +780,7 @@ Podem definir que;
         \[\abs{\sqrt{n+1}-\sqrt{n}} = \sqrt{n+1} - \sqrt{n}\]
         \[\frac{1}{\sqrt{n+1} + \sqrt{n}}\]
 
-        Com que és dificil de igualar a algo simplifiquem, sabem que $\frac{1}{\sqrt{n+1} + \sqrt{n}} < \varepsilon$ i que $\frac{1}{2\sqrt{n}} < \frac{1}{\sqrt{n+1}+\sqrt{n}}$ de manera que;
+        Com que és difícil de igualar a alguna cosa simplifiquem, sabem que $\frac{1}{\sqrt{n+1} + \sqrt{n}} < \varepsilon$ i que $\frac{1}{2\sqrt{n}} > \frac{1}{\sqrt{n+1}+\sqrt{n}}$ de manera que;
 
         \[ \frac{1}{2\sqrt{n}} < \varepsilon\]
 
@@ -843,9 +814,9 @@ Podem definir que;
     
         Com que treballar amb una suma és horrible determinem $x < \abs{a_m-a_n} < x'$ per poder estimar el valor.
 
-        El minim terme de la suma és $\frac{1}{2n}$ però com és una suma \textbf{enèssima} sabem que la suma sempre sera \textit{major a} $n \frac{1}{2n}$ és a dir $\frac{1}{2}<\frac{1}{n+1} + \dots + \frac{1}{2n}$.
+        El mínim terme de la suma és $\frac{1}{2n}$ però com és una suma \textbf{n-èssima} sabem que la suma sempre sera \textit{major a} $n \frac{1}{2n}$ és a dir $\frac{1}{2}<\frac{1}{n+1} + \dots + \frac{1}{2n}$.
 
-        El màxim terme de la suma és $\frac{1}{n+1}$ però com és una suma \textbf{enèssima} sabem que la suma sempre serà \textit{menor a} $n \frac{1}{n+1}$ que alhora és menor a $1$
+        El màxim terme de la suma és $\frac{1}{n+1}$ però com és una suma \textbf{n-èssima} sabem que la suma sempre serà \textit{menor a} $n \frac{1}{n+1}$ que alhora és menor a $1$
 
         La suma es pot escriure com
 
@@ -856,14 +827,14 @@ Podem definir que;
 
     \textbf{Propietats de Cauchy} ($\Q, \R$)
     \begin{itemize}
-        \item $\{a_n\}$ de Cauchy, ha d'estar \textit{fitada}, és a dir ha de estar dins d'un intèrval
+        \item $\{a_n\}$ de Cauchy, ha d'estar \textit{fitada}, és a dir ha de estar dins d'un interval
         \item $\{a_n\} i \{b_n\}$ de Cauchy, $\{a_n\} +\{b_n\} = \{a_n + b_n\}$ i, $\{a_n\} \cdot \{b_n\} = \{a_n \cdot b_n\}$
         \item Pot ser que, $\{a_n\}$ de Cauchy, pot tenir límit o no ($l \notin \Q$)
     \end{itemize}
 
     \subsubsection{\texorpdfstring{Definició de $\R$ a partir de Cauchy}{Definició de R a partir de Cauchy}}
 
-    Intuïtivament \textbf{podem escriure qualsevol nombre} $x \in \R$ com $x = \boxed{\Z_{1}},\boxed{d_1d_2d_3}$ on $d_i$ són dígits quslevol.
+    Intuïtivament \textbf{podem escriure qualsevol nombre} $x \in \R$ com $x = \boxed{\Z_{1}},\boxed{d_1d_2d_3}$ on $d_i$ són dígits qualsevol.
 
     Podem dir que $x \in \R \leftrightarrow$ Successions de Cauchy dels nombres racionals $\{a_n \in Q\}$ és a dir \textbf{aproximacions de tots els nombres a partir dels racionals}, per exemple aproximació de $\pi$ a partir de Cauchy
 
@@ -875,11 +846,11 @@ Podem definir que;
 
     \begin{itemize}
         \item $\{a_n\} + \{b_n\} = x+y$
-        \item $(\R, +, \cdot)$ cos amb propitetats de $\Q$ i a més ordenat = $(\R, +, \cdot, \leq) \equiv $ Cos ordenat
+        \item $(\R, +, \cdot)$ cos amb propietats de $\Q$ i a més ordenat = $(\R, +, \cdot, \leq) \equiv $ Cos ordenat
         \item \textbf{Completesa de $\R$}, R és completa $\forall$ successions.
         \begin{itemize}
             \item Totes les successions de Cauchy $\{a_n \in \R\}$ són convergents
-            \item Propietat arquimediana $\mid$ Si $x\in\R, x > 0 \exists n\in \N \mid 0<\frac{1}{n}<x$. Existeix un nombre infinitessimalment més petit de qualsevol que ens puguem trobar entre un qualsevol i el 0. En física anomenem a això $dx$.
+            \item Propietat arquimediana $\mid$ Si $x\in\R, x > 0 \exists n\in \N \mid 0<\frac{1}{n}<x$. Existeix un nombre infinitesimalment més petit de qualsevol que ens puguem trobar entre un qualsevol i el 0. En física anomenem a això $dx$.
             \item Entre dos $\R$ hi ha almenys un $\Q$
         \end{itemize}
     \end{itemize}
@@ -899,13 +870,13 @@ Podem definir que;
 
         \[\lim_{n\rightarrow \infty}0 \leq \lim_{n\rightarrow \infty} \frac{\abs{\sin 2n}}{n} \leq \lim_{n\rightarrow \infty} \frac{1}{n}\]
 
-        De manera que $\lim_{n\rightarrow \infty} \frac{\abs{\sin 2n}}{n}$ es troba en 0 ja que els dos cantons convergeixen a 0.
+        De manera que $\lim_{n\rightarrow \infty} \frac{\abs{\sin 2n}}{n}$ es troba en 0 ja que els dos membres convergeixen a 0.
 
     \end{examplebox}
 
     \textbf{TEOREMA}
 
-    Si $\{a_n\}$ és creixent / decreixent (comprovem que $a_n \leq a_{n+1}$ o $a_n \leq a_{n-1}$ per inducció), monòtona i esta fitada (busquem $L$ i resolem), llavors podem afirmar que \textcolor{red}{\textbf{$\{a_n\}$ té límit i convergeix a L.}}
+    Si $\{a_n\}$ és creixent / decreixent (comprovem que $a_n \leq a_{n+1}$ o $a_n \leq a_{n-1}$ per inducció), monòtona i està fitada (busquem $L$ i resolem), llavors podem afirmar que \textcolor{red}{\textbf{$\{a_n\}$ té límit i convergeix a L.}}
 
     \subsubsection{Successions Monòtones}
 
@@ -924,7 +895,7 @@ Podem definir que;
     
     \subsubsection{Series Fitades}
 
-    Anomenem que una serie esta fitada si es compleix;
+    Anomenem que una serie està fitada si es compleix;
 
     \[\forall a_n > 0 \exists k>0 \mid a_n \leq k\]
     \[\forall a_n > 0 \exists -k>0 \mid a_n \geq k\]
@@ -934,28 +905,28 @@ Podem definir que;
     \begin{examplebox}{}
         Si tenim la serie $a_{n+1} = \sqrt{4+3a_n}$ on $a_1 = 1$
 
-        Primer comprovem si és monòtona i creixent o decreixent, $a_2 = \sqrt{4+3} = \sqrt{7}$, si ha de ser algo, com que $a_2 > a_1$ serà \textbf{creixent} ara veiem si es o no monòtona.
+        Primer comprovem si és monòtona i creixent o decreixent, $a_2 = \sqrt{4+3} = \sqrt{7}$, si ha de ser alguna cosa, com que $a_2 > a_1$ serà \textbf{creixent} ara veiem si es o no monòtona.
 
-        Partim de que $a_n \geq a_{n+1}$ i podem fer operacions aritmétiques per arribar a;
+        Partim de que $a_n \geq a_{n+1}$ i podem fer operacions aritmètiques per arribar a;
 
         \[4 + 3a_n \geq 4+3a_{n+1}\]
 
-        Si apliquem l'arrel quadrada als dos cantons;
+        Si apliquem l'arrel quadrada als dos membres;
 
         \[a_{n+2} \geq a_{n+1}\]
 
-        Per tant \textbf{la serie és monòtona i creixent}, ara mirem si esta fitada, com que si ho estiguès $a_n \rightarrow k, a_{n+1}\rightarrow k$
+        Per tant \textbf{la serie és monòtona i creixent}, ara mirem si està fitada, com que si ho estiguès $a_n \rightarrow k, a_{n+1}\rightarrow k$
 
         \[k = \sqrt{4+3k}; k^2 - 3k - 4 = 0\]
 
-        Obtenim com a solucions $(k-4)(k+1)$ com que $k > 0$, aquesta serie \textbf{esta fitada i tindrà límit a} $k = 4$
+        Obtenim com a solucions $(k-4)(k+1)$ com que $k > 0$, aquesta serie \textbf{està fitada i tindrà límit a} $k = 4$
     \end{examplebox}
 
     \subsubsection{Resolució de Series}
 
     \textbf{SERIE GEOMÈTRICA}
 
-    Hi ha una serie que ens ajudarà molt alhora d'estudiar altres series; la \textbf{serie geomètrica} ès una serie que te la forma;
+    Hi ha una serie que ens ajudarà molt alhora d'estudiar altres series; la \textbf{serie geomètrica} és una serie que té la forma;
 
     \[X^0 + X^1 + \dots + X^n\]
 
@@ -971,7 +942,7 @@ Podem definir que;
 
     \noindent\textbf{CRITERI DE L'ARREL}
 
-    Si tenim una succesió $a_n > 0 \forall n\in N$. Si existeix límit es te que;
+    Si tenim una succesió $a_n > 0 \forall n\in N$. Si existeix límit es té que;
     
     \[\lim \frac{a_n}{a_{n-1}} = \lim \sqrt[n]{a_n}\]
 
@@ -994,16 +965,16 @@ Podem definir que;
 Fins ara hem treballat amb una serie de successions sobre la recta real, però i si a cada $a_n$ li assignem una imatge sobre un altre eix $f(a_n)$ doncs obtenim una funció qualsevol, en aquestes funcions podem fer diverses operacions com \textbf{limits, derivades o integrals} per així estudiar el seu comportament.
 \subsection{Límits de Funcions I Continuïtat}
 
-Podem definir una \textit{funció} com una \textbf{aplicació lieal} $f: D \rightarrow \R^2$. Com podem saber si és continua? O com es comporta?
+Podem definir una \textit{funció} com una \textbf{aplicació lineal} $f: D \rightarrow \R^2$. Com podem saber si és contínua? O com es comporta?
 
-Doncs per això tenim els límits, un límit ens ensenya o ens dirigeix cap on \textbf{tendeix la funció}, és a dir tots els punts del voltant en un intèrval $\delta \varepsilon$ cap on tendeixen, així que és cert que $f(x) = 4x$; $f(2) = \lim_{x \rightarrow} 4x = 8$ peró tenen significats totalment diferents.
+Doncs per això tenim els límits, un límit ens ensenya o ens dirigeix cap on \textbf{tendeix la funció}, és a dir tots els punts del voltant en un interval $\delta \varepsilon$ cap on tendeixen, així que és cert que $f(x) = 4x$; $f(2) = \lim_{x \rightarrow 2} 4x = 8$ però tenen significats totalment diferents.
 
 Volem que $\abs{f(x) - 4}$ sigui pràcitcament 0 (és a dir s'aproximi tot el que pugui a una distància 0). Per això podem \textbf{definir el límit com;}
 
 \[\lim_{x \rightarrow a} f(x) = L\]
-\[\forall \varepsilon > 0 \exists \delta > 0 \mid x \in D, \abs{x-a} < \delta \Rightarrow \abs{f(x) - l} < \varepsilon\]
+\[\forall \varepsilon > 0 \exists \delta > 0 \mid x \in D, \abs{x-a} < \delta \Rightarrow \abs{f(x) - L} < \varepsilon\]
 
-És a die que volem trobar una epislon que faci molt petita la distància i l'intèrval del límit, que es faci pròxim a 0
+És a dir que volem trobar una epislon que faci molt petita la distància i l'interval del límit, que es faci pròxim a 0
 
 \begin{center}
 \begin{tikzpicture}[>=stealth, scale=0.9]
@@ -1072,7 +1043,7 @@ Llavors per comprovar que es compleix la definició de límit en un límit $L = 
 
     \[\abs{x^2 - 4} = \abs{x+2} \abs{x-2}\] com que $\delta > 0$, volem controlar $\abs{x+2}$, quan x s'aproxima a 2 $\abs{x-2} < 1$, per tant $1<x<3$ i si sumem $3<x+2<5$. Per tant com a màxim serà 5.
 
-    $5\abs{x-2}<\varepsilon$ però $\abs{x-2} < delta$ per tant com més petit fem delta més petit es fa epsilon i així aproximant-nos més al límit.
+    $5\abs{x-2}<\varepsilon$ però $\abs{x-2} < \delta$ per tant com més petit fem delta més petit es fa epsilon i així aproximant-nos més al límit.
 \end{examplebox}
 
 \subsubsection{Límits Laterals}
@@ -1086,7 +1057,7 @@ Definim el límit lateral com $\lim_{x \rightarrow a^{\pm}}f(x) = L_{\pm} \equi
 \begin{itemize}
     \item Si $\exists L$ és únic
     \item Si $\exists L$ la funció es troba fitada (si no és infinit)
-    \item Els límits pertanyen sumes aritmétiques sempre que dues funcions tinguin el mateix domini
+    \item Els límits pertanyen sumes aritmètiques sempre que dues funcions tinguin el mateix domini
     \begin{itemize}
         \item $\lim_{x\rightarrow a} (f+g)(x) = \lim_{x\rightarrow a} f(x)+\lim_{x\rightarrow a} g(x) = l_1 + l_2$
         \item $\lim_{x\rightarrow a} (f\cdot g)(x) = \lim_{x\rightarrow a} f(x)\cdot\lim_{x\rightarrow a} g(x) = l_1 \cdot l_2$
@@ -1178,7 +1149,7 @@ Parlem de que tendeix a $\infty$ sense signe quan \textbf{no sabem el signe o el
 
 \textbf{Operacions amb Límits al Infinit}
 
-Aquí podem fer operacions com la suma, la resta, el producre, \dots, pero no tots són acceptables, de fet hi ha uns casos on no es pot fer res més que estudiar la funció; s'anomenen \textbf{indeterminacions}, tenim les seguents;
+Aquí podem fer operacions com la suma, la resta, el producte, \dots, però no tots són acceptables, de fet hi ha uns casos on no es pot fer res més que estudiar la funció; s'anomenen \textbf{indeterminacions}, tenim les següents;
 
     \begin{itemize}
         \item $0 \cdot \infty$
@@ -1192,7 +1163,7 @@ Aquí podem fer operacions com la suma, la resta, el producre, \dots, pero no to
 
 \subsubsection{Continuïtat}
 
-Els altres anys definiem la continuïtat com \textit{és continua si podem dibuixar-la sense aixecar el boli}. És una bona definició però no es gens rigorosa, diem que \textbf{$f$ és continua en $a$} $\leftrightarrow$
+Els altres anys definiem la continuïtat com \textit{és contínua si podem dibuixar-la sense aixecar el boli}. És una bona definició però no es gens rigorosa, diem que \textbf{$f$ és contínua en $a$} $\leftrightarrow$
 
 \begin{itemize}
     \item $a \in D$
@@ -1202,7 +1173,7 @@ Els altres anys definiem la continuïtat com \textit{és continua si podem dibui
 
 Aquestes condicions també les podem escriure com;
 
-\[\forall \varepsilon > 0 \exists \delta > 0 \mid \abs{x-a} < \delta \Rightarrow \abs{f(x) - f(a)} < E\]
+\[\forall \varepsilon > 0 \exists \delta > 0 \mid \abs{x-a} < \delta \Rightarrow \abs{f(x) - f(a)} < \varepsilon\]
 
 Osigui que com més s'aproxima $x$ a $a$, més s'aproxima $f(x)$ a $f(a)$.
 
@@ -1248,11 +1219,11 @@ Osigui que com més s'aproxima $x$ a $a$, més s'aproxima $f(x)$ a $f(a)$.
 \end{tikzpicture}
 \end{center}
 
-Per tant per comprovar si una funció és continua en un punt, fem el mateix que en el límit però amb $\abs{x-a}$ i $\abs{f(x) - f(a)}$.
+Per tant per comprovar si una funció és contínua en un punt, fem el mateix que en el límit però amb $\abs{x-a}$ i $\abs{f(x) - f(a)}$.
 
 \subsubsection{Funcions Continues}
 
-Una funció f és continua si $\lim_{x\rightarrow a} f(x) = f(a)$ per tant es compleix;
+Una funció f és contínua si $\lim_{x\rightarrow a} f(x) = f(a)$ per tant es compleix;
 
 \[\forall \varepsilon > 0 \exists \delta > 0 \mid x \in D \abs{x-a} < \delta \Rightarrow \abs{f(x) - f(a)} < \varepsilon\]
 
@@ -1269,11 +1240,11 @@ De mateixa manera, si ho fem per series;
 
     \item Lineal: $f(x) = \alpha x + \beta$, $\alpha, \beta \in \R$
     
-    Donat $\varepsilon > 0$, $\abs{f(x) - f(a)} = \abs{\alpha x + b- \alpha a - b} = \abs{\alpha}\abs{x-a} < \varepsilon$, per tant la diferència de funcions serà sempre mès petita que $\frac{\varepsilon}{\abs{\alpha}}$ per tant $\delta < \frac{\varepsilon}{\abs{\alpha}}$
+    Donat $\varepsilon > 0$, $\abs{f(x) - f(a)} = \abs{\alpha x + \beta- \alpha a - \beta} = \abs{\alpha}\abs{x-a} < \varepsilon$, per tant la diferència de funcions serà sempre mès petita que $\frac{\varepsilon}{\abs{\alpha}}$ per tant $\delta < \frac{\varepsilon}{\abs{\alpha}}$
 
     \item Exponencials: $f(x) = b^x$, $b > 1$
     \item Sinus: $f(x) = \sin x$
-    \item Cosinus:: $f(x) = \cos x$
+    \item Cosinus: $f(x) = \cos x$
 \end{itemize}
 
 \subsubsection{Combinació de Funcions Continues}
@@ -1281,10 +1252,10 @@ De mateixa manera, si ho fem per series;
 Siguin $f,g$ de mateix domini $D$ dues funcions continues en $a \in D$
 
 \begin{itemize}
-    \item $(f+g)(x) = f(x) + g(x) \rightarrow$ és continua
-    \item $(f\cdot g)(x) = f(x) \cdot g(x) \rightarrow$ és continua
-    \item $(\frac{f}{g})(x) = \frac{f(x)}{g(x)}\rightarrow$ és continua $\leftrightarrow g(a) \neq 0$ 
-    \item $(f o g)(x) = f(g(x)) \rightarrow$ és continua i el domini serà la intersecció de dominis
+    \item $(f+g)(x) = f(x) + g(x) \rightarrow$ és contínua
+    \item $(f\cdot g)(x) = f(x) \cdot g(x) \rightarrow$ és contínua
+    \item $(\frac{f}{g})(x) = \frac{f(x)}{g(x)}\rightarrow$ és contínua $\leftrightarrow g(a) \neq 0$ 
+    \item $(f \circ g)(x) = f(g(x)) \rightarrow$ és contínua i el domini serà la intersecció de dominis
 \end{itemize}
 
 \subsubsection{Discontinuïtats}
@@ -1336,7 +1307,7 @@ Però que és la derivada geomètricament i físicament?
 
 \subsubsection{Definició de Derivada}
 
-Si prenem dos punts qualsevols $a, x (x>a)\in D$, la pendent que els creua és $\frac{\Delta y}{ \Delta x} = \frac{f(x) - f(a)}{x-a}$.
+Si prenem dos punts qualsevols $a, x (x>a)\in D$, el pendent que els creua és $\frac{\Delta y}{ \Delta x} = \frac{f(x) - f(a)}{x-a}$.
 
 \begin{center}
 \begin{tikzpicture}[>=stealth, scale=1]
@@ -1379,7 +1350,7 @@ Ara bé, si volem prendre la \textbf{pendent en aquell punt} prenem $\lim_{x\rig
 
 \[\boxed{f'(a) =\lim_{x\rightarrow a}\frac{f(x) - f(a)}{x-a}}\]
 
-Com que tenim \textbf{un punt i una pendent} podem \textit{construïr una recta} tangent a la corba en aquell punt;
+Com que tenim \textbf{un punt i una pendent} podem \textit{construir una recta} tangent a la corba en aquell punt;
 
 \begin{center}
 \begin{tikzpicture}[>=stealth, scale=1]
@@ -1417,7 +1388,7 @@ Com que tenim \textbf{un punt i una pendent} podem \textit{construïr una recta}
 
 Com sabem, $\frac{f(x) - f(a)}{x-a} = f'(a)$, $f(x) = f'(a) (x-a) + f(a) = y$ que és l'equació d'una recta concreta (només hi ha una).
 
-Perque un límit existeixi i no vagi al infinit afegim una quantitat múltiple perque el límit de $\lim_{x\rightarrow a} = \frac{o (x-a)}{x-a} = 0$ és a dir multipliquem el factor $(x-a)$ per una o petita que és una \textbf{quantitat diferencial} tan petita que és negligible.
+perquè un límit existeixi i no vagi al infinit afegim una quantitat múltiple perquè el límit de $\lim_{x\rightarrow a} = \frac{o (x-a)}{x-a} = 0$ és a dir multipliquem el factor $(x-a)$ per una o petita que és una \textbf{quantitat diferencial} tan petita que és negligible.
 
 Per tant si o és petit sabem que $f(x) - f(a) = f'(a) (x-a) + o(x-a)$ i tenim $\Delta y = f'(a) \Delta x$ que si ho fem molt petit, tenim la típica notació decimal;
 
@@ -1444,18 +1415,18 @@ Per tant si o és petit sabem que $f(x) - f(a) = f'(a) (x-a) + o(x-a)$ i tenim $
     \[\boxed{f'(x)=2x}\]
 \end{examplebox}
 
-Com que la propia deifinició de derivades té en el numerador $f(x) - f(a)$ \textbf{implica que per que una funció sigui derivada ha de ser continua.}
+Com que la pròpia definició de derivades té en el numerador $f(x) - f(a)$ \textbf{implica que per que una funció sigui derivable ha de ser contínua.}
 
 Propietats de les derivades $\in D$
 
-Donades $f,g \rightarrow$ definides en un intèrval \textbf{I} i derivables $a \in I$
+Donades $f,g \rightarrow$ definides en un interval \textbf{I} i derivables $a \in I$
 
 \begin{itemize}
     \item \textbf{Suma} = $(f+g)$ és derivable en a i $(f+g)' = f' + g'$
     
-    \item \textbf{Multiplicació} = $(f+g)$ és derivable en a i $(f\cdot g)' = f'g + g'f$
+    \item \textbf{Multiplicació} = $(f\cdot g)$ és derivable en a i $(f\cdot g)' = f'g + g'f$
     
-    \item \textbf{Divisió} $g \neq 0$ = $(f+g)$ és derivable en a i $(\frac{f}{g})' = \frac{f'g - g'f}{g^2}$
+    \item \textbf{Divisió} $g \neq 0$ = $(\frac{f}{g})$ és derivable en a i $(\frac{f}{g})' = \frac{f'g - g'f}{g^2}$
 
     \begin{proof}
         Per demostrar la derivació d'una multiplicació de funcions, partim de la definició de derivada:
@@ -1518,20 +1489,20 @@ Donades $f,g \rightarrow$ definides en un intèrval \textbf{I} i derivables $a \
     \end{proof}
 \end{itemize}
 
-\subsubsection{Derivada Enèssima}
+\subsubsection{Derivada n-èssima}
 
-Si tenim $f$ derivable en $I$ $\rightarrow $$f'$ és la funció que recull tots els punts de les derivades de $f$ en l'intèrval $I$
+Si tenim $f$ derivable en $I$ $\rightarrow $$f'$ és la funció que recull tots els punts de les derivades de $f$ en l'interval $I$
 
-Si tenim $f'$ derivable en $I$ $\rightarrow $$f''$ és la funció que recull tots els punts de les derivades de $f'$ en l'intèrval $I$
+Si tenim $f'$ derivable en $I$ $\rightarrow $$f''$ és la funció que recull tots els punts de les derivades de $f'$ en l'interval $I$
 
-Si tenim $f^{(n)}$ derivable en $I$ $\rightarrow $$f^{(n+1)}$ és la funció que recull tots els punts de les derivades de $f^{(n)}$ en l'intèrval $I$
+Si tenim $f^{(n)}$ derivable en $I$ $\rightarrow $$f^{(n+1)}$ és la funció que recull tots els punts de les derivades de $f^{(n)}$ en l'interval $I$
 
 
 \subsubsection{Derivada de la Funció Inversa}
 
 Quan podem comprovar la derivada de qualsevol funció podem trobar \textit{una relació entre la derivada d'una funció i la seva inversa}.
 
-Sabem que una funció amb la seva inversa per definició $f(f^{-1}(x)) = x = f^{-1}(f(x))$ de manera que podem derivar ambdòs cantons;
+Sabem que una funció amb la seva inversa per definició $f(f^{-1}(x)) = x = f^{-1}(f(x))$ de manera que podem derivar ambdòs membres;
 
 \[(f(f^{-1}(x)))' = (x)'\]
 \[f'(f^{-1}(x))\,(f^{-1})'(x) = 1\]
@@ -1551,7 +1522,7 @@ Sabem que una funció amb la seva inversa per definició $f(f^{-1}(x)) = x = f^{
 
 \subsubsection{Creixement i Decreixement}
 
-$f$ derivable en $a\in D$, sabem que es pot aproximar la funció en una \textit{recta secant} com;
+$f$ derivable en $a\in D$, sabem que es pot aproximar la funció en una \textit{recta tangent} com;
 
 \[f(x)  = f(a) + f'(a)(x-a)+o(x-a)\]
 
@@ -1574,20 +1545,20 @@ $f$ té un mínim en a $\equiv f(x) \geq f(a) \forall x$ en l'entorn de a
 
 Si tenim un interval tancat $[a,b]$ i \textbf{creixent} $\Leftrightarrow f'(x)\geq 0 \ \forall x\in(a,b)$
 
-Pel teorema del valor mitjà, $\frac{f(x_2)-f(x_1)}{x_2-x_1}\geq 0 \Rightarrow f'(c)\geq 0 \ \forall c\in(a,b)$
+Pel teorema del valor mitjà, $\frac{f(x_2)-f(x_1)}{x_2-x_1}\geq 0 \Rightarrow f'(c)\geq 0 \ \exists c\in(a,b)$
 
 Si tenim un interval tancat $[a,b]$ i \textbf{decreixent} $\Leftrightarrow f'(x)\leq 0 \ \forall x\in(a,b)$
 
 Pel teorema del valor mitjà, $\frac{f(x_2)-f(x_1)}{x_2-x_1}\leq 0 \Rightarrow f'(c)\leq 0 \ \forall c\in(a,b)$
 
-\textcolor{red}{\textbf{Ara bé si $f$ és derivable en $(a,b)$ i $f'(c)$ però $f(a)- f(b) = 0$ indica que f és constant}}
+\textcolor{red}{\textbf{Ara bé si $f$ és derivable en $(a,b)$ i $f'(c)$ però $f(a)- f(b) = 0$ indica que f és constant ($f'(c)=0$)}}
 
 \subsubsection{Teorema del Valor Mitjà}
 
 \noindent\boxed{\text{Teorema de Rolle}}
 
 \begin{proof}
-    $f$ continua en $[a,b]$ i derivable en $(a,b)$ amb $f(a) = f(b)$ es comprova que $\exists c \in (a,b) \mid f'(c) = 0$ (almenys 1). 
+    $f$ contínua en $[a,b]$ i derivable en $(a,b)$ amb $f(a) = f(b)$ es comprova que $\exists c \in (a,b) \mid f'(c) = 0$ (almenys 1). 
 \end{proof}
 
 \noindent\textbf{Idea.} Si una corba contínua i sense ``punxes'' surt i arriba a la mateixa alçada, en algun moment ha de ``girar'': puja i després baixa (o al revés). On gira, la recta tangent és horitzontal, és a dir, $f'(c)=0$. Pot passar més d'una vegada (a la figura, en $c_1$ i $c_2$); per això diu ``almenys 1''.
@@ -1633,7 +1604,7 @@ Pel teorema del valor mitjà, $\frac{f(x_2)-f(x_1)}{x_2-x_1}\leq 0 \Rightarrow f
 \noindent\boxed{\text{Teorema de Lagrange}}
 
 \begin{proof}
-    Si $f$ és continua en $[a,b]$ i derivable en $(a,b)$ amb $f(a) \neq f(b)$, $\exists c \mid f'(c) = m = \frac{\Delta y}{\Delta x} = \frac{f(b)-f(a)}{b-a}$
+    Si $f$ és contínua en $[a,b]$ i derivable en $(a,b)$ amb $f(a) \neq f(b)$, $\exists c \mid f'(c) = m = \frac{\Delta y}{\Delta x} = \frac{f(b)-f(a)}{b-a}$
 \end{proof}
 
 \noindent\textbf{Idea.} És el teorema de Rolle "inclinat": entre $a$ i $b$ hi ha algun punt on la tangent és paral·lela a la secant que uneix $(a,f(a))$ i $(b,f(b))$; és a dir, on el pendent instantani $f'(c)$ coincideix amb el pendent mitjà $m$. Si $f(t)$ és la posició d'un mòbil, $m$ és la velocitat mitjana i $f'(c)$ la velocitat instantània: en algun instant el mòbil va exactament a la seva velocitat mitjana.
@@ -1677,7 +1648,7 @@ Pel teorema del valor mitjà, $\frac{f(x_2)-f(x_1)}{x_2-x_1}\leq 0 \Rightarrow f
 
 \subsubsection{Regla de l'Hôpital}
 
-Aquesta quasibé llei és un \textbf{mètode per resoldre límits} que ens diu;
+Aquesta gairebé llei és un \textbf{mètode per resoldre límits} que ens diu;
 
 Si $f$ i $g$ són derivables en un entorn de $a$, amb $g'(x)\neq 0$, i es compleix una indeterminació $\frac{0}{0}$ o $\frac{\infty}{\infty}$, aleshores:
 
@@ -1715,17 +1686,17 @@ Si $f$ i $g$ són derivables en un entorn de $a$, amb $g'(x)\neq 0$, i es comple
 
 \subsubsection{Series de Taylor}
 
-Si $f$ és derivable en $x=a$, podem Taylor ens diu que una bona aproximació és $f(x) = f(a) + f'(a)(x-a) + o(x-a)$ on $o$ és el petit error perque puguem posar una igualtat.
+Si $f$ és derivable en $x=a$, podem Taylor ens diu que una bona aproximació és $f(x) = f(a) + f'(a)(x-a) + o(x-a)$ on $o$ és el petit error perquè puguem posar una igualtat.
 
 Ara bé aquesta aproximació no és molt encertada ja que queda una funció tal que hi passa una recta tangent per $x=a$
 
-Taylor diu que \textbf{donat un polinomi de grau n $P_n(x-a)$} podem veure que la diferencia perque es dongui el límit ha de ser;
+Taylor diu que \textbf{donat un polinomi de grau n $P_n(x-a)$} podem veure que la diferència perquè es dongui el límit ha de ser;
 
 \[\frac{f(x) - P_n(x;a)}{(x-a)^n} \rightarrow 0 \]
 
-És a dir que el quadrat del polinomi ha de ser una mica més gran per tant el numerador \textbf{ha de ser un infinitessimal d'ordre més gran} (\textit{és a dir algo que tendeix a 0 més ràpidament}). De manera que $(x-a)^{n+1} = o (x-a)^n$. És a dir que cada grau que augmentem és més despreciable que l'anterior \textbf{això ens servirà per poder raonar les simplificacions que fem}($\sin(x) = x, \cos(x) = 1$).
+És a dir que el quadrat del polinomi ha de ser una mica més gran per tant el numerador \textbf{ha de ser un infinitesimal d'ordre més gran} (\textit{és a dir alguna cosa que tendeix a 0 més ràpidament}). De manera que $(x-a)^{n+1} = o (x-a)^n$. És a dir que cada grau que augmentem és més despreciable que l'anterior \textbf{això ens servirà per poder raonar les simplificacions que fem}($\sin(x) \approx x, \cos(x) \approx 1$).
 
-Es pot dir que per qualsevol polinomi de gran n $P_n(x-a)$ perque quedi ben aproximada ha de quedar tal que;
+Es pot dir que per qualsevol polinomi de gran n $P_n(x-a)$ perquè quedi ben aproximada ha de quedar tal que;
 
 \[(0) P_n(x; a) = C_0 + C_1(x-a) + C_2 (x-a)^2 + \dots C_n(x-a)^n \xrightarrow{x=a} C_0 = f(a)\]
 \[(1) P_n'(x; a) = C_1 + 2C_2 (x-a) + \dots nC_n(x-a)^{n-1} \xrightarrow{x=a} C_1 = f'(a)\]
@@ -1733,11 +1704,11 @@ Es pot dir que per qualsevol polinomi de gran n $P_n(x-a)$ perque quedi ben apro
 \[(k) P_n^{(k)}(x; a) = k!\,C_k + (k+1)k\cdots 2\,C_{k+1}(x-a) + \dots n(n-1)\cdots(n-k+1)\,C_n(x-a)^{n-k} \xrightarrow{x=a} k!\,C_k = f^{(k)}(a)\]
 \[(n) P_n^{(n)}(x; a) = n!\,C_n \xrightarrow{x=a} n!\,C_n = f^{(n)}(a)\]
 
-De manera que tots els coeficientes $C_k = \frac{1}{k!}f^(k)(a)$. 
+De manera que tots els coeficients $C_k = \frac{1}{k!}f^{(k)}(a)$. 
 
 Per tant, \textbf{qualsevol expressió complicada} com \textit{exponencials, trigonomètriques, logaritmes, \dots} es pot reescriure com una suma infinita de polinomis.
 
-Això en la física sembla molt útil ja que podem prendre aproximacions molt bones que ens ajuden a simplificar les expressions o a resoldre límits. \textbf{Per exemple en dinàmica s'utilitza molt la reducció de $(1-x)^{\alpha} = 1-\alpha x$ si $\abs{x} << 1$}. 
+Això en la física sembla molt útil ja que podem prendre aproximacions molt bones que ens ajuden a simplificar les expressions o a resoldre límits. \textbf{Per exemple en dinàmica s'utilitza molt la reducció de $(1-x)^{\alpha} \approx 1-\alpha x$ si $\abs{x} \ll 1$}. 
 
 La formula de taylor per a qualsevol expressió és;
 
@@ -1779,7 +1750,7 @@ Ara bé per indicar l'igualtat establim una nova relació de Taylor en un lloc m
 
 Per que es doni aquesta situació, \textbf{la funció s'ha de poder derivar $n+1$ cops}. I definim el residu com;
 
-\[\boxed{R_n(x;a) = \frac{f^{(n+1)(c)}}{(n+1)!} (x-a)^{(n+1)}}\]
+\[\boxed{R_n(x;a) = \frac{f^{(n+1)}(c)}{(n+1)!} (x-a)^{(n+1)}}\]
 
 On $c\in I$ en l'interval que volem estudiar i es compleix que $0<c<x$ és a dir $c$ és menor que $x$.
 
@@ -1806,17 +1777,17 @@ On $c\in I$ en l'interval que volem estudiar i es compleix que $0<c<x$ és a dir
 \end{examplebox} 
 \subsubsection{Estudi de les Funcions}
 
-Per estudiar bé una funció hem de fer un estudi complert de com es comporta, per això fem sevir les eines que hem anat aprenent per estudiar-la amb rigor.
+Per estudiar bé una funció hem de fer un estudi complet de com es comporta, per això fem servir les eines que hem anat aprenent per estudiar-la amb rigor.
 
 \begin{itemize}
-    \item Assimptotes
+    \item Asímptotes
     \item Màxims i mínims
     \item Curvatura (Concavitat i Convexitat)
     Donada un punt $x=a$ d'una funció podem definir com es comporta la monotonia en $x=a$ amb la \textbf{segona derivada de la funció}.
 
     Una funció còncava és aquella que \textbf{la tangent passa per sota de la funció} amb $f''(x) > 0$.
     
-    Una funció convexa és aquella que \textbf{la tangent passa per sobre de la funció} amb $f''(x) < 0$.
+    Una funció convexa és aquella que \textbf{la tangent passa per sota de la funció} amb $f''(x) < 0$.
 
 \begin{center}
 \begin{tikzpicture}[x=1.1cm, y=1.1cm]
@@ -1913,9 +1884,9 @@ f^{(n)}(a)<0 & \Longrightarrow \text{Còncava}.
 
 \subsection{Integrals} 
 
-L'Integral és una \textbf{propietat} que s'associa al \textit{comportament d'una funció donada} que normalment s'associa al càlcul de l'àrea de sota de la corba d'una funció en un intèrval $[a,b]$.
+L'Integral és una \textbf{propietat} que s'associa al \textit{comportament d'una funció donada} que normalment s'associa al càlcul de l'àrea de sota de la corba d'una funció en un interval $[a,b]$.
 
-El teorema fundamental del càlcul diu que donada una funció $f$ continua $[a,b]$ i $F(x)$ primitiva d'$f \mid F'(x) = f(x)$. Sempre es dona que;
+El teorema fundamental del càlcul diu que donada una funció $f$ contínua $[a,b]$ i $F(x)$ primitiva d'$f \mid F'(x) = f(x)$. Sempre es dona que;
 
 \[\int_{a}^{b} f(x) dx = F(b) - F(a)\]
 
@@ -1933,9 +1904,9 @@ I que donada una funció $f$ tenim un conjunt infinit de primitives que es carac
     \item Funció periòdica de període $T$: $\int_a^{a+T} f = \int_0^T f$
 \end{itemize}
 
-\subsection{Teorema de Riemman}
+\subsection{Teorema de Riemann}
 
-Podem veure una integral com \textbf{un càlcul d'arees} i Riemman ho va demostrar així. Donada $f(x)$ continua $[a,b]$ amb discontinuïtats que no tendeixen a infinit en aquest inèrval, podem aproximar l'area amb \textit{una successió}.
+Podem veure una integral com \textbf{un càlcul d'arees} i Riemann ho va demostrar així. Donada $f(x)$ contínua $[a,b]$ amb discontinuïtats que no tendeixen a infinit en aquest interval, podem aproximar l'area amb \textit{una successió}.
 
 Partim la funció en $x_n$ troços $\{a = x_0 < x < x_1 < \dots < x_N =b\}$ en particular anomenem $\pi$ a aquesta sucessió. $[x_{k-1}, x_k] \rightarrow m_k (\text{alçada de la funció})$, de manera que si sumem els $n$ rectangles de la funció ens surten dos sumes.
 
@@ -2045,7 +2016,7 @@ Sabem que l'area $A$ esta entre les dos $s<A<S$.
     
     \[S(f, \pi) - s(f, \pi) = \sum_{k=1}^{n} (x_{k-1} - x_k) (M_k - m_k)\]
 
-    Aquest últim terme al reduïr l'intèrval també pot ser tan petit com volem $\varepsilon'$ i per tant $x_k-x_{k-1}< \delta$ també es fa tan petit com volem de manera que per tots els nombres es dona que podme extreure $\varepsilon$ i $\varepsilon' (b-a) = \varepsilon$.
+    Aquest últim terme al reduir l'interval també pot ser tan petit com volem $\varepsilon'$ i per tant $x_k-x_{k-1}< \delta$ també es fa tan petit com volem de manera que per tots els nombres es dona que podem extreure $\varepsilon$ i $\varepsilon' (b-a) = \varepsilon$.
 
     \[\varepsilon ' = \frac{\varepsilon}{(b-a)}\]
 \end{enumerate}
@@ -2057,7 +2028,7 @@ Sabem que l'area $A$ esta entre les dos $s<A<S$.
 
 \subsection{Tècniques d'Integració}
 
-Pròximament hi ha explicades \textbf{les tècniques d'integració que hauriem de saber} normalment s'haurà d'aplicar només una però més d'un cop algunes conjuntes. \textit{El nostre objectiu és reduïr-ho al màxim perqe sembli immediata.}
+Pròximament hi ha explicades \textbf{les tècniques d'integració que hauríem de saber} normalment s'haurà d'aplicar només una però més d'un cop algunes conjuntes. \textit{El nostre objectiu és reduir-ho al màxim perquè sembli immediata.}
 
 \textcolor{red}{\textbf{Sempre es poden comprovar derivant el resultat!!!}}
 
@@ -2092,7 +2063,7 @@ Si tenim una integral \textbf{que no podem resoldre} apliquem l'integració per 
 \[\boxed{\int fg' = fg - \int gf'}\]
 
 \begin{proof}
-    Si tenim la regla del producte $(fg)' = f'g + g'f$ si integrem ambdòs cantons tenim, $fg = \int fg' + \int gf'$ i aïllem.
+    Si tenim la regla del producte $(fg)' = f'g + g'f$ si integrem ambdòs membres tenim, $fg = \int fg' + \int gf'$ i aïllem.
 \end{proof}
 
 \subsubsection{Integrals Racionals}
@@ -2100,19 +2071,19 @@ Si tenim una integral \textbf{que no podem resoldre} apliquem l'integració per 
 Quan tenim una integral de la forma $\int \frac{P(x)}{Q(x)}$ podem fer servir diversos mètodes;
     \begin{itemize}
         
-    \item Grau num $<$ Grau denom $\int \frac{x_1^{n-1} + x_2^{n-2} ...+x_m^0}{x_1^{n} + x_2^{n-1} ...+x_m^0}$ 
+    \item Grau num $<$ Grau denom $\int \frac{x_1^{n-1} + x_2^{n-2} \dots + x_m^0}{x_1^{n} + x_2^{n-1} \dots + x_m^0}$ 
         
         \begin{itemize}
             \item Segurament es un polinomi, un $ln\abs{x}$ o una $\arctan(x)$
             \item Fer la tècnica de $x-1 = Ax+B(x+2)$, \textbf{donem valors a x i aïllem A i B}.
                 \begin{itemize}
-                    \item Si son repetides, anem de $x .. x^n$ i afegim una fracció per cada
-                    \item Si hi ha una arrel no real en el denominador $q(x)$ \textbf{cumplirem el cuadrat} i farem un canvi de variable per obtenir $\frac{1}{u^2 + k}$ i reduïrem per obtenir $\arctan(\dots)$
+                    \item Si son repetides, anem de $x \dots x^n$ i afegim una fracció per cada
+                    \item Si hi ha una arrel no real en el denominador $q(x)$ \textbf{cumplirem el quadrat} i farem un canvi de variable per obtenir $\frac{1}{u^2 + k}$ i reduïrem per obtenir $\arctan(\dots)$
                 \end{itemize}
         \end{itemize} 
-        \item Grau num $\geq$ Grau denom $\int \frac{x_1^{n} + x_2^{n-1} ...+x_m^0}{x_1^{n-1} + x_2^{n-2} ...+x_m^0}$, podem reescriure i tornar a integrar el numerador com a ($p(x) = d(x)\cdot q(x) +r(x)$) on d(x) és el resultat i q(x) el divisor
+        \item Grau num $\geq$ Grau denom $\int \frac{x_1^{n} + x_2^{n-1} \dots +x_m^0}{x_1^{n-1} + x_2^{n-2} \dots +x_m^0}$, podem reescriure i tornar a integrar el numerador com a ($p(x) = d(x)\cdot q(x) +r(x)$) on d(x) és el resultat i q(x) el divisor
         \begin{itemize}
-            \item Fem divisió per \textbf{ruffini}, si tenim la foram $(x\pm a)$
+            \item Fem divisió per \textbf{ruffini}, si tenim la forma $(x\pm a)$
             \item Fem divisió per caixeta
         \end{itemize}
     \end{itemize}
@@ -2169,7 +2140,7 @@ Aquesta és una \textbf{tècnica complexe} que justifica la transformació d'una
 
 \subsection{Integrals Impròpies}
 
-Si tenim una integral $\int_{a}^{b}f(x)dx$ no fitada en aquest intèrval s'en diu una \textbf{integral impropia}. El que fem és donar un nom a una variable tal que si tenim $a$ no fitada $\abs{a-z}<\varepsilon$ sigui tan petit com vulguem prenent $\lim_{z\rightarrow a}$.
+Si tenim una integral $\int_{a}^{b}f(x)dx$ no fitada en aquest interval s'en diu una \textbf{integral impropia}. El que fem és donar un nom a una variable tal que si tenim $a$ no fitada $\abs{a-z}<\varepsilon$ sigui tan petit com vulguem prenent $\lim_{z\rightarrow a}$.
 
 %Dibuix
 
@@ -2202,14 +2173,14 @@ Hauriem de saber que per polinomis es dona que;
 \[
 \begin{cases}
 \displaystyle
-\int_a^c \frac{1}{(x-a)^\alpha}\,dx
+\int_0^b \frac{1}{x^\alpha}\,dx
 \begin{cases}
 \text{Convergeix si } \alpha < 1\\
 \text{Divergeix si } \alpha \geq 1
 \end{cases}
 \\[1em]
 \displaystyle
-\int_a^{+\infty} \frac{1}{x^\alpha}\,dx
+\int_a^{\infty} \frac{1}{x^\alpha}\,dx
 \begin{cases}
 \text{Convergeix si } \alpha > 1\\
 \text{Divergeix si } \alpha \leq 1
@@ -2245,7 +2216,7 @@ L=+\infty
 
 \noindent $\boxed{\text{APROXIMACIÓ D'INTEGRALS A SIMPLES}}$
 
-Simplifiquem (Usant Taylor, mètodes numérics o altres) la nostra integral per trobar una funciño $g(x)$ màxima (és a dir sempre prenent els termes que es fan més grans en aquell punt). I estudiem \textbf{com es comporta aquesta;} ($f(x)\leq g(x)$)
+Simplifiquem (Usant Taylor, mètodes numèrics o altres) la nostra integral per trobar una funció $g(x)$ màxima (és a dir sempre prenent els termes que es fan més grans en aquell punt). I estudiem \textbf{com es comporta aquesta;} ($f(x)\leq g(x)$)
 
 \[
 \begin{cases}
@@ -2298,16 +2269,16 @@ Simplifiquem (Usant Taylor, mètodes numérics o altres) la nostra integral per 
     de comparació pel límit, la integral original també divergeix.
 \end{examplebox}
 
-\subsection{Apliacions de les Integrals}
+\subsection{Aplicacions de les Integrals}
 
-En el camp de la física \textbf{moltes magntiuds són integrals d'altres} [$W = \int F, v = \int x, \dots$] pero perque i que han de cumplir?
+En el camp de la física \textbf{moltes magnituds són integrals d'altres} [$W = \int F, v = \int x, \dots$] però perquè i que han de complir?
 
 \begin{enumerate}
     \item Donada una magnitud $I_a^b(f)$ que depèn d'una funció, s'ha de complir que:
     \[I_a^b(f) = I_a^c(f) + I_c^b(f)\]
     \item Si f esta acotada $m\leq f(x) \leq M$ llavors s'ha de donar que,
     \[m(b-a) \leq I_a^b(f) \leq M(b-a)\]
-    I seguint la integral de riemman, totes les sumes;
+    I seguint la integral de Riemann, totes les sumes;
 
     \[\sum_{k=1}^{n} m_k\Delta x_k \leq \sum I_a^b(k) \leq \sum_{k=1}^{n} M_k\Delta x_k \]
 
@@ -2321,7 +2292,7 @@ Si volem calcular un volum en física, haurem de fer servir una integral triple 
 \iiint f(x,y,z)\,dx\,dy\,dz
 \]
 
-Però si podem separar el volum en llesques amb àrea $A(x)$ (amb un gruix infinitessimal) podem fer que l'integral volum sigui $\int_{a}^{b} A(x)dx$. per tant l'únic que ens queda és trobar la funció $A(x)$.
+Però si podem separar el volum en llesques amb àrea $A(x)$ (amb un gruix infinitesimal) podem fer que l'integral volum sigui $\int_{a}^{b} A(x)dx$. per tant l'únic que ens queda és trobar la funció $A(x)$.
 
 \begin{examplebox}{}
 
@@ -2355,6 +2326,271 @@ V&=\int_{-R}^{R}A(x)\,dx\\
 \]
 \end{examplebox}
 
-\section{Successions}
+\section{Series Numèriques}
+
+Tornem al apartat (5) i volem estudiar ara bé amb \textbf{límits i integrals com} estudiar \textit{la convergència} de les series numèriques, és a dir saber si $\sum_{k=1}^{n} a_k$ convergeix a $n \rightarrow \infty$.
+
+Necessitem que l'últim terme convergeixi a un valor estable $a_n = 0$ però també altres coses per això estudiarem els \textit{criteris de convergència}
+
+\subsection{Convergència de Series}
+
+\noindent\textbf{COMPARACIÓ DE SERIES}
+
+$\forall a_n > 0$ comparem la nostra serie amb alguna coneguda (més simple i desfent-nos de termes) com;
+
+\textbf{Sèries de referència:}
+\[
+\boxed{
+\begin{aligned}
+&\text{Sèrie geomètrica:} &&
+\sum_{n=0}^{\infty} r^n
+\begin{cases}
+\text{Convergeix} & |r|<1\\
+\text{Divergeix} & |r|\geq 1
+\end{cases}
+\\[10pt]
+&\text{Sèrie harmònica generalitzada:} &&
+\sum_{n=1}^{\infty}\frac{1}{n^p}
+\begin{cases}
+\text{Convergeix} & p>1\\
+\text{Divergeix} & p\leq 1
+\end{cases}
+\end{aligned}
+}
+\]
+
+Per tant si $\{a_n\} ,\{b_n\}$ dues series comparables $a_n \leq b_n$.
+
+\noindent$\sum_{n=1}^{\infty} b_n \text{convergeix} \Rightarrow \sum_{n=1}^{\infty} a_n \text{convergeix}$
+
+\noindent$\sum_{n=1}^{\infty} a_n \text{divergeix} \Rightarrow \sum_{n=1}^{\infty} b_n \text{divergeix}$
+
+També podem veure el quocient entre les 2 series per veure i comparar \textbf{quina és més gran que quina}.
+
+\[\lim_{n\rightarrow \infty} \frac{a_n}{b_n} \begin{cases}
+    \nexists (?)\\
+    A \neq 0, \infty, \sum_{n=1}^{\infty} b_n \text{convergeix} \Rightarrow \sum_{n=1}^{\infty} a_n \text{convergeix}\\
+    0 (a_n < b_n)\\
+    \infty (a_n > b_n)
+\end{cases}\]
+
+\noindent\textbf{CRITERI DE L'INTEGRAL}
+
+Si podem definir una funció igual que la serie \textbf{monotona i decreixent} amb $\lim_{x \rightarrow \infty} f(x)=0$ podem definir i igualar;
+
+\[\sum_{n=1}^{\infty} f(x) \Leftrightarrow \int_{1}^{\infty} f(x) dx\]
+
+És a dir podem convertir la suma en una integral impropia i estudiar-la amb els antics criteris de convergència.
+
+\noindent\textbf{CRITERI DEL QUOCIENT}
+
+Estudiem el cas
+
+\[\lim_{n\rightarrow \infty} \abs{\frac{a_{n+1}}{a_n}} = L \begin{cases}
+    L < 1, \text{Convergeix}\\
+    L = 1 (?)\\
+    L > 1, \text{Divergeix}
+\end{cases}\]
+
+\noindent\textbf{CRITERI DE L'ARREL}
+
+Estudiem el cas
+
+\[\lim_{n\rightarrow \infty} \sqrt[n]{\abs{a_n}} = L \begin{cases}
+    L < 1, \text{Convergeix}\\
+    L = 1 (?)\\
+    L > 1, \text{Divergeix}
+\end{cases}\]
+
+\subsubsection{Series Alternes}
+
+Una serie alterna $\{b_k\}$ és alterna si es van sumant nombres negatius i positius amb una altra serie;
+
+\[b_k = (-1)^ka_k \quad \text{o} \quad b_k = (-1)^{k+1}a_k\]
+
+Amb $\{a_k\} \geq 0 \forall a_i$. Podem definir si aquestes series convergeixen amb dos criteris,
+
+\noindent \textbf{CRITERI DEL VALOR ABSOLUT}
+
+Donada una serie alternada $\sum_{k=1}^{\infty} (-1)^ka_k$. Podem calcular-la amb el valor absolut i arribem a que;
+
+\[\boxed{\sum \abs{a_k} \text{convergeix} \Rightarrow \sum a_k \text{convergeix}}\]
+
+\noindent \textbf{CRITERI DE CONVERGÈNCIA DE LEIBNIZ}
+
+
+Si $\{a_k\}$ és una successió decreixent de termes positius tal que
+\[
+    \lim_{k\to\infty}a_k=0,
+\]
+aleshores la sèrie alternada
+\[
+    \sum_{k=1}^{\infty}(-1)^{k+1}a_k
+\]
+és convergent.
+
+
+\begin{center}
+\begin{tikzpicture}[scale=1]
+    % Eixos
+    \draw[->] (0,0) -- (7,0) node[right] {$k$};
+    \draw[->] (0,-1.7) -- (0,1.7) node[above] {$b_k$};
+
+    % Eix horitzontal de referència
+
+    % Termes positius i negatius
+    \foreach \x/\y in {
+        1/1.4, 2/-1.15, 3/0.95,
+        4/-0.75, 5/0.58, 6/-0.43
+    } {
+        \fill[gray] (\x,\y) circle (2.5pt);
+        \draw[gray!60] (\x,0) -- (\x,\y);
+    }
+
+    % Etiquetes
+    \foreach \x in {1,...,6} {
+        \node[below] at (\x,-0.05) {\small $\x$};
+    }
+
+    % Aproximació a zero
+\end{tikzpicture}
+\end{center}
+
+
+\subsubsection{Series de Funcions i Series de Taylor}
+
+Ja hem vist successions $\{a_k\}$ i series $\sum_{k=1}^{\infty}$ però ara podem considerar les \textbf{successions i series en funcions} $\{f_k(x)\} = \{f_1(x),f_2(x),\dots\}$ son successions on els termes segueixen una funció que compleixen totes les seves propietats.
+
+Una serie de funcions és la suma de totes aquelles funcions $\sum_{k=1}^{\infty} f_k(x) = \lim \sum_{k=1}^{n}f_k(x)$ aquest resultat el podem anomenar com una funció nova $F(x)$, aquestes series tenen usos molt importants;
+
+\begin{itemize}
+    \item Series de Fourier
+    \item Funcions generatius (Probabilitat)
+    \item Series de Taylor
+    \item Series de potències
+\end{itemize}
+
+Anomenem \textit{series de potències} a aquelles $f_k(x)$ potencies centrades en un punt $c$
+
+\[f_k(x) = a_k(x-c)^k\]
+
+Llavors com sabem una serie és $\sum f_k(x)$ i la serie vindrà donada per;
+
+\[\sum_{k=0}^{\infty} a_k(x-c)^k\]
+
+\textcolor{red}{\textbf{Per comoditat podem definir c=0 per facilitar els càlculs.}}
+
+Si la serie convergeix per tot $x_0$ també convergirà pels valors més petits $\abs{x} < \abs{x_0}$ i de manera semblant si divergeix per $x_0'$ divergirà pels valors més grans $\abs{x} > \abs{x_0'}$
+
+Sigui $f(x)$ una funció anomenem \textbf{serie de Taylor} com $\sum_{k=0}^{\infty}$ és a dir és el polinomi de Taylor amb grau infinit i és \textbf{exactament igual que la funció} no hi ha residus.
+
+Parlem de funcions \textbf{no analítiques} a aquelles que en un radi $r$ de convergència no son iguals a la seva serie de taylor.
+
+\subsection{Radi de Convergència}
+
+Anomenem \textbf{radi de convergència} a aquell valor $r\geq 0$ tal que una serie convergeix en tot $(-r,r)$ i divergeix pels valors de fora. El radi ens pot dir que passa en $\pm r$ ja que el podem escriure com;
+
+\[(-r,r)\quad [-r,r)\quad [-r,r]\quad (-r,r]\]
+
+Per calcular el \textit{radi de convergència} per les series de potències de dos maneres,
+
+\begin{itemize}
+    \item \textit{Càlcul del radi de convergència mitjançant el criteri de l'arrel},
+    
+    Donada una serie numérica $\sum_k a_k$ calculem $l = \lim \sqrt[k]{\abs{a_k}}$ si $l<1$ és convergent.
+
+    Com que estem parlant d'una serie de potències;
+
+    \[\lim \sqrt[k]{\abs{a_kx^k}} = \lim{\sqrt[k]{\abs{a_k}}} \abs{x} = l\abs{x}\]
+
+    Llavors $\abs{x} < \frac{1}{l}$ convergeix i $\abs{x} > \frac{1}{l}$ divergeix per tant identifiquem:
+
+    \[\boxed{r \equiv \frac{1}{l} = \frac{1}{\lim \sqrt[k]{\abs{a_k}}}}\]
+    
+    \item \textit{Càlcul del radi de convergència mitjançant el criteri del quocient},
+
+    Donada una serie numérica $\sum_k a_k$ calculem $l = \lim \frac{\abs{a_{k+1}}}{\abs{a_k}}$ si $l<1$ és convergent.
+
+    Com que estem parlant d'una serie de potències;
+
+    \[\lim \frac{\abs{a_{k+1}x^{k+1}}}{\abs{a_kx^k}} = \lim \frac{\abs{a_{k+1}}}{\abs{a_k}} {\abs{x}} = l\abs{x}\]
+
+    Llavors $\abs{x} < \frac{1}{l}$ convergeix i $\abs{x} > \frac{1}{l}$ divergeix per tant identifiquem:
+
+    \[\boxed{r \equiv \frac{1}{l} = \frac{1}{\lim \frac{\abs{a_{k+1}}}{\abs{a_k}}}}\]
+\end{itemize}
+
+\begin{examplebox}{}
+    Donada la sèrie $\sum_{k=0}^{\infty} (-1)^k x^k$, podem calcular el radi de convergència mitjançant el criteri de l'arrel (o el criteri del quocient).
+
+    Aplicant el criteri de l'arrel:
+
+    \[
+        L = \lim_{k\to\infty} \sqrt[k]{\abs{(-1)^k x^k}}
+        = \abs{x}.
+    \]
+
+    Per tant, la sèrie convergeix si $\abs{x} < 1$, és a dir, si $x \in (-1,1)$. Així doncs, el radi de convergència és:
+
+    \[
+        \boxed{R = 1}.
+    \]
+
+
+    \begin{center}
+    \begin{tikzpicture}[scale=1]
+        % Eix real
+        \draw[->] (0,0) -- (6,0);
+
+        % Interval de convergència
+        \draw[very thick, green!60!black] (2,0) -- (4,0);
+
+        % Extrems i centre
+        \fill[green!60!black] (2,0) circle (2pt);
+        \fill[blue] (3,0) circle (2pt);
+        \fill[green!60!black] (4,0) circle (2pt);
+
+        % Etiquetes
+        \node[below] at (2,-0.1) {$1$};
+        \node[below] at (3,-0.1) {$2$};
+        \node[below] at (4,-0.1) {$3$};
+
+        % Radis
+        \draw[<->, blue] (2,0.55) -- (3,0.55);
+        \draw[<->, blue] (3,0.55) -- (4,0.55);
+    \end{tikzpicture}
+    \end{center}
+
+
+    Cal estudiar els extrems per separat:
+    \begin{itemize}
+        \item $x=1$: la sèrie divergeix.
+        \item $x=-1$: la sèrie també divergeix.
+    \end{itemize}
+\end{examplebox}
+
+\begin{examplebox}{}
+    Donada la sèrie $\sum_{k=1}^{\infty} \frac{(x-2)^k}{k^2}$, podem calcular el radi de convergència mitjançant el criteri de l'arrel.
+
+    Aplicant el criteri de l'arrel:
+
+    \[
+        L = \lim_{k\to\infty} \sqrt[k]{\abs{\frac{(x-2)^k}{k^2}}}
+        = \abs{x-2}\lim_{k\to\infty}\frac{1}{\sqrt[k]{k^2}}
+        = \abs{x-2}.
+    \]
+
+    Per tant, la sèrie convergeix si $\abs{x-2} < 1$, és a dir, si $x \in (1,3)$. Així doncs, el radi de convergència és:
+
+    \[
+        \boxed{R = 1}.
+    \]
+    
+    Cal estudiar els extrems per separat:
+    \begin{itemize}
+        \item $x=1$: la sèrie convergeix, ja que $\sum \frac{1}{k^2}$ és convergent.
+        \item $x=3$: la sèrie també convergeix, ja que $\sum \frac{1}{k^2}$ és convergent.
+    \end{itemize}
+\end{examplebox}
 
 \end{document}
