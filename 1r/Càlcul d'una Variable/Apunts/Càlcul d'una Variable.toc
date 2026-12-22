@@ -47,8 +47,10 @@
 \contentsline {subsubsection}{\numberline {6.6.1}Criteris de Convergencia}{40}{subsubsection.6.6.1}%
 \contentsline {subsection}{\numberline {6.7}Aplicacions de les Integrals}{41}{subsection.6.7}%
 \contentsline {subsubsection}{\numberline {6.7.1}Sòlids de Revolució}{42}{subsubsection.6.7.1}%
-\contentsline {section}{\numberline {7}Series Numèriques}{42}{section.7}%
-\contentsline {subsection}{\numberline {7.1}Convergència de Series}{43}{subsection.7.1}%
-\contentsline {subsubsection}{\numberline {7.1.1}Series Alternes}{44}{subsubsection.7.1.1}%
-\contentsline {subsubsection}{\numberline {7.1.2}Series de Funcions i Series de Taylor}{45}{subsubsection.7.1.2}%
-\contentsline {subsection}{\numberline {7.2}Radi de Convergència}{46}{subsection.7.2}%
+\contentsline {subsubsection}{\numberline {6.7.2}Integral de Longitud}{42}{subsubsection.6.7.2}%
+\contentsline {subsubsection}{\numberline {6.7.3}Integral de Superfície}{43}{subsubsection.6.7.3}%
+\contentsline {section}{\numberline {7}Series Numèriques}{44}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Convergència de Series}{44}{subsection.7.1}%
+\contentsline {subsubsection}{\numberline {7.1.1}Series Alternes}{45}{subsubsection.7.1.1}%
+\contentsline {subsubsection}{\numberline {7.1.2}Series de Funcions i Series de Taylor}{46}{subsubsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.2}Radi de Convergència}{47}{subsection.7.2}%

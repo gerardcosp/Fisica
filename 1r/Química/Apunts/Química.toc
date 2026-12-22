@@ -1,68 +1,121 @@
-\contentsline {section}{\numberline {1}Introducció als Elements}{3}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Funció d'ona dels electrons atòmics}{3}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Apantallament Electrònic}{6}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}Diagrama d'Aufbau}{7}{subsection.1.3}%
-\contentsline {section}{\numberline {2}Propietats Periòdiques}{8}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Propietats Metàliques}{8}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Radi i Volum atòmic}{9}{subsection.2.2}%
-\contentsline {subsubsection}{\numberline {2.2.1}Radis d'especies Ionitzades}{9}{subsubsection.2.2.1}%
-\contentsline {subsection}{\numberline {2.3}Energia d'Ionització}{9}{subsection.2.3}%
-\contentsline {subsubsection}{\numberline {2.3.1}Excepcions de l'Energia d'Ionització}{10}{subsubsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.4}Afinitat Electrònica}{10}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Electronegativitat (Escala de Mulliken)}{11}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Representació de les Propietats Periòdiques}{11}{subsection.2.6}%
-\contentsline {section}{\numberline {3}Els Enllaços Covalents}{12}{section.3}%
-\contentsline {subsection}{\numberline {3.1}La Teoria de Lewis (1919)}{12}{subsection.3.1}%
-\contentsline {subsubsection}{\numberline {3.1.1}Com Dibuixar Lewis}{13}{subsubsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.2}TRPECV / VSEPR [Teoria de Repulsió de Parells d'Electrons de la Capa De València]}{15}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Moment Dipolar}{16}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Percentatge Iònic}{17}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Energia d'Enllaç}{17}{subsection.3.5}%
-\contentsline {subsection}{\numberline {3.6}Teoria del Enllaç de València}{18}{subsection.3.6}%
-\contentsline {subsubsection}{\numberline {3.6.1}Orbitals Hibridats}{18}{subsubsection.3.6.1}%
-\contentsline {subsubsection}{\numberline {3.6.2}Recobriment Sigma ($\sigma $)}{20}{subsubsection.3.6.2}%
-\contentsline {subsubsection}{\numberline {3.6.3}Recobriment Pi ($\pi $)}{20}{subsubsection.3.6.3}%
-\contentsline {subsection}{\numberline {3.7}Teoria d'orbitals Moleculars}{20}{subsection.3.7}%
-\contentsline {subsubsection}{\numberline {3.7.1}Simetria dels Orbitals Moleculars $\sigma $ i $\pi $}{22}{subsubsection.3.7.1}%
-\contentsline {subsubsection}{\numberline {3.7.2}Magnetisme de les Molècules}{23}{subsubsection.3.7.2}%
-\contentsline {subsubsection}{\numberline {3.7.3}Casos dels Orbitals Moleculars}{23}{subsubsection.3.7.3}%
-\contentsline {paragraph}{Hidrogen molecular positiu: \(H_2^+\)}{23}{section*.2}%
-\contentsline {paragraph}{Hidrogen molecular: \(H_2\)}{24}{section*.3}%
-\contentsline {paragraph}{Heli molecular positiu: \(He_2^+\)}{24}{section*.4}%
-\contentsline {paragraph}{Heli molecular: \(He_2\)}{24}{section*.5}%
-\contentsline {paragraph}{Combinació frontal}{25}{section*.7}%
-\contentsline {paragraph}{Combinació lateral}{25}{section*.8}%
-\contentsline {paragraph}{Cas 1. Elements des del liti fins al nitrogen (\(Z\leq 7\))}{26}{section*.10}%
-\contentsline {paragraph}{Cas 2. Elements des de l'oxigen fins al neó (\(Z\geq 8\))}{27}{section*.11}%
-\contentsline {subsubsection}{\numberline {3.7.4}Electrons Deslocalitzats: Ozó i Benzè}{34}{subsubsection.3.7.4}%
-\contentsline {subsubsection}{\numberline {3.7.5}Aromaticitat}{34}{subsubsection.3.7.5}%
-\contentsline {subsubsection}{\numberline {3.7.6}Enllaços Febles (Forces intermoleculars)}{35}{subsubsection.3.7.6}%
-\contentsline {section}{\numberline {4}Enllaç Metàlic}{36}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Teoria de Bandes}{37}{subsection.4.1}%
-\contentsline {subsubsection}{\numberline {4.1.1}SemiConductors}{38}{subsubsection.4.1.1}%
-\contentsline {subsubsection}{\numberline {4.1.2}Cel·la Cúbica Hexagonal}{42}{subsubsection.4.1.2}%
-\contentsline {subsubsection}{\numberline {4.1.3}Cel·la Cúbica Compacte}{42}{subsubsection.4.1.3}%
-\contentsline {section}{\numberline {5}Enllaç Iònic}{42}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Xarxes Importants}{45}{subsection.5.1}%
-\contentsline {subsubsection}{\numberline {5.1.1}Clorur de sodi (NaCl)}{45}{subsubsection.5.1.1}%
-\contentsline {subsubsection}{\numberline {5.1.2}Blenda de zinc o esfalerita (ZnS)}{45}{subsubsection.5.1.2}%
-\contentsline {subsubsection}{\numberline {5.1.3}Clorur de cesi (CsCl)}{45}{subsubsection.5.1.3}%
-\contentsline {subsubsection}{\numberline {5.1.4}Fluorita (CaF$_2$)}{46}{subsubsection.5.1.4}%
-\contentsline {subsubsection}{\numberline {5.1.5}Rútil (TiO$_2$)}{46}{subsubsection.5.1.5}%
-\contentsline {subsubsection}{\numberline {5.1.6}Wurtzita (ZnS)}{46}{subsubsection.5.1.6}%
-\contentsline {subsubsection}{\numberline {5.1.7}Perovskita (CaTiO$_3$)}{47}{subsubsection.5.1.7}%
-\contentsline {subsubsection}{\numberline {5.1.8}Espinel·la (MgAl$_2$O$_4$)}{47}{subsubsection.5.1.8}%
-\contentsline {subsubsection}{\numberline {5.1.9}Resum de les xarxes}{47}{subsubsection.5.1.9}%
-\contentsline {subsection}{\numberline {5.2}Energia Reticular}{48}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Polarització dels ions. Regles de Fajans}{49}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Grau d'hidratació dels compostos iònics}{50}{subsection.5.4}%
-\contentsline {subsubsection}{\numberline {5.4.1}Entalpia d'hidratació}{50}{subsubsection.5.4.1}%
-\contentsline {subsection}{\numberline {5.5}Termodinàmica de la dissolució}{50}{subsection.5.5}%
-\contentsline {subsubsection}{\numberline {5.5.1}Exemple: halurs de sodi (25 °C)}{51}{subsubsection.5.5.1}%
-\contentsline {subsubsection}{\numberline {5.5.2}Efecte dels radis iònics}{51}{subsubsection.5.5.2}%
-\contentsline {section}{\numberline {6}Cinètica i Equilibri}{52}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Cinètica}{52}{subsection.6.1}%
-\contentsline {subsubsection}{\numberline {6.1.1}Velocitat de Reacció}{52}{subsubsection.6.1.1}%
-\contentsline {subsubsection}{\numberline {6.1.2}Equació de Velocitat}{53}{subsubsection.6.1.2}%
-\contentsline {section}{\numberline {7}Presentacions}{54}{section.7}%
-\contentsline {subsection}{\numberline {7.1}\dots }{54}{subsection.7.1}%
+\contentsline {section}{\numberline {1}Introducció als Elements}{4}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Funció d'ona dels electrons atòmics}{4}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Apantallament Electrònic}{7}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Diagrama d'Aufbau}{8}{subsection.1.3}%
+\contentsline {section}{\numberline {2}Propietats Periòdiques}{9}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Propietats Metàliques}{9}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Radi i Volum atòmic}{10}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Radis d'especies Ionitzades}{10}{subsubsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.3}Energia d'Ionització}{10}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Excepcions de l'Energia d'Ionització}{11}{subsubsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.4}Afinitat Electrònica}{11}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Electronegativitat (Escala de Mulliken)}{12}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Representació de les Propietats Periòdiques}{12}{subsection.2.6}%
+\contentsline {section}{\numberline {3}Els Enllaços Covalents}{13}{section.3}%
+\contentsline {subsection}{\numberline {3.1}La Teoria de Lewis (1919)}{13}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Com Dibuixar Lewis}{14}{subsubsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.2}TRPECV / VSEPR [Teoria de Repulsió de Parells d'Electrons de la Capa De València]}{16}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Moment Dipolar}{17}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Percentatge Iònic}{18}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Energia d'Enllaç}{18}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Teoria del Enllaç de València}{19}{subsection.3.6}%
+\contentsline {subsubsection}{\numberline {3.6.1}Orbitals Hibridats}{19}{subsubsection.3.6.1}%
+\contentsline {subsubsection}{\numberline {3.6.2}Recobriment Sigma ($\sigma $)}{21}{subsubsection.3.6.2}%
+\contentsline {subsubsection}{\numberline {3.6.3}Recobriment Pi ($\pi $)}{21}{subsubsection.3.6.3}%
+\contentsline {subsection}{\numberline {3.7}Teoria d'orbitals Moleculars}{21}{subsection.3.7}%
+\contentsline {subsubsection}{\numberline {3.7.1}Simetria dels Orbitals Moleculars $\sigma $ i $\pi $}{23}{subsubsection.3.7.1}%
+\contentsline {subsubsection}{\numberline {3.7.2}Magnetisme de les Molècules}{24}{subsubsection.3.7.2}%
+\contentsline {subsubsection}{\numberline {3.7.3}Casos dels Orbitals Moleculars}{24}{subsubsection.3.7.3}%
+\contentsline {paragraph}{Hidrogen molecular positiu: \(H_2^+\)}{24}{section*.2}%
+\contentsline {paragraph}{Hidrogen molecular: \(H_2\)}{25}{section*.3}%
+\contentsline {paragraph}{Heli molecular positiu: \(He_2^+\)}{25}{section*.4}%
+\contentsline {paragraph}{Heli molecular: \(He_2\)}{25}{section*.5}%
+\contentsline {paragraph}{Combinació frontal}{26}{section*.7}%
+\contentsline {paragraph}{Combinació lateral}{26}{section*.8}%
+\contentsline {paragraph}{Cas 1. Elements des del liti fins al nitrogen (\(Z\leq 7\))}{27}{section*.10}%
+\contentsline {paragraph}{Cas 2. Elements des de l'oxigen fins al neó (\(Z\geq 8\))}{28}{section*.11}%
+\contentsline {subsubsection}{\numberline {3.7.4}Electrons Deslocalitzats: Ozó i Benzè}{35}{subsubsection.3.7.4}%
+\contentsline {subsubsection}{\numberline {3.7.5}Aromaticitat}{35}{subsubsection.3.7.5}%
+\contentsline {subsubsection}{\numberline {3.7.6}Enllaços Febles (Forces intermoleculars)}{36}{subsubsection.3.7.6}%
+\contentsline {section}{\numberline {4}Enllaç Metàlic}{37}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Teoria de Bandes}{38}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}SemiConductors}{39}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.2}Cel·la Cúbica Hexagonal}{43}{subsubsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.3}Cel·la Cúbica Compacte}{43}{subsubsection.4.1.3}%
+\contentsline {section}{\numberline {5}Enllaç Iònic}{43}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Xarxes Importants}{46}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {5.1.1}Clorur de sodi (NaCl)}{46}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.2}Blenda de zinc o esfalerita (ZnS)}{46}{subsubsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {5.1.3}Clorur de cesi (CsCl)}{46}{subsubsection.5.1.3}%
+\contentsline {subsubsection}{\numberline {5.1.4}Fluorita (CaF$_2$)}{47}{subsubsection.5.1.4}%
+\contentsline {subsubsection}{\numberline {5.1.5}Rútil (TiO$_2$)}{47}{subsubsection.5.1.5}%
+\contentsline {subsubsection}{\numberline {5.1.6}Wurtzita (ZnS)}{47}{subsubsection.5.1.6}%
+\contentsline {subsubsection}{\numberline {5.1.7}Perovskita (CaTiO$_3$)}{48}{subsubsection.5.1.7}%
+\contentsline {subsubsection}{\numberline {5.1.8}Espinel·la (MgAl$_2$O$_4$)}{48}{subsubsection.5.1.8}%
+\contentsline {subsubsection}{\numberline {5.1.9}Resum de les xarxes}{48}{subsubsection.5.1.9}%
+\contentsline {subsection}{\numberline {5.2}Energia Reticular}{49}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Polarització dels ions. Regles de Fajans}{50}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Grau d'hidratació dels compostos iònics}{51}{subsection.5.4}%
+\contentsline {subsubsection}{\numberline {5.4.1}Entalpia d'hidratació}{51}{subsubsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.5}Termodinàmica de la dissolució}{51}{subsection.5.5}%
+\contentsline {subsubsection}{\numberline {5.5.1}Exemple: halurs de sodi (25 °C)}{52}{subsubsection.5.5.1}%
+\contentsline {subsubsection}{\numberline {5.5.2}Efecte dels radis iònics}{52}{subsubsection.5.5.2}%
+\contentsline {section}{\numberline {6}Cinètica Química}{53}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Velocitat de Reacció}{53}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Equació de Velocitat}{54}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Equació Integrada de Velocitat}{55}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Vida Mitjana}{57}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Equació d'Arrhenius}{60}{subsection.6.5}%
+\contentsline {section}{\numberline {7}Termodinàmica i Equilibri Químic}{61}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Energia Lliure de Gibbs}{61}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Constants d'Equilibris}{63}{subsection.7.2}%
+\contentsline {subsubsection}{\numberline {7.2.1}Relació entre $K_c$ i $K_p$}{63}{subsubsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.3}Variació de $\Delta _r G^0$ i $K_{eq}$ amb la temperatura}{63}{subsection.7.3}%
+\contentsline {subsubsection}{\numberline {7.3.1}Principi de Le Châtelier}{64}{subsubsection.7.3.1}%
+\contentsline {section}{\numberline {8}Presentacions}{65}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Com es va construir la taula de radis iònics?}{65}{subsection.8.1}%
+\contentsline {paragraph}{Què es vol trobar.}{65}{section*.20}%
+\contentsline {paragraph}{Idees clau.}{65}{section*.21}%
+\contentsline {paragraph}{Cronologia.}{65}{section*.22}%
+\contentsline {paragraph}{Conclusió.}{66}{section*.23}%
+\contentsline {subsection}{\numberline {8.2}L'escala d'electronegativitat de Pauling i altres escales}{66}{subsection.8.2}%
+\contentsline {paragraph}{Què es vol trobar.}{66}{section*.24}%
+\contentsline {paragraph}{Idees clau.}{66}{section*.25}%
+\contentsline {paragraph}{Conclusió.}{66}{section*.26}%
+\contentsline {subsection}{\numberline {8.3}Estabilitat tèrmica de l'ADN}{66}{subsection.8.3}%
+\contentsline {paragraph}{Què es vol trobar.}{66}{section*.27}%
+\contentsline {paragraph}{Idees clau.}{67}{section*.28}%
+\contentsline {paragraph}{Conclusió.}{67}{section*.29}%
+\contentsline {subsection}{\numberline {8.4}La inèrcia del nitrogen}{67}{subsection.8.4}%
+\contentsline {paragraph}{Què es vol trobar.}{67}{section*.30}%
+\contentsline {paragraph}{Idees clau.}{67}{section*.31}%
+\contentsline {paragraph}{Conclusió.}{68}{section*.32}%
+\contentsline {subsection}{\numberline {8.5}L'anomalia de l'aigua i l'estabilitat tèrmica dels oceans}{68}{subsection.8.5}%
+\contentsline {paragraph}{Què es vol trobar.}{68}{section*.33}%
+\contentsline {paragraph}{Idees clau.}{68}{section*.34}%
+\contentsline {paragraph}{Conclusió.}{68}{section*.35}%
+\contentsline {subsection}{\numberline {8.6}Moseley i la taula periòdica}{68}{subsection.8.6}%
+\contentsline {paragraph}{Què es vol trobar.}{68}{section*.36}%
+\contentsline {paragraph}{Idees clau.}{69}{section*.37}%
+\contentsline {paragraph}{Conclusió.}{69}{section*.38}%
+\contentsline {subsection}{\numberline {8.7}Esculls de corall (CaCO$_3$) versus sal marina (NaCl)}{69}{subsection.8.7}%
+\contentsline {paragraph}{Què es vol trobar.}{69}{section*.39}%
+\contentsline {paragraph}{Idees clau.}{69}{section*.40}%
+\contentsline {paragraph}{Conclusió.}{70}{section*.41}%
+\contentsline {subsection}{\numberline {8.8}L'estabilitat elèctrica del silici: els microxips}{70}{subsection.8.8}%
+\contentsline {paragraph}{Què es vol trobar.}{70}{section*.42}%
+\contentsline {paragraph}{Idees clau.}{70}{section*.43}%
+\contentsline {paragraph}{Conclusió.}{70}{section*.44}%
+\contentsline {subsection}{\numberline {8.9}La regla de Hund}{70}{subsection.8.9}%
+\contentsline {paragraph}{Què es vol trobar.}{70}{section*.45}%
+\contentsline {paragraph}{Idees clau.}{70}{section*.46}%
+\contentsline {paragraph}{Cas important.}{71}{section*.47}%
+\contentsline {paragraph}{Conclusió.}{71}{section*.48}%
+\contentsline {subsection}{\numberline {8.10}El nombre quàntic de spin}{71}{subsection.8.10}%
+\contentsline {paragraph}{Què es vol trobar.}{71}{section*.49}%
+\contentsline {paragraph}{Idees clau.}{71}{section*.50}%
+\contentsline {paragraph}{Conclusió.}{71}{section*.51}%
+\contentsline {subsection}{\numberline {8.11}Com es mesuren experimentalment les forces de Van der Waals?}{71}{subsection.8.11}%
+\contentsline {paragraph}{Què es vol trobar.}{71}{section*.52}%
+\contentsline {paragraph}{Idees clau.}{71}{section*.53}%
+\contentsline {paragraph}{Conclusió.}{72}{section*.54}%

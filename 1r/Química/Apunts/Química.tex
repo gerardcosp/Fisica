@@ -2386,11 +2386,9 @@ Ió & Radi (pm)\\
 \end{minipage}
 \end{center}
 
-\section{Cinètica i Equilibri}
+\section{Cinètica Química}
 
-\subsection{Cinètica}
-
-La \textbf{cinètica quimica} s'ocupa del temps que triga en donar-se una reacció quimica. La cinètica estudia la \textit{velocitat} de la reacció ie ls factors que la hi influeixen. \textcolor{red}{\textbf{Cal tenir en compte que una reacció sigui termodinamicament favorable ($\Delta G<0$) no vol dir que sigui cinèticament favorable és a dir que la velocitat sigui més gran.}}
+La \textbf{cinètica quimica} s'ocupa del temps que triga en donar-se una reacció quimica. La cinètica estudia la \textit{velocitat} de la reacció i els factors que la hi influeixen. \textcolor{red}{\textbf{Cal tenir en compte que una reacció sigui termodinamicament favorable ($\Delta G<0$) no vol dir que sigui cinèticament favorable és a dir que la velocitat sigui més gran.}}
 
 Des de la cinètica quimica podem estudiar \textit{dos tipus de reaccions}:
 
@@ -2415,7 +2413,7 @@ Des de la cinètica quimica podem estudiar \textit{dos tipus de reaccions}:
         \]
 \end{itemize}
 
-\subsubsection{Velocitat de Reacció}
+\subsection{Velocitat de Reacció}
 
 Anomenem \textbf{velocitat de reacció} al canvi de la concentració dels reactius o dels productes en un temps donat.
 
@@ -2436,7 +2434,7 @@ I en aquest cas v és la velocitat de reacció.
 
 Quan tenim una \textbf{reacció complexa} i volem determinar la velocitat general escullirem una especie de les que intervingui. 
 
-\subsubsection{Equació de Velocitat}
+\subsection{Equació de Velocitat}
 
 Aquesta al contrari de l'altre (que estaba només determinada matemàticament) \textbf{és una equació determinada experimentalment} que ens dona la dependència de la velocitat amb les concentracions de les especies reactives.
 
@@ -2486,9 +2484,602 @@ Per tant, $v = k[\ce{NO}]^{2}[\ce{H2}]$, amb ordre total $3$. Fixa't que $\beta 
 
 \end{examplebox}
 
+\subsection{Equació Integrada de Velocitat}
+
+Si volem relacionar \textit{la concentració amb el temps} el que fem bàsicament és igualar les nostres dues equacions de velocitat.
+
+\noindent \textbf{Ordre 0}
+
+Tenim reaccions on es dona $[A] \rightarrow \text{Productes}$ per tant;
+
+\begin{align}
+    v &= k[A]^0 = k\\
+    v &= \dv{[A]}{t}\\
+    \dv{[A]}{t} &= k\\
+    d[A] &= k\,dt\\
+    \int_{[A]_0}^{[A]_t} d[A] &= \int_0^t k\,dt\\
+    \boxed{[A]_t = A_0 -k\,t}
+\end{align}
+
+Aixó obtenim una equació que podem fer servir;
+
+\noindent \textbf{Ordre 1}
+
+Tenim reaccions on es dona $[A] \rightarrow \text{Productes}$ per tant;
+
+\begin{align}
+    v &= k[A]\\
+    v &= -\dv{[A]}{t}\\
+    \dv{[A]}{t} &= -k[A]\\
+    \frac{d[A]}{[A]} &= -k\,dt\\
+    \int_{[A]_0}^{[A]_t}\frac{d[A]}{[A]} &= -\int_0^t k\,dt\\
+    \boxed{\ln [A]_t = \ln [A]_0 - kt}
+\end{align}
+
+Aixó obtenim una equació que podem fer servir;
+
+\noindent \textbf{Ordre 2}
+
+Tenim reaccions on es dona $[A] \rightarrow \text{Productes}$ per tant;
+
+\begin{align}
+    v &= k[A]^2\\
+    v &= -\dv{[A]}{t}\\
+    \dv{[A]}{t} &= -k[A]^2\\
+    \frac{d[A]}{[A]^2} &= -k\,dt\\
+    \int_{[A]_0}^{[A]_t}\frac{d[A]}{[A]^2} &= -\int_0^t k\,dt\\
+    \boxed{\frac{1}{[A]_t} = \frac{1}{[A]_0} + kt}
+\end{align}
+
+Aixó obtenim una equació que podem fer servir;
+
+\noindent \textbf{Ordre 3}
+
+Tenim reaccions on es dona $[A] \rightarrow \text{Productes}$ per tant;
+
+\begin{align}
+    v &= k[A]^3\\
+    v &= -\dv{[A]}{t}\\
+    \dv{[A]}{t} &= -k[A]^3\\
+    \frac{d[A]}{[A]^3} &= -k\,dt\\
+    \int_{[A]_0}^{[A]_t}\frac{d[A]}{[A]^3} &= -\int_0^t k\,dt\\
+    \boxed{\frac{1}{[A]_t^2} = \frac{1}{[A]_0^2} + 2kt}
+\end{align}
+
+Aixó obtenim una equació que podem fer servir;
+
+\noindent A vegades quan tenim una reacció amb una molècula abundant \textbf{com l'aigua de dissolvent} la molaritat d'aquest pràcitcament no varia llavors ho negligim.
+
+\[CH_3COOC_2H_5 + H_2O \rightarrow CH_3COOH + C_2H_5OH\]
+\[v = k[Acet][H_2O] \approx k[Acet]\]
+
+\subsection{Vida Mitjana}
+
+La vida mitjana d'un reactiu $t_{1/2}$ és aquella quan es dona la \textbf{condició} $[A]_t = \frac{1}{2}[A]_0$.
+
+\noindent \textbf{ORDRE 0}
+
+\begin{align}
+    [A]_t &= [A]_0 - kt\\
+    \frac{[A]_0}{2} &= [A]_0 - kt_{1/2}\\
+    \boxed{t_{1/2} = \frac{[A]_0}{2k}}
+\end{align}
+
+\noindent \textbf{ORDRE 1}
+
+\begin{align}
+    \ln [A]_t &= \ln [A]_0 - kt\\
+    \ln \left(\frac{[A]_0}{2}\right) &= \ln [A]_0 - kt_{1/2}\\
+    \boxed{t_{1/2} = \frac{\ln 2}{k}}
+\end{align}
+
+\noindent \textbf{ORDRE 2}
+
+\begin{align}
+    \frac{1}{[A]_t} &= \frac{1}{[A]_0} + kt\\
+    \frac{2}{[A]_0} &= \frac{1}{[A]_0} + kt_{1/2}\\
+    \boxed{t_{1/2} = \frac{1}{k[A]_0}}
+\end{align}
+
+\noindent \textbf{ORDRE 3}
+
+\begin{align}
+    \frac{1}{[A]_t^2} &= \frac{1}{[A]_0^2} + 2kt\\
+    \frac{4}{[A]_0^2} &= \frac{1}{[A]_0^2} + 2kt_{1/2}\\
+    \boxed{t_{1/2} = \frac{3}{2k[A]_0^2}}
+\end{align}
+
+\begin{examplebox}{}
+\textbf{Enunciat.} El Hg(II) s’elimina del cos per un procés de primer ordre que té una vida mitjana de 6 dies. Una família ingereix accidentalment Hg(II) en menjar cereals contaminats. Quin percentatge de Hg(II) romandrà en els seus cossos després de 30 dies si no es pren cap mesura terapèutica?
+
+\textbf{Dades:}
+\[
+\begin{aligned}
+t_{1/2} &= 6\ \text{dies}\\
+t &= 30\ \text{dies}\\
+\text{Ordre} &= 1
+\end{aligned}
+\]
+
+\textbf{Resolució:}
+
+Primer, calculem la constant de velocitat a partir de la vida mitjana d'una reacció de primer ordre:
+
+\[
+t_{1/2}=\frac{\ln 2}{k}
+\]
+
+\[
+k=\frac{\ln 2}{t_{1/2}}
+=\frac{\ln 2}{6}
+=0.1155\ \text{dies}^{-1}
+\]
+
+Apliquem l'equació integrada de velocitat de primer ordre:
+
+\[
+\ln [A]_t=\ln [A]_0-kt
+\]
+
+Aïllem la concentració final:
+
+\[
+[A]_t=[A]_0e^{-kt}
+\]
+
+Calculem la fracció de Hg(II) que roman al cos:
+
+\[
+\frac{[A]_t}{[A]_0}=e^{-kt}
+\]
+
+\[
+\frac{[A]_t}{[A]_0}
+=e^{-0.1155\cdot30}
+=0.03125
+\]
+
+Finalment, expressem el resultat en percentatge:
+
+\[
+0.03125\cdot100=3.125\%
+\]
+
+\[
+\boxed{\%\,\mathrm{Hg(II)}\text{ restant}=3.125\%}
+\]
+\end{examplebox}
+
+\subsection{Equació d'Arrhenius}
+
+Arrhenius va poder predir la correlació entre \textit{la velocitat i la temperatura} parlant de la seva llei;
+
+\[\ln k = \frac{-E_a}{RT} + \ln A\]
+
+On $R = 8.31 J/mol\cdot K$ i A és una constant arbitraria. Podem reeinterpretar aquesta equació com una recta i \textbf{modelant-la per mínims quadrats podem trobar les dades.}
+
+\[\ln k = (\text{pendent}\cross \frac{1}{T} + \text{ordenada en l'origen})\]
+
+\begin{itemize}
+    \item La constant de velocitat disminueix quan augmenta $E_a$.
+    \item La constant de velocitat augmenta quan augmenta la temperatura.
+\end{itemize}
+
+Si no coneixem el valor de la A però tenim una altra temperatura, algebraicament arribem a que;
+
+\[\ln \frac{k'}{k} = \frac{E_a}{R} (\frac{1}{T}- \frac{1}{T'})\]
+
+\begin{examplebox}{}
+\textbf{Enunciat.} La hidròlisi de la sacarosa per formar glucosa i fructosa és una part del procés digestiu. Calculeu la constant de velocitat per a la hidròlisi de la sacarosa a $35.00\,^\circ\mathrm{C}$ si $k=1.0\cdot10^{-3}\ \mathrm{L\,mol^{-1}\,s^{-1}}$ a $37.00\,^\circ\mathrm{C}$ (temperatura corporal normal) i l'energia d'activació de la reacció és $108\ \mathrm{kJ\,mol^{-1}}$.
+
+\textbf{Dades:}
+\[
+\begin{aligned}
+T_1 &= 310.15\ \mathrm{K}\\
+T_2 &= 308.15\ \mathrm{K}\\
+k_1 &= 1.0\cdot10^{-3}\ \mathrm{L\,mol^{-1}\,s^{-1}}\\
+E_a &= 108000\ \mathrm{J\,mol^{-1}}\\
+R &= 8.314\ \mathrm{J\,mol^{-1}\,K^{-1}}
+\end{aligned}
+\]
+
+\textbf{Resolució:}
+
+Apliquem l'equació d'Arrhenius en la seva forma de dues temperatures:
+
+\[
+\ln\left(\frac{k_2}{k_1}\right)
+=
+-\frac{E_a}{R}
+\left(\frac{1}{T_2}-\frac{1}{T_1}\right)
+\]
+
+Aïllem la constant de velocitat:
+
+\[
+k_2=k_1\exp\left[
+-\frac{E_a}{R}
+\left(\frac{1}{T_2}-\frac{1}{T_1}\right)
+\right]
+\]
+
+Substituïm els valors:
+
+\[
+k_2=1.0\cdot10^{-3}\exp\left[
+-\frac{108000}{8.314}
+\left(\frac{1}{308.15}-\frac{1}{310.15}\right)
+\right]
+\]
+
+\[
+k_2=7.51\cdot10^{-4}\ \mathrm{L\,mol^{-1}\,s^{-1}}
+\]
+
+\[
+\boxed{k_{35\,^\circ\mathrm{C}} \approx
+7.5\cdot10^{-4}\ \mathrm{L\,mol^{-1}\,s^{-1}}}
+\]
+\end{examplebox}
+
+\section{Termodinàmica i Equilibri Químic}
+
+Anomenem equilibri químic quan una reacció en un temps $t$ té energia lliure de Gibbs màxima i deixa de formar productes per tornar a formar reacrius. La composició d'aquesta mescla ve donada per \textbf{una constant d'equilibri} que depèn de la temperatura.
+
+\subsection{Energia Lliure de Gibbs}
+
+Anomenem \textbf{energia lliure de Gibbs (G)} a un potencial termodinàmic que indica si un procés químic o físic és espontani i quin és el màxim treball útil.
+
+Aquesta energia ve determinada per \textbf{temperatura, pressió, canvis de fase, col·lisions} $G = G(T,P,n_1,\dots,n_k)$. Si desenvolupem obtenim;
+
+\[dG = \pdv{G}{T}_{P,n_i} dT (= -S)+ \pdv{G}{P}_{T,n_i} dP (= H)+ \sum_{i=1}^{n_k} \pdv{G}{n_i}_{T,P,n_{i\neq j}}dn_i (= \sum_{i=1}^{\mu_i} dn_i)\]
+
+On podem definir $\mu_i$ com el \textbf{potencial químic} que ens indica els canvis que té una substància dins d'un sistema.
+
+Si suposem que no hi ha canvis d'estat o reaccions entre elles i passem de infinitessimal a forma finita.
+
+\[\Delta G = H - S\Delta T\]
+
+Quan la $\Delta G <0$ la reacció és espontània i va cap als reactius, quan $\Delta G > 0$ va cap als productes;
+
+\begin{center}
+    \includegraphics[width = 0.3\textwidth]{Energia_Gibbs.png}
+\end{center}
+
+En una mescla gasosa, podem deduïr que:
+
+\[G_m(P) = G_m^0 + RT \ln \frac{P}{P^0}\]
+
+On anomenem $P^0$ a la pressió incial $= 1 bar$
+
+En una mescla gasosa, podem deduïr que:
+
+\[G_j(P) = G_j^0 + RT \ln \frac{[j]}{c^0}\]
+
+On anomenem $c^0$ a la concentració incial $= 1\! M$.
+
+Per calcular $\Delta G$ d'una reacció bàsicament calculem
+\[
+\Delta_r G
+=
+\sum n_i G(\text{productes})
+-
+\sum n_i G(\text{reactius})
+\]
+
+Ara bé si definim una reacció $\alpha A + \beta B \rightarrow \gamma C + \delta D$. Podem definir la energia de Gibbs com, 
+
+\[\Delta_rG = \Delta_r G^0 + cRT (a_C) + cRT (a_D) - cRT (a_A) - cRT (a_D) \]
+
+Si agrupem els termes obtenim que $\Delta_r G = \Delta_rG^0 + RT \ln\left[\frac{a_C^{\gamma}a_D^{\delta}}{a_A^{\alpha}a_B^{\beta}} \right]$.
+
+Que si ens fixem denominem a aquell quocient $Q_{c/p}$ pels gasos o concentracions.
+
+\[\boxed{\Delta_r G = \Delta_r G^0 + RT \ln Q}\]
+
+Quan tenim $Q_{\text{equilibri}} = K$ li anomenem K que serà la constant que ens determina quan hi ha equilibri $K_{eq} = \left(\frac{a_C^{\gamma}a_D^{\delta}}{a_A^{\alpha}a_B^{\beta}}\right)_{eq}$ de manera que:
+
+\begin{itemize}
+    \item $\Delta_r G^0 < 0 \rightarrow \ln K_{eq} > 0 \rightarrow (a_C^{\gamma}a_D^{\delta}) > (a_A^{\alpha}a_B^{\beta})$
+    \item $\Delta_r G^0 > 0 \rightarrow \ln K_{eq} < 0 \rightarrow (a_C^{\gamma}a_D^{\delta}) < (a_A^{\alpha}a_B^{\beta})$
+
+\end{itemize}
+
+Si aïllem podem veure que $K_{eq} = e^{\left( \frac{-\Delta_rG^0 }{RT}\right)}$ és a dir que com més temperatura més gran és la constant i d'aqui podem aïllar tres casos.
+
+\begin{enumerate}
+    \item Si $\Delta_r G^0 \gg 0 \rightarrow K_{eq} \ll 1$, en l'equilibri són majoritaris els reactius.
+    \item Si $\Delta_r G^0 \approx 0 \rightarrow K_{eq} \approx 1$, en l'equilibri ni els reactius ni els productes són majoritaris.
+    \item Si $\Delta_r G^0 \ll 0 \rightarrow K_{eq} \gg 1$, en l'equilibri són majoritaris els productes.
+\end{enumerate}
+
+\subsection{Constants d'Equilibris}
+
+Donada una dissolució $aA(aq) + bB(aq) \rightarrow cC(aq) + dD(aq)$ la seva constant de concentracions d'expressa $K_c = \frac{[C]^c[D]^d}{[A]^a[B]^b}$. \textcolor{red}{\textbf{Si ens donen mols i totes les unitats de L es cancelen podem treballar amb mols en comptes de concentracions.}}
+
+Donada una altra dissolució $aA(g) + bB(g) \rightarrow cC(g) + dD(g)$ si tenim gassos en comptes de fer $K_c$ que també la podem fer podem mesurar $K_p = \frac{(P_C)^c(P_D)^d}{(P_A)^a(P_B)^b}$. On cada $P_i$ és la pressió parcial que es calcula com $P_i = P_t \cdot \chi_i$
+
+\subsubsection{Relació entre \texorpdfstring{$K_c$}{Kc} i \texorpdfstring{$K_p$}{Kp}}
+
+Podem relacionar $K_p$ amb $K_c$ amb la fòrmula $\boxed{K_p = K_c (RT)^{\Delta n}}$ on $R = 0.0831 bar\cdot L/K\cdot mol$
+
+\textcolor{red}{\textbf{S'ha de comentar que mai en cap constant intervè un sòlid pur o líquid, només (aq) / (g)}}
+
+\begin{itemize}
+    \item Si $Q < K_{eq}$ la reacció tendirà a formar més productes
+    \item Si $Q > K_{eq}$ la reacció tendirà a formar més reactius
+    \item Si $Q = K_{eq}$ la mescla té la composició de l’equilibri i no canvia en cap direcció
+\end{itemize}
+
+\subsection{Variació de \texorpdfstring{$\Delta_r G^0$}{Delta r G zero} i \texorpdfstring{$K_{eq}$}{K eq} amb la temperatura}
+
+Si igualem $\Delta_rG^0 = -RT\ln K_{eq}$ i $\Delta_rG^0 = \Delta_rH^0 - T\Delta_r S^0$ obrenim:
+
+\[\ln K_{eq} = \frac{-\Delta_rH^0}{RT} + \frac{\Delta_rS^0}{R}\]
+
+On si tornem a observar $\frac{-\Delta_rH^0}{R}$ és el pendent i $\frac{\Delta_rS^0}{R}$ la coordenada d'origen \textit{fent mínims quadrats ho podem obtenir en el laboratori.} \textcolor{red}{\textbf{Tenir en compte que les "y" son el logaritme neperià i ho haurèm de convertir.}}
+
+\subsubsection{Principi de Le Châtelier}
+
+Quan s’aplica un \textbf{canvi} (variació de la temperatura, la pressió o la concentració d’alguna espècie) a un \textbf{sistema en equilibri}, aquest evoluciona \textbf{contrarestant} parcialment l’efecte del canvi fins arribar a un nou estat d’equilibri
+
+\begin{itemize}
+    \item \textbf{Concentració:}
+    \begin{itemize}
+        \item Afegir reactius $\rightarrow$ desplaçament cap als productes.
+        \item Retirar reactius $\rightarrow$ desplaçament cap als reactius.
+        \item Afegir productes $\rightarrow$ desplaçament cap als reactius.
+        \item Retirar productes $\rightarrow$ desplaçament cap als productes.
+    \end{itemize}
+
+    \item \textbf{Pressió (sistemes gasosos):}
+    \begin{itemize}
+        \item Augmentar la pressió $\rightarrow$ costat amb menys mols gasosos.
+        \item Disminuir la pressió $\rightarrow$ costat amb més mols gasosos.
+        \item Afegir un gas inert a volum constant
+        $\rightarrow$ no afecta l'equilibri.
+        \item Afegir o retirar un component gasós
+        $\rightarrow$ efecte equivalent a modificar-ne la concentració.
+    \end{itemize}
+
+    \item \textbf{Volum (sistemes gasosos):}
+    \begin{itemize}
+        \item Disminuir el volum $\rightarrow$ costat amb menys mols gasosos.
+        \item Augmentar el volum $\rightarrow$ costat amb més mols gasosos.
+    \end{itemize}
+
+    \item \textbf{Temperatura:}
+    \begin{itemize}
+        \item Augmentar la temperatura:
+        \begin{itemize}
+            \item Reacció endotèrmica ($\Delta H > 0$)
+            $\rightarrow$ cap als productes.
+            \item Reacció exotèrmica ($\Delta H < 0$)
+            $\rightarrow$ cap als reactius.
+        \end{itemize}
+        \item Disminuir la temperatura:
+        \begin{itemize}
+            \item Reacció endotèrmica ($\Delta H > 0$)
+            $\rightarrow$ cap als reactius.
+            \item Reacció exotèrmica ($\Delta H < 0$)
+            $\rightarrow$ cap als productes.
+        \end{itemize}
+    \end{itemize}
+
+    \item \textbf{Catalitzador:}
+    \begin{itemize}
+        \item Afegir un catalitzador $\rightarrow$ no modifica
+        la posició de l'equilibri ni $K_{eq}$.
+        \item Només accelera l'assoliment de l'equilibri.
+    \end{itemize}
+
+    \item \textbf{Sòlids i líquids purs:}
+    \begin{itemize}
+        \item Els canvis de pressió no alteren significativament
+        les seves concentracions.
+        \item Afegir o retirar un sòlid o líquid pur
+        $\rightarrow$ no modifica la posició de l'equilibri,
+        sempre que la fase continuï present.
+    \end{itemize}
+\end{itemize}
+
 \section{Presentacions}
 
-\subsection{\dots}
+\subsection{Com es va construir la taula de radis iònics?}
+\paragraph{Què es vol trobar.} La mida dels ions: en un cristall només es mesura la distància catió--anió, i cal saber quina part correspon a cadascun.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item Enllaç iònic: transferència d'electrons i atracció electrostàtica ($\Delta\chi>1{,}7$). Depèn de les càrregues i de la distància entre ions.
+  \item La distància es mesura per difracció de raigs X. Llei de Bragg:
+  \[2d\sin\theta=n\lambda\]
+  amb $d$ la separació entre plans i $n$ l'ordre de difracció.
+  \item Anió: més gran que l'àtom neutre (més repulsió). Catió: més petit (el nucli atrau més els electrons).
+  \item A igual càrrega, més nivells impliquen més radi. En ions isoelectrònics, més $Z$ implica menys radi.
+  \item També influeixen el nombre de coordinació, l'estat d'oxidació i l'espín.
+\end{itemize}
+
+\paragraph{Cronologia.}
+\begin{itemize}
+  \item 1920: Bragg (les distàncies són additives) i Landé (si els anions es toquen, s'obté el primer radi: I$^-$ a partir de LiI).
+  \item 1923: Wasastjerna, a partir de la refracció molar, obté F$^-$ i O$^{2-}$.
+  \item 1926: Goldschmidt fa la primera taula (uns 80 radis).
+  \item 1927: Pauling, mètode quàntic: $r=C/(Z-S)$, i $d(CA)=r(C^+)+r(A^-)$.
+  \item 1976: Shannon, taula moderna amb coordinació i càrrega.
+\end{itemize}
+
+\paragraph{Conclusió.} Els radis iònics no es mesuren directament: depenen d'un radi de referència i de l'entorn de l'ió.
+
+\subsection{L'escala d'electronegativitat de Pauling i altres escales}
+\paragraph{Què es vol trobar.} Com quantificar la capacitat d'un àtom, \emph{dins d'una molècula}, d'atraure els electrons de l'enllaç.
+
+\paragraph{Idees clau.} Un enllaç A--B és més fort que la mitjana d'A--A i B--B per la contribució iònica:
+\[\Delta=D_{AB}-\tfrac12\left(D_{AA}+D_{BB}\right),\qquad |\chi_A-\chi_B|=0{,}102\sqrt{\Delta}\quad(\Delta\ \text{en kJ/mol})\]
+\begin{itemize}
+  \item Només dona diferències: cal una referència (H). F $=3{,}98$ (màxim), Cs $=0{,}79$ (mínim). Augmenta cap a la dreta i cap amunt.
+  \item Exemple HCl: $\Delta=92$ kJ/mol, $\Delta\chi\approx0{,}98$.
+  \item Mulliken (1934): $\chi=(PI+AE)/2$. Allred--Rochow (1958): $\chi=0{,}359\,Z_{ef}/r^2+0{,}744$. Sanderson (1951): densitat electrònica. Allen (1989): energia mitjana dels electrons de valència.
+  \item Caràcter iònic $\approx 1-e^{-\Delta\chi^2/4}$: Cl$_2$ 0\,\%, HCl 21\,\%, NaCl 71\,\%.
+  \item Límits de $\Delta\chi$: apolar fins a 0,4; polar fins a 1,7; iònic a partir d'aquí.
+\end{itemize}
+
+\paragraph{Conclusió.} Pauling continua sent la referència (pionera, experimental i gairebé completa), però la referència és arbitrària i el valor depèn de l'estat d'oxidació.
+
+\subsection{Estabilitat tèrmica de l'ADN}
+\paragraph{Què es vol trobar.} L'energia necessària per desnaturalitzar (separar) una doble cadena de 100 bases i a quina temperatura passa.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item A--T: 2 ponts d'hidrogen; G--C: 3. A més, interaccions d'apilament entre bases ($\pi$ i Van der Waals).
+  \item Els cations (Mg$^{2+}$, Na$^+$, K$^+$) apantallen la repulsió entre fosfats.
+  \item Model del veí més proper: se sumen $\Delta H^\circ$ i $\Delta S^\circ$ de cada parell consecutiu i dels extrems.
+\end{itemize}
+\[\Delta H^\circ=-3302{,}4\ \text{kJ/mol},\quad \Delta S^\circ=-8{,}9425\ \text{kJ/(mol K)}\]
+\[\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ=0\ \Rightarrow\ T=369{,}3\ \text{K}=96{,}1\,^\circ\text{C}\]
+Aquests valors corresponen a la \emph{formació} de la doble hèlix.
+
+\paragraph{Conclusió.} $\Delta G^\circ<0$ a temperatura corporal: la doble hèlix és estable (conserva la informació) però es pot obrir per replicar-se, amb helicasa, topoisomerases, proteïnes SSB, primasa, polimerases i lligasa.
+
+\textit{Atenció:} les diapositives atribueixen l'estabilitat als ponts d'hidrogen; l'apilament de bases és en realitat una contribució principal.
+
+\subsection{La inèrcia del nitrogen}
+\paragraph{Què es vol trobar.} Per què N$_2$ reacciona tan poc i com es pot trencar el triple enllaç.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item N: [He]\,$2s^22p^3$, capa $p$ semiplena. $PI$(N)\,$=1402 > PI$(O)\,$=1314$ kJ/mol.
+  \item Triple enllaç: $941$--$946$ kJ/mol (doble 418, simple $\sim160$); longitud 109,8 pm.
+  \item TOM: ordre d'enllaç $(8-2)/2=3$, diamagnètic, gran separació HOMO ($-15{,}6$ eV) -- LUMO ($2{,}2$ eV).
+  \item Apolar: només forces de London. NH$_3$ és polar, fa ponts d'H i és base de Lewis.
+\end{itemize}
+\[\mathrm{N_2(g)+3H_2(g)\rightleftharpoons 2NH_3(g)},\quad \Delta H=-92{,}3\ \text{kJ/mol},\ \Delta G=-33\ \text{kJ/mol}\]
+\begin{itemize}
+  \item És espontània però molt lenta. Haber--Bosch: temperatura i pressió altes i catalitzador de Fe.
+  \item El Fe baixa l'energia d'activació i cedeix electrons als orbitals antienllaçants de N$_2$. La pressió alta afavoreix el producte (Le Chatelier).
+  \item Fixació biològica: bacteris amb nitrogenases (Fe i Mo o V).
+  \item Consum: industrial $\sim0{,}48$ MJ/mol NH$_3$; biològic $\sim0{,}38$ MJ/mol (comparables).
+\end{itemize}
+
+\paragraph{Conclusió.} El problema és cinètic: cal un catalitzador per debilitar el triple enllaç.
+
+\subsection{L'anomalia de l'aigua i l'estabilitat tèrmica dels oceans}
+\paragraph{Què es vol trobar.} Per què el gel sura i quines conseqüències té per als ecosistemes.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item H$_2$O: AX$_2$E$_2$, angular ($104{,}5^\circ$), molt polar. Cada molècula fa 4 ponts d'H (2 donant, 2 acceptant).
+  \item Gel: xarxa oberta tetraèdrica, coordinació 4, tipus wurtzita.
+  \item Metalls: FCC i HCP (coordinació 12, 74\,\%), BCC (8, 68\,\%).
+  \item Densitat màxima a $3{,}98\,^\circ$C; comportament anòmal de 0 a $4\,^\circ$C; el volum augmenta un 9\,\% en congelar-se.
+  \item Arquimedes: $\dfrac{V_{sub}}{V_{tot}}=\dfrac{\rho_{gel}}{\rho_{aigua}}=\dfrac{0{,}917}{1{,}025}\approx89{,}5\,\%$.
+  \item El gel superficial aïlla (Fourier: $q=k\,\Delta T/L$).
+  \item $c=4{,}18$ J/(g K), $L_f=334$ J/g: esmorteeixen els canvis de temperatura.
+  \item Aigua dolça: es congela a $0\,^\circ$C, màxim de densitat a $4\,^\circ$C. Aigua marina: es congela cap a $-1{,}9\,^\circ$C i es fa més densa fins a la congelació.
+\end{itemize}
+
+\paragraph{Conclusió.} Una estructura poc compacta a escala molecular protegeix la vida aquàtica i estabilitza el clima.
+
+\subsection{Moseley i la taula periòdica}
+\paragraph{Què es vol trobar.} Quina magnitud ordena de veritat els elements.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item Mendeléiev (1869): ordre per pes atòmic. Van den Broek (1911): per càrrega nuclear.
+  \item Moseley bombardeja elements amb electrons i mesura les freqüències dels raigs X (línies K i L).
+  \item $\sqrt{\nu}$ varia linealment amb $Z$. Per a la línia K$_\alpha$:
+  \[h\nu=13{,}6\ \text{eV}\cdot\tfrac34\,(Z-1)^2\]
+  El $-1$ és l'apantallament de l'altre electró 1s.
+\end{itemize}
+
+\paragraph{Conclusió.} El nombre atòmic passa a ser una magnitud física (càrrega del nucli). Es corregeix l'ordre de la taula i es prediuen elements que faltaven.
+
+\subsection{Esculls de corall (CaCO$_3$) versus sal marina (NaCl)}
+\paragraph{Què es vol trobar.} Per què CaCO$_3$ forma estructures estables i NaCl es dissol, si tots dos són iònics.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item NaCl: cúbic (fcc), coordinació 6:6, ions monoatòmics.
+  \item CaCO$_3$: Ca$^{2+}$ i CO$_3^{2-}$; calcita (trigonal), aragonita (ortoròmbica), vaterita (hexagonal). Estabilitat: calcita $>$ aragonita $>$ vaterita.
+  \item Distàncies semblants, però càrregues 1 i 2 (Coulomb).
+  \item Energia reticular: NaCl $\approx753$ kJ/mol (Born--Landé; 746 amb Kapustinskii); CaCO$_3\approx2905$ kJ/mol (Kapustinskii, perquè no se'n fa servir la constant de Madelung).
+  \item $\Delta H_{dis}=\Delta H_{hid}+U$.
+\end{itemize}
+\begin{center}
+\begin{tabular}{lcc}
+\hline
+(dissolució, 298 K) & NaCl & CaCO$_3$\\
+\hline
+$\Delta H$ (kJ/mol) & $+3{,}9$ & $-13$\\
+$\Delta S$ (J/(mol K)) & $+43$ & $-203$\\
+$\Delta G$ (kJ/mol) & $-8{,}9$ & $+47{,}5$\\
+\hline
+\end{tabular}
+\end{center}
+
+\paragraph{Conclusió.} NaCl es dissol espontàniament i CaCO$_3$ no, sobretot per l'entropia: els ions de càrrega 2 ordenen molt l'aigua del voltant.
+
+\textit{Atenció:} una diapositiva calcula $\Delta H_{dis}$(CaCO$_3$) $=-66{,}7$ kJ/mol i després fa servir el valor experimental $-13$.
+
+\subsection{L'estabilitat elèctrica del silici: els microxips}
+\paragraph{Què es vol trobar.} Com un material gairebé aïllant es converteix en la base de l'electrònica.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item Si: [Ne]\,$3s^23p^2$, 4 enllaços $sp^3$. Banda prohibida: 1,12 eV.
+  \item A 300 K, $k_BT\approx0{,}026$ eV i només hi ha $10^{10}$ e$^-$/cm$^3$ lliures.
+  \item Tipus n (P, As): nivell donador 0,045 eV sota la banda de conducció.
+  \item Tipus p (B): forat i nivell acceptor 0,045 eV sobre la banda de valència.
+  \item Exemple: $5\cdot10^{22}$ àtoms/cm$^3$; 1 As per cada $10^6$ dona $5\cdot10^{16}$ e$^-$/cm$^3$, és a dir, $5\cdot10^6$ vegades més.
+  \item Unions p--n: díodes i transistors MOSFET (interruptors 0/1).
+\end{itemize}
+
+\paragraph{Conclusió.} Amb molt poques impureses la conductivitat es dispara i es pot controlar.
+
+\subsection{La regla de Hund}
+\paragraph{Què es vol trobar.} Com s'omplen els orbitals degenerats, per què, i com es comprova.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item Aufbau, exclusió de Pauli i Hund (primera regla): màxima multiplicitat, és a dir, electrons desaparellats amb espins paral·lels.
+  \item Raons: menys repulsió i energia d'intercanvi (forat de Fermi).
+  \item Excepcions a l'ordre d'ompliment: Cr $4s^13d^5$, Cu $4s^13d^{10}$, Pd $5s^04d^{10}$, Gd $4f^75d^1$. Com més avall a la taula, més properes són les energies dels subnivells.
+  \item Moment magnètic: $\mu=\sqrt{n(n+2)}\,\mu_B$, amb $n$ electrons desaparellats.
+  \item Mesura: balança de Gouy, magnetòmetre SQUID i llei de Curie $\chi=C/T$, $C=N\mu^2/3k_B$.
+\end{itemize}
+
+\paragraph{Cas important.} [Fe(CN)$_6$]$^{4-}$: s'esperaria $n=4$ ($\mu=4{,}90\,\mu_B$), però es mesura $\mu=0$. És una excepció només aparent: els lligands CN$^-$ separen els orbitals $d$, que deixen de ser degenerats.
+
+\paragraph{Conclusió.} Hund val per a orbitals degenerats i es pot verificar mesurant el magnetisme.
+
+\subsection{El nombre quàntic de spin}
+\paragraph{Què es vol trobar.} Què és l'spin i com se'n determina el valor experimentalment.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item Moment angular intrínsec. Per a l'electró, $s=\tfrac12$ i $m_s=\pm\tfrac12$:
+  \[S_z=m_s\hbar,\qquad \vec\mu_s=-g\frac{e}{2m}\vec S\]
+  \item Stern--Gerlach (1922): àtoms de plata en un camp magnètic no homogeni donen 2 traces, no una banda contínua.
+  \item Goudsmit i Uhlenbeck (1925) proposen l'spin; el 1927 l'experiment es repeteix i s'hi relaciona.
+  \item Nombre de feixos $N=2s+1$; amb $N=2$, $s=\tfrac12$.
+  \item Altres mètodes: RPE, RMN i física de partícules.
+\end{itemize}
+
+\paragraph{Conclusió.} El moment angular i el moment magnètic estan quantificats.
+
+\subsection{Com es mesuren experimentalment les forces de Van der Waals?}
+\paragraph{Què es vol trobar.} Com mesurar unes forces febles i de curt abast.
+
+\paragraph{Idees clau.}
+\begin{itemize}
+  \item Tres tipus: Keesom (dipol permanent--permanent), Debye (permanent--induït) i London (instantani--induït).
+  \item Importants en l'adhesió i en les propietats de líquids i gasos.
+  \item AFM (microscopi de força atòmica): punta, cantilever, làser, fotodetector i piezoelèctric.
+  \item SFA (aparell de forces superficials; Tabor i Winterton, 1969): superfícies reflectores, molla i interferometria.
+  \item Tots dos fan servir la llei de Hooke, $F=k\,\Delta x$, i construeixen corbes força--distància.
+  \item Dificultats: forces petites, es mesura la força total, molta sensibilitat a la distància i incerteses instrumentals.
+\end{itemize}
+
+\paragraph{Conclusió.} AFM per a forces d'interacció; SFA per a forces d'adhesió.
 
 \end{document}
 
